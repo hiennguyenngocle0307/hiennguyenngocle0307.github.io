@@ -1,3 +1,4 @@
+import {AVATAR_IDS} from './hita-core.js';
 const DAY=86400000;
 export const SKILLS={reading:'Reading',listening:'Listening',writing:'Writing',speaking:'Speaking',vocabulary:'Từ vựng'};
 export const todayKey=(now=new Date())=>`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
@@ -6,7 +7,7 @@ export const addDays=(date,n)=>new Date(parseDay(date)+n*DAY).toISOString().slic
 export function minutesFromTime(value){if(!/^\d{2}:\d{2}$/.test(value))throw Error('Giờ học chưa hợp lệ.');const [h,m]=value.split(':').map(Number);if(h>23||m>59)throw Error('Giờ học chưa hợp lệ.');return h*60+m;}
 export const timeFromMinutes=n=>`${String(Math.floor(n/60)).padStart(2,'0')}:${String(n%60).padStart(2,'0')}`;
 export function validateProfile(raw,today=todayKey()){
- const p={name:String(raw.name||'').trim().slice(0,60),avatar:['raccoon','fox','owl','cat'].includes(raw.avatar)?raw.avatar:'owl',style:['structured','flexible','together'].includes(raw.style)?raw.style:'flexible',energy:['morning','afternoon','evening','custom'].includes(raw.energy)?raw.energy:'evening',time:raw.time||'19:30',minutes:Number(raw.minutes),days:[...new Set((raw.days||[]).map(Number))].sort(),priority:raw.priority||'balanced',goal:Number(raw.goal)||7,weeks:Number(raw.weeks)||8,start:raw.start||today,exam:raw.exam||'',course:String(raw.course||'Lộ trình IELTS cùng MS HIEN').slice(0,100)};
+ const p={name:String(raw.name||'').trim().slice(0,60),avatar:AVATAR_IDS.includes(raw.avatar)?raw.avatar:'hita',style:['structured','flexible','together'].includes(raw.style)?raw.style:'flexible',energy:['morning','afternoon','evening','custom'].includes(raw.energy)?raw.energy:'evening',time:raw.time||'19:30',minutes:Number(raw.minutes),days:[...new Set((raw.days||[]).map(Number))].sort(),priority:raw.priority||'balanced',goal:Number(raw.goal)||7,weeks:Number(raw.weeks)||8,start:raw.start||today,exam:raw.exam||'',course:String(raw.course||'Lộ trình IELTS cùng MS HIEN').slice(0,100)};
  if(![10,20,30,40,60,90].includes(p.minutes))throw Error('Chọn thời gian rảnh từ 10 đến 90 phút.');
  if(!p.days.length||p.days.some(d=>!Number.isInteger(d)||d<0||d>6))throw Error('Em chọn ít nhất một ngày có thể học nhé.');
  if(!['balanced','reading','listening','writing','speaking'].includes(p.priority))throw Error('Kỹ năng ưu tiên chưa hợp lệ.');
