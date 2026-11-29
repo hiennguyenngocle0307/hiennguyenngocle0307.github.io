@@ -1,0 +1,3571 @@
+{
+  "passages": [
+    {
+      "id": "c18-t1-p1",
+      "title": "Reading Passage 1",
+      "book": 18,
+      "test": 1,
+      "part": 1,
+      "mode": "guided",
+      "cards": [
+        {
+          "id": "c18-t1-p1-hollow",
+          "word": "hollow",
+          "en": "empty inside",
+          "vi": "rỗng ở bên trong",
+          "quote": "Peer inside and you see the tubes are completely hollow, the roots of dozens of strawberry plants dangling down inside them.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 6 · c18-t1-p1-q1"
+        },
+        {
+          "id": "c18-t1-p1-aromatic",
+          "word": "aromatic",
+          "en": "having a noticeable pleasant smell",
+          "vi": "có mùi thơm",
+          "quote": "From identical vertical tubes nearby burst row upon row of lettuces; near those are aromatic herbs, such as basil, sage and peppermint.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 6 · c18-t1-p1-q1"
+        },
+        {
+          "id": "c18-t1-p1-harvest",
+          "word": "harvest",
+          "en": "to gather crops when they are ready",
+          "vi": "thu hoạch",
+          "quote": "When the remaining two thirds of the vast open area are in production, 20 staff will harvest up to 1,000 kg of perhaps 35 different varieties of fruit and vegetables, every day.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 6 · c18-t1-p1-q2"
+        },
+        {
+          "id": "c18-t1-p1-agriculture",
+          "word": "agriculture",
+          "en": "the practice of growing crops and raising animals",
+          "vi": "nông nghiệp",
+          "quote": "Inner-city agriculture is booming from Shanghai to Detroit and Tokyo to Bangkok.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 8 · c18-t1-p1-q8"
+        },
+        {
+          "id": "c18-t1-p1-significant",
+          "word": "significant",
+          "en": "important; in research, meeting a stated statistical criterion",
+          "vi": "đáng kể; có ý nghĩa thống kê trong ngữ cảnh nghiên cứu",
+          "quote": "‘In the urban environment you’re working with very significant practical constraints, clearly, on what you can do and where.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 6 · c18-t1-p1-q3"
+        },
+        {
+          "id": "c18-t1-p1-nevertheless",
+          "word": "Nevertheless",
+          "en": "despite what has just been said",
+          "vi": "tuy nhiên; dù vậy",
+          "quote": "Nevertheless, urban farming of the kind being practised in Paris is one part of a bigger and fast-changing picture that is bringing food production closer to our lives.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 10 · c18-t1-p1-q13"
+        }
+      ]
+    },
+    {
+      "id": "c18-t1-p2",
+      "title": "Reading Passage 2",
+      "book": 18,
+      "test": 1,
+      "part": 2,
+      "mode": "guided",
+      "cards": [
+        {
+          "id": "c18-t1-p2-timber",
+          "word": "timber",
+          "en": "wood prepared or suitable for building",
+          "vi": "gỗ dùng trong xây dựng",
+          "quote": "In the past, Pennsylvania landowners were solely interested in the value of their trees as high-quality timber.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 10 · c18-t1-p2-q14"
+        },
+        {
+          "id": "c18-t1-p2-legacy",
+          "word": "legacy",
+          "en": "a lasting effect left by the past",
+          "vi": "di sản; hệ quả để lại từ trước",
+          "quote": "This practice, called ‘high-grading’, has left a legacy of ‘low-use wood’ in the forests.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 10 · c18-t1-p2-q14"
+        },
+        {
+          "id": "c18-t1-p2-stems",
+          "word": "stems",
+          "en": "the main supporting parts of plants or trees",
+          "vi": "thân cây",
+          "quote": "The norm was to remove the stems of highest quality and leave behind poorly formed trees that were not as well suited to the site where they grew.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 10 · c18-t1-p2-q14"
+        },
+        {
+          "id": "c18-t1-p2-habitats",
+          "word": "habitats",
+          "en": "the natural place in which an organism lives",
+          "vi": "môi trường sống tự nhiên",
+          "quote": "In addition, trees with many cavities are extremely important habitats for insect predators like woodpeckers, bats and small mammals.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 14 · c18-t1-p2-q24"
+        },
+        {
+          "id": "c18-t1-p2-species",
+          "word": "species",
+          "en": "a group of organisms of the same biological kind",
+          "vi": "loài",
+          "quote": "For example, many species like hawthorn provide food for wildlife.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 14 · c18-t1-p2-q25"
+        },
+        {
+          "id": "c18-t1-p2-disease",
+          "word": "disease",
+          "en": "an illness affecting an organism",
+          "vi": "bệnh",
+          "quote": "Likewise, if the tree suffers from black knot disease, its value for timber decreases, but to a woodworker interested inmaking bowls, it brings an opportunity for a unique and beautiful piece of art.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 11 · c18-t1-p2-q15"
+        }
+      ]
+    },
+    {
+      "id": "c18-t1-p3",
+      "title": "Reading Passage 3",
+      "book": 18,
+      "test": 1,
+      "part": 3,
+      "mode": "guided",
+      "cards": [
+        {
+          "id": "c18-t1-p3-orbit",
+          "word": "orbit",
+          "en": "a curved path around a planet or other body",
+          "vi": "quỹ đạo",
+          "quote": "Even as our ability to monitor space objects increases, so too does the total number of items in orbit.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 15 · c18-t1-p3-q27"
+        },
+        {
+          "id": "c18-t1-p3-debris",
+          "word": "Debris",
+          "en": "scattered remains or pieces of unwanted material",
+          "vi": "mảnh vỡ; rác vụn",
+          "quote": "International groups such as the Inter-Agency Space Debris Coordination Committee have developed guidelines on space sustainability.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 15 · c18-t1-p3-q27"
+        },
+        {
+          "id": "c18-t1-p3-collisions",
+          "word": "collisions",
+          "en": "events in which objects strike one another",
+          "vi": "các vụ va chạm",
+          "quote": "That would alleviate the need for many of the unnecessary manoeuvres that are carried out to avoid potential collisions.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 19 · c18-t1-p3-q36"
+        },
+        {
+          "id": "c18-t1-p3-satellites",
+          "word": "satellites",
+          "en": "objects that move around a planet",
+          "vi": "vệ tinh",
+          "quote": "‘They are probably not going to spend money to remove their satellites from space.’",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 18 · c18-t1-p3-q35"
+        },
+        {
+          "id": "c18-t1-p3-threat",
+          "word": "threat",
+          "en": "something that could cause damage or harm",
+          "vi": "mối đe dọa",
+          "quote": "That means companies, governments and other players in space are collaborating in new ways to avoid a shared threat.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 15 · c18-t1-p3-q27"
+        },
+        {
+          "id": "c18-t1-p3-resource",
+          "word": "resource",
+          "en": "a supply or asset that can be used",
+          "vi": "nguồn lực; tài nguyên",
+          "quote": "Jah describes himself as a space environmentalist: ‘I want to make space a place that is safe to operate, that is free and useful for generations to come.’ Until that happens, he argues, the space community will continue devolving into a tragedy in which all spaceflight operators are polluting a common resource.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 16 · c18-t1-p3-q28"
+        }
+      ]
+    },
+    {
+      "id": "c18-t2-p1",
+      "title": "Reading Passage 1",
+      "book": 18,
+      "test": 2,
+      "part": 1,
+      "mode": "guided",
+      "cards": [
+        {
+          "id": "c18-t2-p1-primitive",
+          "word": "primitive",
+          "en": "simple and from an early stage of development",
+          "vi": "thô sơ; sơ khai",
+          "quote": "This theory was widely popularized by the antiquarian William Stukeley, who had unearthed primitive graves at the site.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 24 · c18-t2-p1-q11"
+        },
+        {
+          "id": "c18-t2-p1-consensus",
+          "word": "consensus",
+          "en": "general agreement among a group",
+          "vi": "sự đồng thuận",
+          "quote": "While there is consensus among the majority of modern scholars that Stonehenge once served the function of burial ground, they have yet to determine what other purposes it had.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 23 · c18-t2-p1-q7"
+        },
+        {
+          "id": "c18-t2-p1-burial",
+          "word": "burial",
+          "en": "the act of placing a dead body in the ground",
+          "vi": "việc chôn cất",
+          "quote": "While there is consensus among the majority of modern scholars that Stonehenge once served the function of burial ground, they have yet to determine what other purposes it had.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 23 · c18-t2-p1-q7"
+        },
+        {
+          "id": "c18-t2-p1-artefacts",
+          "word": "artefacts",
+          "en": "objects made by people, especially from the past",
+          "vi": "hiện vật do con người tạo ra",
+          "quote": "Bones, tools and other artefacts found on the site seem to support this hypothesis.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 25 · c18-t2-p1-q12"
+        },
+        {
+          "id": "c18-t2-p1-hypothesis",
+          "word": "hypothesis",
+          "en": "a proposed explanation that can be tested",
+          "vi": "giả thuyết",
+          "quote": "Bones, tools and other artefacts found on the site seem to support this hypothesis.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 25 · c18-t2-p1-q12"
+        },
+        {
+          "id": "c18-t2-p1-theory",
+          "word": "theory",
+          "en": "an organised explanation of how or why something happens",
+          "vi": "lý thuyết",
+          "quote": "This theory was widely popularized by the antiquarian William Stukeley, who had unearthed primitive graves at the site.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 24 · c18-t2-p1-q11"
+        }
+      ]
+    },
+    {
+      "id": "c18-t2-p2",
+      "title": "Reading Passage 2",
+      "book": 18,
+      "test": 2,
+      "part": 2,
+      "mode": "guided",
+      "cards": [
+        {
+          "id": "c18-t2-p2-specialised",
+          "word": "specialised",
+          "en": "designed for a particular purpose or area",
+          "vi": "chuyên biệt; chuyên môn hóa",
+          "quote": "True, these prodigious accomplishments are all in so-called narrow Al, where machines perform highly specialised tasks.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 26 · c18-t2-p2-q14"
+        },
+        {
+          "id": "c18-t2-p2-accomplishments",
+          "word": "accomplishments",
+          "en": "things successfully achieved",
+          "vi": "thành tựu",
+          "quote": "True, these prodigious accomplishments are all in so-called narrow Al, where machines perform highly specialised tasks.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 26 · c18-t2-p2-q14"
+        },
+        {
+          "id": "c18-t2-p2-artificial",
+          "word": "artificial",
+          "en": "made by people rather than occurring naturally",
+          "vi": "nhân tạo",
+          "quote": "By mid-century, we may have artificial general intelligence (AGI) – machines that can achieve human-level performance on the full range of tasks that we ourselves can tackle.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 26 · c18-t2-p2-q14"
+        },
+        {
+          "id": "c18-t2-p2-intelligence",
+          "word": "intelligence",
+          "en": "the ability to learn, understand and reason",
+          "vi": "trí thông minh",
+          "quote": "Machines will be free of many of the physical constraints on human intelligence.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 26 · c18-t2-p2-q15"
+        },
+        {
+          "id": "c18-t2-p2-consequences",
+          "word": "consequences",
+          "en": "a result of an action or situation",
+          "vi": "hệ quả",
+          "quote": "Folklore is full of tales of people who ask for the wrong thing, with disastrous consequences – King Midas, for example, might have wished that everything he touched turned to gold, but didn’t really intend this to apply to his breakfast.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 27 · c18-t2-p2-q16"
+        },
+        {
+          "id": "c18-t2-p2-resources",
+          "word": "resources",
+          "en": "a supply or asset that can be used",
+          "vi": "nguồn lực; tài nguyên",
+          "quote": "Al already has some input into how resources are used in our National Health Service (NHS) here in the UK, for example.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 31 · c18-t2-p2-q24"
+        }
+      ]
+    },
+    {
+      "id": "c18-t2-p3",
+      "title": "Reading Passage 3",
+      "book": 18,
+      "test": 2,
+      "part": 3,
+      "mode": "guided",
+      "cards": [
+        {
+          "id": "c18-t2-p3-transition",
+          "word": "transition",
+          "en": "a change from one state or period to another",
+          "vi": "sự chuyển tiếp",
+          "quote": "The Renaissance marked the transition from the 15th century to modernity and took place after the spread of the plague in the 14th century, which caused a global crisis resulting in some 200 million deaths across Europe and Asia.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 33 · c18-t2-p3-q28"
+        },
+        {
+          "id": "c18-t2-p3-embodied",
+          "word": "embodied",
+          "en": "expressed or represented an idea in a clear form",
+          "vi": "hiện thân; thể hiện rõ",
+          "quote": "A true Renaissance man, he embodied scientific spirit, artistic talent and humanist sensibilities.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 33 · c18-t2-p3-q27"
+        },
+        {
+          "id": "c18-t2-p3-sustainable",
+          "word": "sustainable",
+          "en": "able to continue without exhausting resources",
+          "vi": "bền vững",
+          "quote": "Many scholars think that the compact city, built upwards instead of outwards, integrated with nature (especially water systems), with efficient transport infrastructure, could help modern cities become more efficient and sustainable.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 38 · c18-t2-p3-q40"
+        },
+        {
+          "id": "c18-t2-p3-infrastructure",
+          "word": "infrastructure",
+          "en": "basic systems and facilities needed by a society",
+          "vi": "cơ sở hạ tầng",
+          "quote": "Many scholars think that the compact city, built upwards instead of outwards, integrated with nature (especially water systems), with efficient transport infrastructure, could help modern cities become more efficient and sustainable.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 38 · c18-t2-p3-q40"
+        },
+        {
+          "id": "c18-t2-p3-urban",
+          "word": "urban",
+          "en": "relating to a town or city",
+          "vi": "thuộc đô thị",
+          "quote": "Today, Leonardo’s ideas are not simply valid, they actually suggest a way forward for urban planning.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 38 · c18-t2-p3-q40"
+        },
+        {
+          "id": "c18-t2-p3-extinctions",
+          "word": "extinctions",
+          "en": "the disappearance of an entire species",
+          "vi": "sự tuyệt chủng",
+          "quote": "Today, the world is on the cusp of a climate crisis, which is predicted to cause widespread displacement, extinctions and deaths, if left unaddressed",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 33 · c18-t2-p3-q28"
+        }
+      ]
+    },
+    {
+      "id": "c18-t3-p1",
+      "title": "Reading Passage 1",
+      "book": 18,
+      "test": 3,
+      "part": 1,
+      "mode": "guided",
+      "cards": [
+        {
+          "id": "c18-t3-p1-durability",
+          "word": "durability",
+          "en": "the ability to last and resist damage",
+          "vi": "độ bền",
+          "quote": "Fly ash, a byproduct of coal-burning power plants, can be incorporated into concrete mixes to make up as much as 15 to 30% of the cement, without harming the strength or durability of the resulting mix.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 39 · c18-t3-p1-q1"
+        },
+        {
+          "id": "c18-t3-p1-byproduct",
+          "word": "byproduct",
+          "en": "a secondary product of a process",
+          "vi": "sản phẩm phụ",
+          "quote": "Fly ash, a byproduct of coal-burning power plants, can be incorporated into concrete mixes to make up as much as 15 to 30% of the cement, without harming the strength or durability of the resulting mix.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 39 · c18-t3-p1-q1"
+        },
+        {
+          "id": "c18-t3-p1-alternatives",
+          "word": "alternatives",
+          "en": "other possible choices",
+          "vi": "những phương án thay thế",
+          "quote": "Fly ash and slag from iron ore are possible alternatives to cement in a concrete mix.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 39 · c18-t3-p1-q1"
+        },
+        {
+          "id": "c18-t3-p1-manufacture",
+          "word": "manufacture",
+          "en": "to make goods, usually on a large scale",
+          "vi": "sản xuất",
+          "quote": "The sheer scale of manufacture is so huge, that is the issue.’",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 44 · c18-t3-p1-q13"
+        },
+        {
+          "id": "c18-t3-p1-resource",
+          "word": "resource",
+          "en": "a supply or asset that can be used",
+          "vi": "nguồn lực; tài nguyên",
+          "quote": "Making buildings from wood may seem like a rather medieval idea, but climate change is driving architects to turn to treated timber as a possible resource.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 41 · c18-t3-p1-q5"
+        },
+        {
+          "id": "c18-t3-p1-relatively",
+          "word": "relatively",
+          "en": "in comparison with something else",
+          "vi": "tương đối",
+          "quote": "Not only are the ingredients of concrete relatively cheap and found in abundance in most places around the globe, the stuff itself has marvellous properties.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 40 · c18-t3-p1-q3"
+        }
+      ]
+    },
+    {
+      "id": "c18-t3-p2",
+      "title": "Reading Passage 2",
+      "book": 18,
+      "test": 3,
+      "part": 2,
+      "mode": "guided",
+      "cards": [
+        {
+          "id": "c18-t3-p2-emissions",
+          "word": "emissions",
+          "en": "substances released into the air",
+          "vi": "khí thải; chất phát thải",
+          "quote": "Astonishingly, an unmodified Doble Model E runs clean enough to pass the emissions laws in California today, and they are pretty strict.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 50 · c18-t3-p2-q26"
+        },
+        {
+          "id": "c18-t3-p2-prototype",
+          "word": "prototype",
+          "en": "an early model used to test a design",
+          "vi": "nguyên mẫu",
+          "quote": "Though it did not run well, the Doble brothers went on to build a second and third prototype in the following years.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 48 · c18-t3-p2-q22"
+        },
+        {
+          "id": "c18-t3-p2-negligible",
+          "word": "negligible",
+          "en": "so small that it has little practical importance",
+          "vi": "không đáng kể",
+          "quote": "As the new Doble steamer was further developed and tested, its maximum speed was pushed to over a hundred miles per hour, and it achieved about fifteen miles per gallon of kerosene with negligible emissions.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 49 · c18-t3-p2-q24"
+        },
+        {
+          "id": "c18-t3-p2-sluggish",
+          "word": "sluggish",
+          "en": "moving or responding slowly",
+          "vi": "chậm chạp; ì ạch",
+          "quote": "• …Abner Doble delivered unhappy news to those eagerly awaiting the delivery of their modern new cars. • Those buyers who received the handful of completed cars complained that the vehicles were sluggish and erratic, sometimes going in reverse when they should go forward. • … still plagued with serious glitches.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 46 · c18-t3-p2-q18"
+        },
+        {
+          "id": "c18-t3-p2-erratic",
+          "word": "erratic",
+          "en": "not regular or predictable",
+          "vi": "thất thường; không ổn định",
+          "quote": "• …Abner Doble delivered unhappy news to those eagerly awaiting the delivery of their modern new cars. • Those buyers who received the handful of completed cars complained that the vehicles were sluggish and erratic, sometimes going in reverse when they should go forward. • … still plagued with serious glitches.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 46 · c18-t3-p2-q18"
+        },
+        {
+          "id": "c18-t3-p2-phased-out",
+          "word": "phased out",
+          "en": "gradually stopped being used",
+          "vi": "dần bị loại bỏ",
+          "quote": "But in 1912 General Motors introduced the electric starter, and over the following few years steam power was gradually phased out.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 47 · c18-t3-p2-q21"
+        }
+      ]
+    },
+    {
+      "id": "c18-t3-p3",
+      "title": "Reading Passage 3",
+      "book": 18,
+      "test": 3,
+      "part": 3,
+      "mode": "guided",
+      "cards": [
+        {
+          "id": "c18-t3-p3-literacy",
+          "word": "literacy",
+          "en": "the ability to read and write",
+          "vi": "khả năng đọc viết",
+          "quote": "For three students, even these literacy demands are beyond them.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 50 · c18-t3-p3-q27"
+        },
+        {
+          "id": "c18-t3-p3-tentative",
+          "word": "tentative",
+          "en": "not yet certain or final",
+          "vi": "tạm thời; chưa chắc chắn",
+          "quote": "The teacher can ask the No Fear group to identify the key characters and maybe provide a tentative plot summary.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 50 · c18-t3-p3-q27"
+        },
+        {
+          "id": "c18-t3-p3-evidence",
+          "word": "evidence",
+          "en": "information that supports or challenges a claim",
+          "vi": "bằng chứng",
+          "quote": "There is limited empirical evidence to suggest that streaming results in better outcomes for students.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 53 · c18-t3-p3-q31"
+        },
+        {
+          "id": "c18-t3-p3-research",
+          "word": "Research",
+          "en": "systematic investigation to develop knowledge",
+          "vi": "nghiên cứu",
+          "quote": "Professor John Hattie, director of the Melbourne Education Research Institute, notes that “tracking has minimal effects on learning outcomes’.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 53 · c18-t3-p3-q31"
+        },
+        {
+          "id": "c18-t3-p3-effective",
+          "word": "effective",
+          "en": "producing the intended result",
+          "vi": "có hiệu lực; đạt kết quả mong muốn",
+          "quote": "If we accept this model, it follows that streaming students with similar ZPDs would be an efficient and effective solution.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 55 · c18-t3-p3-q36"
+        },
+        {
+          "id": "c18-t3-p3-theory",
+          "word": "theory",
+          "en": "an organised explanation of how or why something happens",
+          "vi": "lý thuyết",
+          "quote": "A crucial aspect of constructivist theory is the role of the MKO – ‘more-knowledgeable other’ – in knowledge construction.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 55 · c18-t3-p3-q37"
+        }
+      ]
+    },
+    {
+      "id": "c18-t4-p1",
+      "title": "Reading Passage 1",
+      "book": 18,
+      "test": 4,
+      "part": 1,
+      "mode": "guided",
+      "cards": [
+        {
+          "id": "c18-t4-p1-drainage",
+          "word": "drainage",
+          "en": "the removal of excess water",
+          "vi": "sự thoát nước",
+          "quote": "Research also indicates that green roofs can be integrated with drainage systems on the ground, such as street trees, so that the water is managed better and the built environment is made more sustainable.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 58 · c18-t4-p1-q4"
+        },
+        {
+          "id": "c18-t4-p1-landscaping",
+          "word": "landscaping",
+          "en": "planning and arranging outdoor land and plants",
+          "vi": "việc thiết kế cảnh quan",
+          "quote": "Those responsible for maintaining buildings may have to acquire new skills, such as landscaping, and in some cases, volunteers may be needed to help out.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 57 · c18-t4-p1-q1"
+        },
+        {
+          "id": "c18-t4-p1-biodiversity",
+          "word": "biodiversity",
+          "en": "the variety of living organisms in an area",
+          "vi": "đa dạng sinh học",
+          "quote": "There are also combinations of green roofs with solar panels, and ‘brown roofs’ which are wilder in nature and maximise biodiversity.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 62 · c18-t4-p1-q12"
+        },
+        {
+          "id": "c18-t4-p1-habitats",
+          "word": "habitats",
+          "en": "the natural place in which an organism lives",
+          "vi": "môi trường sống tự nhiên",
+          "quote": "Among the benefits are saving on energy costs, mitigating the risk of floods, making habitats for urban wildlife, tackling air pollution and even growing food.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 59 · c18-t4-p1-q6"
+        },
+        {
+          "id": "c18-t4-p1-sustainable",
+          "word": "sustainable",
+          "en": "able to continue without exhausting resources",
+          "vi": "bền vững",
+          "quote": "If the trend continues, it could create new jobs and a more vibrant and sustainable local food economy – alongside many other benefits",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 62 · c18-t4-p1-q12"
+        },
+        {
+          "id": "c18-t4-p1-urban",
+          "word": "urban",
+          "en": "relating to a town or city",
+          "vi": "thuộc đô thị",
+          "quote": "Toronto, Canada, has policies dating from the 1990s, encouraging the development of urban farms on rooftops.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 57 · c18-t4-p1-q2"
+        }
+      ]
+    },
+    {
+      "id": "c18-t4-p2",
+      "title": "Reading Passage 2",
+      "book": 18,
+      "test": 4,
+      "part": 2,
+      "mode": "guided",
+      "cards": [
+        {
+          "id": "c18-t4-p2-innate",
+          "word": "innate",
+          "en": "present naturally from birth",
+          "vi": "bẩm sinh",
+          "quote": "This group had inferred that success or failure is due to innate ability, and this ‘fixed mindset’ had led them to fear of failure and lack of effort.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 64 · c18-t4-p2-q16"
+        },
+        {
+          "id": "c18-t4-p2-supplanted",
+          "word": "supplanted",
+          "en": "replaced by something else",
+          "vi": "bị thay thế",
+          "quote": "The concept of intelligence as something innate has been supplanted by the idea that intelligence is not fixed, and that, with the right training, we can be the authors of our own cognitive capabilities.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 63 · c18-t4-p2-q14"
+        },
+        {
+          "id": "c18-t4-p2-cognitive",
+          "word": "cognitive",
+          "en": "relating to thinking and understanding",
+          "vi": "thuộc nhận thức",
+          "quote": "Psychologist Alfred Binet, the developer of the first intelligence tests, was one of many 19th-century scientists who held that earlier view and sought to quantify cognitive ability.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 63 · c18-t4-p2-q14"
+        },
+        {
+          "id": "c18-t4-p2-evidence",
+          "word": "evidence",
+          "en": "information that supports or challenges a claim",
+          "vi": "bằng chứng",
+          "quote": "Recent evidence would suggest that growth mindset interventions are not the elixir of student learning that its proponents claim it to be.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 67 · c18-t4-p2-q25"
+        },
+        {
+          "id": "c18-t4-p2-intelligence",
+          "word": "intelligence",
+          "en": "the ability to learn, understand and reason",
+          "vi": "trí thông minh",
+          "quote": "Instead, educators such as John Dewey argued that every child’s intelligence could be developed, given the right environment.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 63 · c18-t4-p2-q14"
+        },
+        {
+          "id": "c18-t4-p2-experiment",
+          "word": "experiment",
+          "en": "a test designed to investigate an idea",
+          "vi": "thí nghiệm",
+          "quote": "In one key experiment, Dweck divided a group of 10- to 12-year-olds into two groups.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 64 · c18-t4-p2-q16"
+        }
+      ]
+    },
+    {
+      "id": "c18-t4-p3",
+      "title": "Reading Passage 3",
+      "book": 18,
+      "test": 4,
+      "part": 3,
+      "mode": "guided",
+      "cards": [
+        {
+          "id": "c18-t4-p3-controversy",
+          "word": "controversy",
+          "en": "strong public disagreement about something",
+          "vi": "cuộc tranh luận; sự tranh cãi",
+          "quote": "His book on the subject, The Origin of Continents and Oceans, went through four editions and was the focus of an international controversy in his lifetime and for some years after his death.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 68 · c18-t4-p3-q27"
+        },
+        {
+          "id": "c18-t4-p3-plausible",
+          "word": "plausible",
+          "en": "seeming reasonable or possible",
+          "vi": "có vẻ hợp lý; có thể xảy ra",
+          "quote": "Wegener showed in great detail how such continental movements were plausible and how they worked, using evidence from a large number of sciences including geology, geophysics, palaeontology, and climatology.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 69 · c18-t4-p3-q29"
+        },
+        {
+          "id": "c18-t4-p3-expedition",
+          "word": "expedition",
+          "en": "an organised journey for a specific purpose",
+          "vi": "chuyến thám hiểm",
+          "quote": "Between 1906 and 1908 he had taken part in a highly publicized and extremely dangerous expedition to the coast of northeast Greenland.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 71 · c18-t4-p3-q35"
+        },
+        {
+          "id": "c18-t4-p3-coherent",
+          "word": "coherent",
+          "en": "clear and logically connected",
+          "vi": "mạch lạc; nhất quán",
+          "quote": "We plan, think, and act, often with apparent freedom, but most of the time our lives ‘happen to us’, and we only retrospectively turn this happenstance into a coherent narrative of fulfilled intentions.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 74 · c18-t4-p3-q40"
+        },
+        {
+          "id": "c18-t4-p3-evidence",
+          "word": "evidence",
+          "en": "information that supports or challenges a claim",
+          "vi": "bằng chứng",
+          "quote": "Wegener showed in great detail how such continental movements were plausible and how they worked, using evidence from a large number of sciences including geology, geophysics, palaeontology, and climatology.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 69 · c18-t4-p3-q29"
+        },
+        {
+          "id": "c18-t4-p3-theory",
+          "word": "theory",
+          "en": "an organised explanation of how or why something happens",
+          "vi": "lý thuyết",
+          "quote": "Wegener proposed this theory in 1912 and developed it extensively for nearly 20 years.",
+          "paragraphIndex": null,
+          "sourceNote": "guided · Trích đoạn lời giải Cambridge 18 trong hệ thống; chưa có toàn văn. Giai Cambridge 18.pdf · 68 · c18-t4-p3-q27"
+        }
+      ]
+    },
+    {
+      "id": "c19-t1-p1",
+      "title": "How tennis rackets have changed",
+      "book": 19,
+      "test": 1,
+      "part": 1,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c19-t1-p1-synthetics",
+          "word": "synthetics",
+          "en": "made through a chemical or artificial process",
+          "vi": "tổng hợp; nhân tạo",
+          "quote": "Of the synthetics, co-polyester is by far the most widely used.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 1 · Đoạn 8 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p1-modification",
+          "word": "modification",
+          "en": "a change made to improve or adapt something",
+          "vi": "sự điều chỉnh; thay đổi",
+          "quote": "However, within a decade or two, racket modification became a regularity.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 1 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p1-customised",
+          "word": "customised",
+          "en": "made or changed to suit a particular user",
+          "vi": "được điều chỉnh theo nhu cầu riêng",
+          "quote": "Touring professionals have their rackets customised to their specific needs,’says Colin Triplow, a UK-based professional racket stringer.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 1 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p1-tension",
+          "word": "tension",
+          "en": "the degree to which a string is pulled tight",
+          "vi": "độ căng của dây",
+          "quote": "The former is far more common than the latter: the choice of the strings and the tension with which they are installed is something that nearly all professional players experiment with.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 1 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p1-competitive-advantage",
+          "word": "competitive advantage",
+          "en": "a feature that helps someone outperform rivals",
+          "vi": "lợi thế cạnh tranh",
+          "quote": "As a result, players and their teams are becoming increasingly creative with the modifications to their rackets as they look to maximise their competitive advantage.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 1 · Đoạn 4 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p1-elite",
+          "word": "elite",
+          "en": "the people regarded as the best in a field",
+          "vi": "nhóm hàng đầu; giới tinh hoa",
+          "quote": "It's a highly important part of performance maximisation.'Consequently, the specific rackets used by the world’s elite are not actually readily available to the public; rather, each racket is individually made to suit the player who uses it.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 1 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p1-experimented",
+          "word": "experimented",
+          "en": "a test designed to investigate an idea",
+          "vi": "thí nghiệm",
+          "quote": "They explain how they have adjusted not only racket length, but even experimented with different kinds of paint.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 1 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p1-indicate",
+          "word": "indicate",
+          "en": "to show or suggest something",
+          "vi": "cho thấy; gợi ra",
+          "quote": "Studies indicate that the average spin from a co-polyester string is 25%greater than that from natural string or other synthetics.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 1 · Đoạn 8 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c19-t1-p2",
+      "title": "The pirates of the ancient Mediterranean",
+      "book": 19,
+      "test": 1,
+      "part": 2,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c19-t1-p2-pursuers",
+          "word": "pursuers",
+          "en": "people who chase someone",
+          "vi": "những người truy đuổi",
+          "quote": "In the first and second millennia BCE, pirates sailed around the Mediterranean, attacking ships and avoiding pursuers",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 2 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p2-millennia",
+          "word": "millennia",
+          "en": "periods of one thousand years",
+          "vi": "các thiên niên kỷ",
+          "quote": "In the first and second millennia BCE, pirates sailed around the Mediterranean, attacking ships and avoiding pursuers",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 2 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p2-ancient",
+          "word": "ancient",
+          "en": "belonging to the very distant past",
+          "vi": "cổ đại",
+          "quote": "The ancient Greek world's experience of piracy was different from that of Egyptian rulers.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 2 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p2-civilisation",
+          "word": "civilisation",
+          "en": "a society with developed social organisation",
+          "vi": "nền văn minh",
+          "quote": "Although piracy in the Mediterranean is first recorded in ancient Egypt during the reign of Pharaoh Amenhotep III (c 1390-1353 BCE), it is reasonable to assume it predated this powerful civilisation.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 2 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p2-resources",
+          "word": "resources",
+          "en": "a supply or asset that can be used",
+          "vi": "nguồn lực; tài nguyên",
+          "quote": "In the ancient times, the inhabitants of these areas relied heavily on marine resources, including fish and salt.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 2 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p2-agriculture",
+          "word": "agriculture",
+          "en": "the practice of growing crops and raising animals",
+          "vi": "nông nghiệp",
+          "quote": "Pirate raids provided a steady source of slaves, essential for Rome’s agriculture and mining industries.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 2 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p2-predominantly",
+          "word": "predominantly",
+          "en": "mainly or for the most part",
+          "vi": "chủ yếu",
+          "quote": "While the Mediterranean region is predominantly fertile, some parts are rugged and hilly, even mountainous.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 2 · Đoạn 3 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c19-t1-p3",
+      "title": "The persistence and peril of misinformation",
+      "book": 19,
+      "test": 1,
+      "part": 3,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c19-t1-p3-misinformation",
+          "word": "Misinformation",
+          "en": "false or inaccurate information",
+          "vi": "thông tin sai lệch",
+          "quote": "Misinformation arises as a result of human fallibility and human information needs.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 3 · Đoạn 8 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p3-falsehoods",
+          "word": "falsehoods",
+          "en": "statements or claims that are not true",
+          "vi": "những điều sai sự thật",
+          "quote": "Brian Southwell looks at how human brains verify information and discusses some of the challenges of battling widespread falsehoods Misinformation-both deliberately promoted and accidentally shared-is perhaps an inevitable part of the world in which we live, but it is not a new problem.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p3-verify",
+          "word": "verify",
+          "en": "to check whether something is true or accurate",
+          "vi": "kiểm chứng",
+          "quote": "Descartes argued that a person only accepts or rejects information after considering its truth or falsehood; Spinoza argued that people accept all encountered information(or misinformation)by default and then subsequently verify or reject it through a separate cognitive process.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 3 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p3-cognitive",
+          "word": "cognitive",
+          "en": "relating to thinking and understanding",
+          "vi": "thuộc nhận thức",
+          "quote": "Descartes argued that a person only accepts or rejects information after considering its truth or falsehood; Spinoza argued that people accept all encountered information(or misinformation)by default and then subsequently verify or reject it through a separate cognitive process.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 3 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p3-resources",
+          "word": "resources",
+          "en": "a supply or asset that can be used",
+          "vi": "nguồn lực; tài nguyên",
+          "quote": "This leads us to our third observation: a campaign to correct misinformation, even if rhetorically compelling, requires resources and planning to accomplish necessary reach and frequency.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 3 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p3-perceptions",
+          "word": "perceptions",
+          "en": "the way something is noticed or understood",
+          "vi": "sự nhận thức; cách nhìn",
+          "quote": "In other words, we worry that misinformation might lead people to hold mis perceptions(or false beliefs)and that these mis perceptions, especially when they occur among large groups of people, may have detrimental, downstream consequences for health, social harmony, and the political climate.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 3 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p3-evidence",
+          "word": "evidence",
+          "en": "information that supports or challenges a claim",
+          "vi": "bằng chứng",
+          "quote": "In recent decades, empirical evidence from the research teams of Erik Asp of the University of Chicago and Daniel Gilbert at Harvard University, among others, has supported Spinoza’s account: people appear to encode all new information as if it were true, even if only momentarily, and later tag the information as being either true or false, a pattern that seems consistent with the observation that mental resources for skepticism physically reside in a different part of the brain than the resources used in perceiving and encoding.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 3 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t1-p3-research",
+          "word": "research",
+          "en": "systematic investigation to develop knowledge",
+          "vi": "nghiên cứu",
+          "quote": "The main worry regarding misinformation is its potential to unduly influence attitudes and behavior, leading people to think and act differently than they would if they were correctly informed, as suggested by the research teams of Stephan Lew an dow sky of the University of Bristol and Elizabeth Marsh of Duke University, among others.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 1 · Passage 3 · Đoạn 3 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c19-t2-p1",
+      "title": "The Industrial Revolution in Britain",
+      "book": 19,
+      "test": 2,
+      "part": 1,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c19-t2-p1-agrarian",
+          "word": "agrarian",
+          "en": "relating to farming and agricultural society",
+          "vi": "thuộc nông nghiệp",
+          "quote": "In Britain, it was a period when a largely rural, agrarian*society was transformed into an industrialised, urban one.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p1-industrialised",
+          "word": "industrialised",
+          "en": "developed through large-scale industry",
+          "vi": "được công nghiệp hóa",
+          "quote": "In Britain, it was a period when a largely rural, agrarian*society was transformed into an industrialised, urban one.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p1-urban",
+          "word": "urban",
+          "en": "relating to a town or city",
+          "vi": "thuộc đô thị",
+          "quote": "In Britain, it was a period when a largely rural, agrarian*society was transformed into an industrialised, urban one.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p1-innovations",
+          "word": "innovations",
+          "en": "a new idea, method or product put into use",
+          "vi": "sự đổi mới",
+          "quote": "Starting in the mid-1700s, innovations like the spinning jenny and the power loom made weaving cloth and spinning yarn and thread much easier.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 1 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p1-significant",
+          "word": "significant",
+          "en": "important; in research, meeting a stated statistical criterion",
+          "vi": "đáng kể; có ý nghĩa thống kê trong ngữ cảnh nghiên cứu",
+          "quote": "This rapid urbanisation brought significant challenges, as overcrowded cities suffered from pollution and inadequate sanitation.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 1 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p1-efficient",
+          "word": "efficient",
+          "en": "working with little waste of time or resources",
+          "vi": "hiệu quả về nguồn lực",
+          "quote": "Inthe 1760s, the Scottish engineer James Watt started to adapt one of Newcomen's models, and succeeded in making it far more efficient.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 1 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p1-effective",
+          "word": "effective",
+          "en": "producing the intended result",
+          "vi": "có hiệu lực; đạt kết quả mong muốn",
+          "quote": "As the speed of the new locomotives increased, it was essential to have a fast and effective means of avoiding collisions.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 1 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p1-relatively",
+          "word": "relatively",
+          "en": "in comparison with something else",
+          "vi": "tương đối",
+          "quote": "With these machines, relatively little labour was required to produce cloth, and the new, me chan is ed textile factories that opened around the country were quickly able to meet customer demand for cloth both at home and abroad. *agrarian: relating to the land, especially the use of land for farming The British iron industry also underwent major change as it adopted new innovations.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 1 · Đoạn 3 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c19-t2-p2",
+      "title": "Athletes and stress",
+      "book": 19,
+      "test": 2,
+      "part": 2,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c19-t2-p2-withdrawal",
+          "word": "withdrawal",
+          "en": "the act of leaving a competition or activity",
+          "vi": "việc rút khỏi cuộc thi hoặc hoạt động",
+          "quote": "This is something that British tennis player Emma Raducanu wrote about on social media following her withdrawal from the 2021 Wimbledon tournament.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 2 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p2-psychological",
+          "word": "psychological",
+          "en": "relating to the mind and emotions",
+          "vi": "thuộc tâm lý",
+          "quote": "Developing psychological skills, such as visualisation, can also help decrease physiological responses to threat.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 2 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p2-stress",
+          "word": "stress",
+          "en": "mental or physical pressure",
+          "vi": "căng thẳng",
+          "quote": "This positive stress response is called a challenge state.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 2 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p2-threat",
+          "word": "threat",
+          "en": "something that could cause damage or harm",
+          "vi": "mối đe dọa",
+          "quote": "This led to her experiencing a threat response.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 2 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p2-resources",
+          "word": "Resources",
+          "en": "a supply or asset that can be used",
+          "vi": "nguồn lực; tài nguyên",
+          "quote": "Resources, on the other hand, area person's ability to cope with these demands.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 2 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p2-disease",
+          "word": "disease",
+          "en": "an illness affecting an organism",
+          "vi": "bệnh",
+          "quote": "Negative stress responses can be damaging to both physical and mental health-and repeated episodes of anxiety coupled with negative responses can increase risk of heart disease and depression.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 2 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p2-research",
+          "word": "Research",
+          "en": "systematic investigation to develop knowledge",
+          "vi": "nghiên cứu",
+          "quote": "Research shows that the challenge states lead to good performance, while threat states lead to poorer performance.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 2 · Đoạn 3 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c19-t2-p3",
+      "title": "An inquiry into the existence of the gifted child",
+      "book": 19,
+      "test": 2,
+      "part": 3,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c19-t2-p3-gifted",
+          "word": "gifted",
+          "en": "having an unusually strong natural ability",
+          "vi": "có năng khiếu",
+          "quote": "Did he think he was a genius or even gifted?",
+          "paragraphIndex": 9,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 3 · Đoạn 10 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p3-equivalent",
+          "word": "equivalent",
+          "en": "something with a similar value or function",
+          "vi": "thứ tương đương",
+          "quote": "She was the only woman to win the Fields Medal – the mathematical equivalent of a Nobel prize.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p3-evidence",
+          "word": "evidence",
+          "en": "information that supports or challenges a claim",
+          "vi": "bằng chứng",
+          "quote": "Interviews uncovered strong evidence of an adult or adults in the child’s life who valued and supported education, either in the immediate or extended family or in the child’s wider community.",
+          "paragraphIndex": 8,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 3 · Đoạn 9 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p3-intelligence",
+          "word": "intelligence",
+          "en": "the ability to learn, understand and reason",
+          "vi": "trí thông minh",
+          "quote": "There has been a considerable amount of research on high performance over the last century that suggests it goes way beyond tested intelligence.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 3 · Đoạn 4 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p3-research",
+          "word": "research",
+          "en": "systematic investigation to develop knowledge",
+          "vi": "nghiên cứu",
+          "quote": "On top of that, research is clear that brains are flexible, new neural pathways can be created, and IQ isn’t fixed.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 3 · Đoạn 4 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p3-theory",
+          "word": "theory",
+          "en": "an organised explanation of how or why something happens",
+          "vi": "lý thuyết",
+          "quote": "He struggled at work initially, but he kept plugging away and eventually rewrote the laws of Newtonian mechanics with his theory of relativity.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 3 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t2-p3-unique",
+          "word": "unique",
+          "en": "being the only one of its kind",
+          "vi": "độc nhất; độc đáo",
+          "quote": "After research going back to 1980 into diverse achievements, from music to memory to sport, he doesn’t think unique and innate talents are at the heart of performance.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 19 · Test 2 · Passage 3 · Đoạn 7 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c19-t3-p1",
+      "title": "Archaeologists discover evidence of prehistoric island settlers",
+      "book": 19,
+      "test": 3,
+      "part": 1,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c19-t3-p1-prehistoric",
+          "word": "prehistoric",
+          "en": "relating to the time before written records",
+          "vi": "thuộc thời tiền sử",
+          "quote": "Just inland from the village of Ke loon Obi's northern coast, Shipton and his colleagues found two caves containing prehistoric rock shelters that were suitable for excavation.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 1 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t3-p1-adept",
+          "word": "adept",
+          "en": "skilled at doing something",
+          "vi": "thành thạo",
+          "quote": "The research team's discoveries suggest that the prehistoric people who lived on Obi were adept on both land and sea, hunting between islands. from mainland Asia, through the Indonesian archipelago and into the prehistoric continent that once connected Australia and New Guinea.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t3-p1-excavations",
+          "word": "excavations",
+          "en": "the process of digging to uncover or remove material",
+          "vi": "sự khai quật",
+          "quote": "The excavations suggest people successfully lived in the two K elo shelters for about 10,000 years.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 1 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t3-p1-artefacts",
+          "word": "artefacts",
+          "en": "objects made by people, especially from the past",
+          "vi": "hiện vật do con người tạo ra",
+          "quote": "There they found numerous artefacts, including fragments of axes, some dating to about 14,0o 0 years ago.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 1 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t3-p1-island",
+          "word": "island",
+          "en": "an area of land surrounded by water",
+          "vi": "đảo",
+          "quote": "Did the residents leave Obi completely, or move elsewhere on the island?",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 1 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t3-p1-survival",
+          "word": "survival",
+          "en": "the state of continuing to live or exist",
+          "vi": "sự sống sót",
+          "quote": "Perhaps the jungle had grown simply moved to the coast and turned to fishing rather than hunting as a means of survival.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 1 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t3-p1-evidence",
+          "word": "evidence",
+          "en": "information that supports or challenges a claim",
+          "vi": "bằng chứng",
+          "quote": "So, they travelled to Obi to look for sites that might reveal evidence of early occupation.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t3-p1-research",
+          "word": "research",
+          "en": "systematic investigation to develop knowledge",
+          "vi": "nghiên cứu",
+          "quote": "The team's earlier research suggested that the northernmost islands in the group, known as the Wallace an islands, including Obi, would have offered the easiest migration route.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c19-t3-p2",
+      "title": "The global importance of wetlands",
+      "book": 19,
+      "test": 3,
+      "part": 2,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c19-t3-p2-ecosystems",
+          "word": "ecosystems",
+          "en": "communities of organisms and their physical environments",
+          "vi": "các hệ sinh thái",
+          "quote": "These are complex ecosystems, rich in unique plant and animal life.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 2 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t3-p2-extraction",
+          "word": "extraction",
+          "en": "the process of removing a substance from somewhere",
+          "vi": "sự khai thác; chiết xuất",
+          "quote": "But according to the World Wide Fund for Nature(WWFN), half of the world’s wetlands have disappeared since 1990-converted or destroyed for commercial development, drainage schemes and the extraction of minerals and peat.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 2 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t3-p2-biodiversity",
+          "word": "biodiversity",
+          "en": "the variety of living organisms in an area",
+          "vi": "đa dạng sinh học",
+          "quote": "The clearance of peatlands for planting also increases the risk of forest fires, which release huge amounts of CO 2.‘We're seeing huge peatland forests with extremely high biodiversity value being lost for a few decades of oil palm revenues, says Silvius.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 2 · Đoạn 4 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t3-p2-soil",
+          "word": "soil",
+          "en": "the upper layer of earth in which plants grow",
+          "vi": "đất trồng",
+          "quote": "Peat lands-wetlands with a waterlogged organic soil layer -are particularly targeted.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 2 · Đoạn 4 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t3-p2-resources",
+          "word": "resources",
+          "en": "a supply or asset that can be used",
+          "vi": "nguồn lực; tài nguyên",
+          "quote": "Awareness of the importance of wetlands is growing,'he says.“It's true that wetland degradation still continues at a rapid pace, but my impression is that things are slowly changing. ** subsidence: the sinking of the Earth's surface, most often caused by the removal of resources from the ground",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 2 · Đoạn 8 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t3-p2-agriculture",
+          "word": "agriculture",
+          "en": "the practice of growing crops and raising animals",
+          "vi": "nông nghiệp",
+          "quote": "Consequently, they are of considerable religious, historical and archaeological value to many communities around the world.‘Wetlands directly support the livelihoods and well-being of millions of people, says Dr Matthew McCartney, principal researcher and hydrologist at the International Water Management Institute (IWMI).“In many developing countries, large numbers of people are dependent on wetland agriculture for their livelihoods.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 2 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t3-p2-consequences",
+          "word": "consequences",
+          "en": "a result of an action or situation",
+          "vi": "hệ quả",
+          "quote": "Peat comprises 90 per cent water, so this is one of the most alarming consequences of peatland clearances.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 2 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t3-p2-unique",
+          "word": "unique",
+          "en": "being the only one of its kind",
+          "vi": "độc nhất; độc đáo",
+          "quote": "These are complex ecosystems, rich in unique plant and animal life.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 2 · Đoạn 1 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c19-t3-p3",
+      "title": "Is the era of artificial speech translation upon us?",
+      "book": 19,
+      "test": 3,
+      "part": 3,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c19-t3-p3-translation",
+          "word": "translation",
+          "en": "the expression of meaning in another language",
+          "vi": "sự phiên dịch; bản dịch",
+          "quote": "The idea of artificial speech translation has been around for a long time.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 3 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t3-p3-recognise",
+          "word": "recognise",
+          "en": "to identify something that is heard or seen",
+          "vi": "nhận diện; nhận ra",
+          "quote": "A device may be able to recognise speech in a laboratory, or a meeting room, but will struggle to cope with the kind of background noise I can hear in my office surrounding Professor Waibel as he speaks to me from Kyoto station in Japan.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t3-p3-artificial",
+          "word": "artificial",
+          "en": "made by people rather than occurring naturally",
+          "vi": "nhân tạo",
+          "quote": "The idea of artificial speech translation has been around for a long time.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 3 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t3-p3-effective",
+          "word": "effective",
+          "en": "producing the intended result",
+          "vi": "có hiệu lực; đạt kết quả mong muốn",
+          "quote": "But how effective is it?",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t3-p3-native",
+          "word": "native",
+          "en": "originating naturally in a particular place",
+          "vi": "bản địa",
+          "quote": "If we had, Waibel would have been able to speak more comfortably in his native German and I would have been able to hear his words in English.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 3 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c19-t4-p1",
+      "title": "The impact of climate change on butterflies in Britain",
+      "book": 19,
+      "test": 4,
+      "part": 1,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c19-t4-p1-caterpillars",
+          "word": "caterpillars",
+          "en": "the larval stage of butterflies and moths",
+          "vi": "sâu bướm",
+          "quote": "Butterfly eggs develop into caterpillars and these insects, which are the second stage in a new butterfly's lifecycle, consume vast quantities of plant material, and in turn act as prey for birds as well as bats and other small mammals.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p1-lifecycle",
+          "word": "lifecycle",
+          "en": "the stages through which an organism passes",
+          "vi": "vòng đời",
+          "quote": "Scientists refer to the timing of such lifecycle events as‘phe no logy', so when an animal or plant starts to do something earlier in the year than it usually does, it is said to be'advancing its phe no logy'.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 1 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p1-endangered",
+          "word": "endangered",
+          "en": "at risk of disappearing as a species",
+          "vi": "có nguy cơ tuyệt chủng",
+          "quote": "The beautiful High Brown Fritillary, often described as Britain's most endangered butterfly, is in this group. lt is found only in coppice d woodland and limestone pavement habitats.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 1 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p1-habitats",
+          "word": "habitats",
+          "en": "the natural place in which an organism lives",
+          "vi": "môi trường sống tự nhiên",
+          "quote": "The beautiful High Brown Fritillary, often described as Britain's most endangered butterfly, is in this group. lt is found only in coppice d woodland and limestone pavement habitats.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 1 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p1-species",
+          "word": "species",
+          "en": "a group of organisms of the same biological kind",
+          "vi": "loài",
+          "quote": "For these species, there was no evidence of any benefit to emerging earlier.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 1 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p1-populations",
+          "word": "populations",
+          "en": "the number or group of individuals in an area",
+          "vi": "quần thể; dân số",
+          "quote": "Or are these populations under stress, being dragged along unwillingly by unnaturally fast changes?",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 1 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p1-evidence",
+          "word": "evidence",
+          "en": "information that supports or challenges a claim",
+          "vi": "bằng chứng",
+          "quote": "For these species, there was no evidence of any benefit to emerging earlier.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 1 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p1-significant",
+          "word": "significant",
+          "en": "important; in research, meeting a stated statistical criterion",
+          "vi": "đáng kể; có ý nghĩa thống kê trong ngữ cảnh nghiên cứu",
+          "quote": "The White Admiral of southern England, a much sought-after butterfly, experienced a significant increase in numbers from the 1920 s but has shown a considerable decline in the past 20 years.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 1 · Đoạn 8 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c19-t4-p2",
+      "title": "Deep-sea mining",
+      "book": 19,
+      "test": 4,
+      "part": 2,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c19-t4-p2-microbe",
+          "word": "microbe",
+          "en": "a microscopic living organism",
+          "vi": "vi sinh vật",
+          "quote": "When Professor Mat Upton found that a microbe from a deep-sea sponge was killing pathogenic bugs in his laboratory, he realised it could be a breakthrough in the fight against antibiotic-resistant superbugs, which are responsible for thousands of deaths a year in the UK alone.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 2 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p2-breakthrough",
+          "word": "breakthrough",
+          "en": "an important advance in solving a problem",
+          "vi": "bước đột phá",
+          "quote": "When Professor Mat Upton found that a microbe from a deep-sea sponge was killing pathogenic bugs in his laboratory, he realised it could be a breakthrough in the fight against antibiotic-resistant superbugs, which are responsible for thousands of deaths a year in the UK alone.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 2 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p2-biodiversity",
+          "word": "biodiversity",
+          "en": "the variety of living organisms in an area",
+          "vi": "đa dạng sinh học",
+          "quote": "Scientific research-including a recent paper in Marine Policy journal-has suggested the deep seabed, and hydrothermal vents, which are created when seawater meets volcanic magma, have crucial impacts upon biodiversity and the global climate.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 2 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p2-sustainable",
+          "word": "sustainable",
+          "en": "able to continue without exhausting resources",
+          "vi": "bền vững",
+          "quote": "The oceans occupy around 70%of the planet and are relatively unexplored, says Mike Johnston, chief executive of Nautilus, a Canadian underwater exploration company: ‘It makes sense to explore this untapped potential in an environmentally sustainable way, instead of continually looking at the fast depleting land resources of the planet to meet society's rising needs.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 2 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p2-habitats",
+          "word": "habitats",
+          "en": "the natural place in which an organism lives",
+          "vi": "môi trường sống tự nhiên",
+          "quote": "But habitats are at risk from the hunger for marine minerals",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 2 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p2-species",
+          "word": "species",
+          "en": "a group of organisms of the same biological kind",
+          "vi": "loài",
+          "quote": "Oceanographers using remotely operated vehicles have spotted many new species.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 2 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p2-threat",
+          "word": "threat",
+          "en": "something that could cause damage or harm",
+          "vi": "mối đe dọa",
+          "quote": "The mineral-rich vents and their surrounds are also home to many well-known animals including crustaceans, tube worms, clams, slugs, anemones and fish.‘It is becoming increasingly clear that deepsea mining poses a grave threat to these vital seabed functions, the paper says.‘Extraction methods would produce large sediment plumes and involve the discharge of waste back into the ocean, significantly disturbing seafloor environments,，'the paper continues.‘On deep sea vents, scientists are clear，says Dr Jon Copley of the National Oceanography Centre, Southampton:‘we don't want mining on them.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 2 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p2-resources",
+          "word": "resources",
+          "en": "a supply or asset that can be used",
+          "vi": "nguồn lực; tài nguyên",
+          "quote": "We're looking at the bioactive potential of marine resources, to see if there are any more medicines or drugs down there before we destroy it for ever, says Upton, a medical microbiologist at the University of Plymouth.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 2 · Đoạn 3 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c19-t4-p3",
+      "title": "The Unselfish Gene",
+      "book": 19,
+      "test": 4,
+      "part": 3,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c19-t4-p3-selfish",
+          "word": "selfish",
+          "en": "caring mainly about one's own advantage",
+          "vi": "ích kỷ",
+          "quote": "A psychologist gives his view on how humans became self-centred There has long been a general assumption that human beings are essentially selfish.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p3-ulterior-motives",
+          "word": "ulterior motives",
+          "en": "hidden reasons for acting, often for personal gain",
+          "vi": "động cơ ngầm",
+          "quote": "If we are kind to one another, it's usually because we have ulterior motives. lf we are good, it's only because we have managed to control and transcend our innate selfishness and brutality.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p3-assumption",
+          "word": "assumption",
+          "en": "something accepted as true without full proof",
+          "vi": "giả định",
+          "quote": "But, infact, the assumption on which this all rests-that prehistoric life was a desperate struggle for survival-is false.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 3 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p3-resources",
+          "word": "resources",
+          "en": "a supply or asset that can be used",
+          "vi": "nguồn lực; tài nguyên",
+          "quote": "We’re apparently ruthless, with strong impulses to compete against each other for resources and to accumulate power and possessions.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p3-habitats",
+          "word": "habitats",
+          "en": "the natural place in which an organism lives",
+          "vi": "môi trường sống tự nhiên",
+          "quote": "Research has shown repeatedly that when the natural habitats of primates such as apes and gorillas are disrupted, they tend to become more violent and hierarchical.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 3 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p3-population",
+          "word": "population",
+          "en": "the number or group of individuals in an area",
+          "vi": "quần thể; dân số",
+          "quote": "Kung were normal until a few thousand years ago, when population growth led to the development of agriculture and a settled lifestyle.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 3 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p3-agriculture",
+          "word": "agriculture",
+          "en": "the practice of growing crops and raising animals",
+          "vi": "nông nghiệp",
+          "quote": "Kung were normal until a few thousand years ago, when population growth led to the development of agriculture and a settled lifestyle.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 3 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c19-t4-p3-evidence",
+          "word": "evidence",
+          "en": "information that supports or challenges a claim",
+          "vi": "bằng chứng",
+          "quote": "There is significant evidence to back this notion from contemporary hunter-gatherer groups, who live in the same way as prehistoric humans did.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 19 · Test 4 · Passage 3 · Đoạn 4 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c20-t1-p1",
+      "title": "The kākāpō",
+      "book": 20,
+      "test": 1,
+      "part": 1,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c20-t1-p1-nocturnal",
+          "word": "nocturnal",
+          "en": "active at night",
+          "vi": "hoạt động về đêm",
+          "quote": "The kākāpō is a nocturnal, flightless parrot that is critically endangered and one of New Zealand's unique treasures The kākāpō, also known as the owl parrot, is a large, forest-dwelling bird, with a pale owl-like face.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p1-flightless",
+          "word": "flightless",
+          "en": "unable to fly",
+          "vi": "không thể bay",
+          "quote": "For the early settlers, the flightless kākāpō was easy prey.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 1 · Đoạn 4 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p1-endangered",
+          "word": "endangered",
+          "en": "at risk of disappearing as a species",
+          "vi": "có nguy cơ tuyệt chủng",
+          "quote": "The kākāpō is a nocturnal, flightless parrot that is critically endangered and one of New Zealand's unique treasures The kākāpō, also known as the owl parrot, is a large, forest-dwelling bird, with a pale owl-like face.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p1-breeding",
+          "word": "breeding",
+          "en": "the production of offspring",
+          "vi": "sự sinh sản",
+          "quote": "However, breeding success was hard to achieve.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 1 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p1-beak",
+          "word": "beak",
+          "en": "the hard projecting mouth of a bird",
+          "vi": "mỏ chim",
+          "quote": "Up to 64 cm in length, it has predominantly yellow-green feathers, forward-facing eyes, a large grey beak, large blue feet, and relatively short wings and tail.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p1-lifespan",
+          "word": "lifespan",
+          "en": "the length of time an organism lives",
+          "vi": "tuổi thọ",
+          "quote": "It is the world's only flightless parrot, and is also possibly one of the world's longest-living birds, with a reported lifespan of up to 100 years.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p1-predators",
+          "word": "predators",
+          "en": "an animal that hunts other animals for food",
+          "vi": "động vật săn mồi",
+          "quote": "Renewed steps were taken to control predators on the three islands.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 1 · Đoạn 8 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p1-habitat",
+          "word": "habitat",
+          "en": "the natural place in which an organism lives",
+          "vi": "môi trường sống tự nhiên",
+          "quote": "A great deal of habitat was lost through forest clearance, and introduced species such as deer depleted the remaining forests of food.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 1 · Đoạn 4 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c20-t1-p2",
+      "title": "Bringing elms back to Britain",
+      "book": 20,
+      "test": 1,
+      "part": 2,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c20-t1-p2-reintroduction",
+          "word": "reintroduction",
+          "en": "the act of bringing something back to a former place",
+          "vi": "việc tái đưa vào; tái thả",
+          "quote": "Any reintroduction will start from a very low base.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 2 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p2-dominant",
+          "word": "dominant",
+          "en": "more common, powerful or noticeable than others",
+          "vi": "chiếm ưu thế; nổi trội",
+          "quote": "In the aftermath, the elm, once so dominant in the British landscape, was largely forgotten.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 2 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p2-disease",
+          "word": "disease",
+          "en": "an illness affecting an organism",
+          "vi": "bệnh",
+          "quote": "'I saw Dutch elm disease unfold as a small boy,' he says.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 2 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p2-resistant",
+          "word": "resistant",
+          "en": "able to withstand or oppose something",
+          "vi": "có sức chống chịu",
+          "quote": "Any prospect of the elm returning relies heavily on trees being either resistant to, or tolerant of, the disease.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 2 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p2-species",
+          "word": "species",
+          "en": "a group of organisms of the same biological kind",
+          "vi": "loài",
+          "quote": "The problem, he suggests, is that, 'You're replacing a native species with a horticultural analogue*.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 2 · Đoạn 8 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p2-native",
+          "word": "native",
+          "en": "originating naturally in a particular place",
+          "vi": "bản địa",
+          "quote": "The problem, he suggests, is that, 'You're replacing a native species with a horticultural analogue*.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 2 · Đoạn 8 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p2-population",
+          "word": "population",
+          "en": "the number or group of individuals in an area",
+          "vi": "quần thể; dân số",
+          "quote": "Strong winds from the sea make it difficult for the determined elm bark beetle to attack this coastal city's elm population.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 2 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p2-threat",
+          "word": "threat",
+          "en": "something that could cause damage or harm",
+          "vi": "mối đe dọa",
+          "quote": "'The beetles can just march in if we're not careful, as the threat is right on our doorstep,' says Bourne.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 2 · Đoạn 6 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c20-t1-p3",
+      "title": "How stress affects our judgement",
+      "book": 20,
+      "test": 1,
+      "part": 3,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c20-t1-p3-anxious",
+          "word": "anxious",
+          "en": "worried or uneasy about something",
+          "vi": "lo lắng",
+          "quote": "Some of the most important decisions of our lives occur while we're feeling stressed and anxious.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p3-neuroscientists",
+          "word": "neuroscientists",
+          "en": "scientists who study the nervous system and brain",
+          "vi": "các nhà khoa học thần kinh",
+          "quote": "My colleague and I, both neuroscientists, wanted to investigate how the mind operates under stress, so we visited some local fire stations.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 3 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p3-stressed",
+          "word": "stressed",
+          "en": "mental or physical pressure",
+          "vi": "căng thẳng",
+          "quote": "If a co-worker is stressed, we are more likely to tense up and feel stressed ourselves.",
+          "paragraphIndex": 8,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 3 · Đoạn 9 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p3-threat",
+          "word": "threat",
+          "en": "something that could cause damage or harm",
+          "vi": "mối đe dọa",
+          "quote": "We found that perceived threat acted as a trigger for a stress reaction that made the task of processing information easier for the firefighters - but only as long as it conveyed bad news.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 3 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p3-predators",
+          "word": "predators",
+          "en": "an animal that hunts other animals for food",
+          "vi": "động vật săn mồi",
+          "quote": "In other words, a pre-programmed physiological reaction, which evolution has equipped us with to help us avoid famished predators, is now being triggered by an online post.",
+          "paragraphIndex": 9,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 3 · Đoạn 10 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p3-disease",
+          "word": "disease",
+          "en": "an illness affecting an organism",
+          "vi": "bệnh",
+          "quote": "Sure enough, their cortisol levels spiked, their heart rates went up and they suddenly became better at processing unrelated, yet alarming, information about rates of disease and violence.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 3 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p3-experiment",
+          "word": "experiment",
+          "en": "a test designed to investigate an idea",
+          "vi": "thí nghiệm",
+          "quote": "These ups and downs presented the perfect setting for an experiment on how people's ability to use information changes when they feel under pressure.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 3 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t1-p3-reliable",
+          "word": "reliable",
+          "en": "able to be depended on",
+          "vi": "đáng tin cậy",
+          "quote": "And so, a reliable pattern emerges - stress is triggered, spreading from one person to the next, which temporarily enhances the likelihood that people will take in negative reports, which increases stress further.",
+          "paragraphIndex": 10,
+          "sourceNote": "Cambridge 20 · Test 1 · Passage 3 · Đoạn 11 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c20-t2-p1",
+      "title": "Manatees",
+      "book": 20,
+      "test": 2,
+      "part": 1,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c20-t2-p1-aquatic",
+          "word": "aquatic",
+          "en": "living or growing in water",
+          "vi": "sống dưới nước",
+          "quote": "Manatees are fully aquatic, but as mammals, they need to come up to the surface to breathe.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 1 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p1-mammals",
+          "word": "mammals",
+          "en": "animals that feed their young with milk",
+          "vi": "động vật có vú",
+          "quote": "Manatees are fully aquatic, but as mammals, they need to come up to the surface to breathe.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 1 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p1-forelimbs",
+          "word": "forelimbs",
+          "en": "the front limbs of an animal",
+          "vi": "chi trước",
+          "quote": "Dugongs and manatees look quite alike - they are similar in size, colour and shape, and both have flexible flippers for forelimbs.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p1-conservation",
+          "word": "Conservation",
+          "en": "protection and careful management of nature",
+          "vi": "bảo tồn thiên nhiên",
+          "quote": "The African manatee and Amazonian manatee are both listed as Vulnerable by the International Union for Conservation of Nature (IUCN).",
+          "paragraphIndex": 8,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 1 · Đoạn 9 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p1-extinction",
+          "word": "extinction",
+          "en": "the disappearance of an entire species",
+          "vi": "sự tuyệt chủng",
+          "quote": "All three manatee species are endangered or at a heightened risk of extinction.",
+          "paragraphIndex": 8,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 1 · Đoạn 9 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p1-endangered",
+          "word": "endangered",
+          "en": "at risk of disappearing as a species",
+          "vi": "có nguy cơ tuyệt chủng",
+          "quote": "All three manatee species are endangered or at a heightened risk of extinction.",
+          "paragraphIndex": 8,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 1 · Đoạn 9 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p1-species",
+          "word": "species",
+          "en": "a group of organisms of the same biological kind",
+          "vi": "loài",
+          "quote": "The Amazonian manatee is the smallest species, though it is still a big animal.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 1 · Đoạn 8 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p1-whereas",
+          "word": "whereas",
+          "en": "used to contrast two facts or situations",
+          "vi": "trong khi; trái lại",
+          "quote": "However, the manatee has a broad, rounded tail, whereas the dugong's is fluked, like that of a whale.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c20-t2-p2",
+      "title": "Procrastination",
+      "book": 20,
+      "test": 2,
+      "part": 2,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c20-t2-p2-procrastination",
+          "word": "Procrastination",
+          "en": "delaying a task that needs to be done",
+          "vi": "sự trì hoãn",
+          "quote": "Procrastination also correlates with serious health and well-being problems.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 2 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p2-urgent",
+          "word": "urgent",
+          "en": "needing attention or action very soon",
+          "vi": "cấp bách; khẩn cấp",
+          "quote": "Procrastination is the habit of delaying a necessary task, usually by focusing on less urgent, more enjoyable, and easier activities instead.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 2 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p2-anxious",
+          "word": "anxious",
+          "en": "worried or uneasy about something",
+          "vi": "lo lắng",
+          "quote": "If just thinking about the task threatens our sense of self-worth or makes us anxious, we will be more likely to put it off.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 2 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p2-threats",
+          "word": "threats",
+          "en": "something that could cause damage or harm",
+          "vi": "mối đe dọa",
+          "quote": "Research involving brain imaging has found that areas of the brain linked to detection of threats and emotion regulation are actually different in people who chronically procrastinate compared to those who don't procrastinate frequently.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 2 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p2-participants",
+          "word": "participants",
+          "en": "a person who takes part in an activity or study",
+          "vi": "người tham gia",
+          "quote": "In fact, in one US survey of over 22,000 employees, participants who said they regularly procrastinated had less annual income and less employment stability.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 2 · Đoạn 4 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p2-research",
+          "word": "research",
+          "en": "systematic investigation to develop knowledge",
+          "vi": "nghiên cứu",
+          "quote": "This matters because, as my research shows, procrastination doesn't just waste time, but is actually linked to other problems, too.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 2 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p2-effective",
+          "word": "effective",
+          "en": "producing the intended result",
+          "vi": "có hiệu lực; đạt kết quả mong muốn",
+          "quote": "In the long run, however, procrastination isn't an effective way of managing emotions.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 2 · Đoạn 3 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c20-t2-p3",
+      "title": "Invasion of the Robot Umpires",
+      "book": 20,
+      "test": 2,
+      "part": 3,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c20-t2-p3-umpire",
+          "word": "umpire",
+          "en": "an official who makes decisions in a sporting game",
+          "vi": "trọng tài",
+          "quote": "There was a dialogue between pitcher and umpire.\"",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 3 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p3-automated",
+          "word": "Automated",
+          "en": "operated by a machine or system with little direct human control",
+          "vi": "được tự động hóa",
+          "quote": "A few years ago, Fred DeJesus from Brooklyn, New York became the first umpire in a minor league baseball game to use something called the Automated Ball-Strike System (ABS), often referred to as the 'roboumpire'.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p3-earpiece",
+          "word": "earpiece",
+          "en": "a small device worn in the ear to receive sound",
+          "vi": "tai nghe nhỏ đeo trong tai",
+          "quote": "Instead of making any judgments himself about a strike\", DeJesus had decisions fed to him through an earpiece, connected to a modified missile-tracking system.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p3-modified",
+          "word": "modified",
+          "en": "changed for a particular purpose",
+          "vi": "được điều chỉnh; cải tiến",
+          "quote": "Instead of making any judgments himself about a strike\", DeJesus had decisions fed to him through an earpiece, connected to a modified missile-tracking system.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p3-contraption",
+          "word": "contraption",
+          "en": "a device that looks unusual or complicated",
+          "vi": "thiết bị có vẻ kỳ lạ hoặc phức tạp",
+          "quote": "The contraption looked like a large black pizza box with one glowing green eye; it was mounted above the press stand.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p3-judgments",
+          "word": "judgments",
+          "en": "the process or ability of forming an opinion or decision",
+          "vi": "sự phán đoán",
+          "quote": "Instead of making any judgments himself about a strike\", DeJesus had decisions fed to him through an earpiece, connected to a modified missile-tracking system.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p3-judgment",
+          "word": "judgment",
+          "en": "the process or ability of forming an opinion or decision",
+          "vi": "sự phán đoán",
+          "quote": "Previously, calling a strike was a judgment call on the part of the umpire.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 3 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t2-p3-experiment",
+          "word": "experiment",
+          "en": "a test designed to investigate an idea",
+          "vi": "thí nghiệm",
+          "quote": "The executive tasked with running the experiment for MLB is Morgan Sword, who's in charge of baseball operations.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 20 · Test 2 · Passage 3 · Đoạn 6 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c20-t3-p1",
+      "title": "Frozen Food",
+      "book": 20,
+      "test": 3,
+      "part": 1,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c20-t3-p1-preserved",
+          "word": "preserved",
+          "en": "kept from decaying or being damaged",
+          "vi": "được bảo quản",
+          "quote": "This preserved their nutritional value-if not their aesthetic appeal.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p1-consumption",
+          "word": "consumption",
+          "en": "the use or eating of something",
+          "vi": "sự tiêu thụ",
+          "quote": "Two thousand years ago, the inhabitants of South America's Andean mountains had a unique means of conserving potatoes for later consumption.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p1-innovations",
+          "word": "innovations",
+          "en": "a new idea, method or product put into use",
+          "vi": "sự đổi mới",
+          "quote": "Birdseye was responsible for several key innovations that made the frozen food industry possible.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 1 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p1-efficient",
+          "word": "efficient",
+          "en": "working with little waste of time or resources",
+          "vi": "hiệu quả về nguồn lực",
+          "quote": "However, few consumers had freezers large enough or efficient enough to take advantage of the products.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 1 · Đoạn 8 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p1-evidence",
+          "word": "evidence",
+          "en": "information that supports or challenges a claim",
+          "vi": "bằng chứng",
+          "quote": "There is evidence that winter ice was stored to preserve food in the summer as far back as 10,000 years ago.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p1-research",
+          "word": "research",
+          "en": "systematic investigation to develop knowledge",
+          "vi": "nghiên cứu",
+          "quote": "In 1929, his business was sold and became General Foods, but he stayed with the company as director of research, and his division continued to innovate.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 1 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p1-abundant",
+          "word": "abundant",
+          "en": "available in large amounts",
+          "vi": "dồi dào",
+          "quote": "Canned foods were rationed to save tin for the war effort, while frozen foods were abundant and cheap.",
+          "paragraphIndex": 8,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 1 · Đoạn 9 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p1-unique",
+          "word": "unique",
+          "en": "being the only one of its kind",
+          "vi": "độc nhất; độc đáo",
+          "quote": "Two thousand years ago, the inhabitants of South America's Andean mountains had a unique means of conserving potatoes for later consumption.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c20-t3-p2",
+      "title": "Can the planet's coral reefs be saved?",
+      "book": 20,
+      "test": 3,
+      "part": 2,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c20-t3-p2-reefs",
+          "word": "reefs",
+          "en": "a ridge of rock or coral in the sea",
+          "vi": "rạn đá; rạn san hô",
+          "quote": "That would be a big help in restoring blighted reefs.'",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 2 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p2-artificial",
+          "word": "artificial",
+          "en": "made by people rather than occurring naturally",
+          "vi": "nhân tạo",
+          "quote": "Conservationists have put the final touches to a giant artificial reef they have been assembling at the world-renowned Zoological Society of London (London Zoo).",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 2 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p2-erosion",
+          "word": "erosion",
+          "en": "the wearing away of material by water, wind or other forces",
+          "vi": "sự xói mòn",
+          "quote": "Pearce-Kelly says that coral reefs have to survive really harsh conditions - wave erosion and other factors.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 2 · Đoạn 4 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p2-conservation",
+          "word": "conservation",
+          "en": "protection and careful management of nature",
+          "vi": "bảo tồn thiên nhiên",
+          "quote": "'However, we also want to highlight the research and conservation efforts that are now being carried out to try to save them from the threat of global warming.' They want people to see what is being done to try to save these wonders.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 2 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p2-habitat",
+          "word": "habitat",
+          "en": "the natural place in which an organism lives",
+          "vi": "môi trường sống tự nhiên",
+          "quote": "Other menaces include ocean acidification, sea level increase, pollution by humans, deoxygenation and ocean current changes, while the climate crisis is also increasing habitat destruction.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 2 · Đoạn 4 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p2-species",
+          "word": "species",
+          "en": "a group of organisms of the same biological kind",
+          "vi": "loài",
+          "quote": "One aim will be to carry out research on species to find those that can survive best in warm, acidic waters.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 2 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p2-breeding",
+          "word": "breeding",
+          "en": "the production of offspring",
+          "vi": "sự sinh sản",
+          "quote": "Another will be to try to increase coral breeding rates.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 2 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p2-threat",
+          "word": "threat",
+          "en": "something that could cause damage or harm",
+          "vi": "mối đe dọa",
+          "quote": "Unfortunately, these majestic sights are now under very serious threat, with the most immediate problem coming in the form of thermal stress.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 2 · Đoạn 4 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c20-t3-p3",
+      "title": "Robots and us",
+      "book": 20,
+      "test": 3,
+      "part": 3,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c20-t3-p3-threat",
+          "word": "threat",
+          "en": "something that could cause damage or harm",
+          "vi": "mối đe dọa",
+          "quote": "In her view, it stems from humans' tendency to personify inanimate objects: we create machines based on representations of ourselves, imagine that machines think and behave as we do, and therefore see them as an autonomous threat.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 3 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p3-resources",
+          "word": "resources",
+          "en": "a supply or asset that can be used",
+          "vi": "nguồn lực; tài nguyên",
+          "quote": "Using robots to gather resources nearer to home would seem to be a better use of our robotic tools.'",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 3 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p3-predicting",
+          "word": "predicting",
+          "en": "to say what is expected to happen",
+          "vi": "dự đoán",
+          "quote": "As his response, Wolpert commented, 'Science fiction has often been remarkable at predicting the future.",
+          "paragraphIndex": 11,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 3 · Đoạn 12 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p3-consequences",
+          "word": "consequences",
+          "en": "a result of an action or situation",
+          "vi": "hệ quả",
+          "quote": "'One of the consequences of thinking that the problem lies with machines is that we tend to imagine they are greater and more powerful than they really are and subsequently they become so.'",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 3 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p3-artificial",
+          "word": "artificial",
+          "en": "made by people rather than occurring naturally",
+          "vi": "nhân tạo",
+          "quote": "Wolpert's response was to say that we have already seen the damaging effects of artificial intelligence in the form of computer viruses.",
+          "paragraphIndex": 8,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 3 · Đoạn 9 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t3-p3-intelligence",
+          "word": "intelligence",
+          "en": "the ability to learn, understand and reason",
+          "vi": "trí thông minh",
+          "quote": "'But in this case,' he says, 'the real intelligence is the malicious designer.",
+          "paragraphIndex": 8,
+          "sourceNote": "Cambridge 20 · Test 3 · Passage 3 · Đoạn 9 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c20-t4-p1",
+      "title": "Georgia O'Keeffe",
+      "book": 20,
+      "test": 4,
+      "part": 1,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c20-t4-p1-vegetation",
+          "word": "vegetation",
+          "en": "the plants growing in an area",
+          "vi": "thảm thực vật",
+          "quote": "However, it was the region's spectacular landscape, with its unusual geological formations, vivid colours, clarity of light, and exotic vegetation, that held the artist's imagination for more than four decades.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 1 · Đoạn 8 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t4-p1-experiment",
+          "word": "experiment",
+          "en": "a test designed to investigate an idea",
+          "vi": "thí nghiệm",
+          "quote": "During this period, O'Keeffe began to experiment with creating abstract compositions in charcoal, and produced a series of innovative drawings that led her art in a new direction.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 1 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t4-p1-subsequent",
+          "word": "subsequent",
+          "en": "happening afterwards",
+          "vi": "tiếp theo; xảy ra sau",
+          "quote": "O'Keeffe died in 1986 at the age of ninety-eight, but her rich legacy of some 900 paintings has continued to attract subsequent generations of artists and art lovers who derive inspiration from these very American images.",
+          "paragraphIndex": 10,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 1 · Đoạn 11 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t4-p1-relatively",
+          "word": "relatively",
+          "en": "in comparison with something else",
+          "vi": "tương đối",
+          "quote": "The last two decades of the artist's life were relatively unproductive as ill health and blindness hindered her ability to work.",
+          "paragraphIndex": 10,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 1 · Đoạn 11 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c20-t4-p2",
+      "title": "Adapting to the effects of climate change",
+      "book": 20,
+      "test": 4,
+      "part": 2,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c20-t4-p2-island",
+          "word": "island",
+          "en": "an area of land surrounded by water",
+          "vi": "đảo",
+          "quote": "In Miami Beach, Florida, USA, seawater isn't just breaching the island city's walls, it's seeping up through the ground, so the only way to save the city is to lift it up above sea level.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 2 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t4-p2-agriculture",
+          "word": "agriculture",
+          "en": "the practice of growing crops and raising animals",
+          "vi": "nông nghiệp",
+          "quote": "Since the project began, farmers trained in saline agriculture have reported increases of two to three more harvests per year.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 2 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t4-p2-soils",
+          "word": "soils",
+          "en": "the upper layer of earth in which plants grow",
+          "vi": "đất trồng",
+          "quote": "Rather than fighting against it, one project is helping communities adapt to salt-affected soils.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 2 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t4-p2-erosion",
+          "word": "erosion",
+          "en": "the wearing away of material by water, wind or other forces",
+          "vi": "sự xói mòn",
+          "quote": "Seawalls are a staple strategy for many coastal communities, but on the soft, muddy northern shores of Java, Indonesia, they frequently collapse, further exacerbating coastal erosion.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 2 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t4-p2-researching",
+          "word": "researching",
+          "en": "systematic investigation to develop knowledge",
+          "vi": "nghiên cứu",
+          "quote": "The modifications were made by the Buoyant Foundation Project, a not-for-profit organisation that has been researching and retrofitting amphibious houses since 2006.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 2 · Đoạn 4 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t4-p2-urban",
+          "word": "Urban",
+          "en": "relating to a town or city",
+          "vi": "thuộc đô thị",
+          "quote": "'Urban cooling is literally a matter of life and death for our future in LA,' says Spotts.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 2 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t4-p2-infrastructure",
+          "word": "infrastructure",
+          "en": "basic systems and facilities needed by a society",
+          "vi": "cơ sở hạ tầng",
+          "quote": "\"Unfortunately, traditional infrastructure is often single-solution focused,' says Tol.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 2 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t4-p2-innovation",
+          "word": "innovation",
+          "en": "a new idea, method or product put into use",
+          "vi": "sự đổi mới",
+          "quote": "It's in these places that innovation is thriving.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 2 · Đoạn 1 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c20-t4-p3",
+      "title": "A new role for livestock guard dogs",
+      "book": 20,
+      "test": 4,
+      "part": 3,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c20-t4-p3-endangered",
+          "word": "endangered",
+          "en": "at risk of disappearing as a species",
+          "vi": "có nguy cơ tuyệt chủng",
+          "quote": "They have been found to spread diseases to wild animals, including endangered Ethiopian wolves.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 3 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t4-p3-predators",
+          "word": "predators",
+          "en": "an animal that hunts other animals for food",
+          "vi": "động vật săn mồi",
+          "quote": "But today's guard dogs also have a new role - to help preserve the predators.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 3 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t4-p3-conservation",
+          "word": "conservation",
+          "en": "protection and careful management of nature",
+          "vi": "bảo tồn thiên nhiên",
+          "quote": "\"There is common ground from the livestock perspective and from the conservation perspective,' she says.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 3 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t4-p3-species",
+          "word": "species",
+          "en": "a group of organisms of the same biological kind",
+          "vi": "loài",
+          "quote": "Studies suggest that reducing deaths of one type of predator may have a negative impact on other species.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 3 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t4-p3-threat",
+          "word": "threat",
+          "en": "something that could cause damage or harm",
+          "vi": "mối đe dọa",
+          "quote": "The dogs will place themselves between the livestock and any threat, barking loudly.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 3 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t4-p3-biodiversity",
+          "word": "biodiversity",
+          "en": "the variety of living organisms in an area",
+          "vi": "đa dạng sinh học",
+          "quote": "Indeed, Australian researchers are now using dogs to enhance biodiversity and create refuges for species threatened by predation.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 3 · Đoạn 8 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t4-p3-diseases",
+          "word": "diseases",
+          "en": "an illness affecting an organism",
+          "vi": "bệnh",
+          "quote": "They have been found to spread diseases to wild animals, including endangered Ethiopian wolves.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 3 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c20-t4-p3-evidence",
+          "word": "evidence",
+          "en": "information that supports or challenges a claim",
+          "vi": "bằng chứng",
+          "quote": "The evidence indicates that guard dogs are highly effective.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 20 · Test 4 · Passage 3 · Đoạn 4 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c21-t1-p1",
+      "title": "The Davies Sisters",
+      "book": 21,
+      "test": 1,
+      "part": 1,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c21-t1-p1-amassed",
+          "word": "amassed",
+          "en": "collected a large amount over time",
+          "vi": "tích lũy; thu thập được nhiều",
+          "quote": "Over the next 12 years, the sisters amassed the bulk of their Impressionist collection, including six further works by Monet, two more by Manet, and three by Renoir, including his well-known painting La Parisienne.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 1 · Đoạn 4 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t1-p1-inheritance",
+          "word": "inheritance",
+          "en": "money or property received from someone who has died",
+          "vi": "tài sản thừa kế",
+          "quote": "The sisters began to make regular art purchases from 1908, which roughly coincided with the dates of their inheritance.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 1 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t1-p1-collections",
+          "word": "collections",
+          "en": "groups of objects gathered together",
+          "vi": "các bộ sưu tập",
+          "quote": "Their London school focused on cultural rather than academic study, and they travelled extensively with their governess, Jane Blaker, visiting art galleries and making extensive notes on the collections there.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 1 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t1-p1-fortunes",
+          "word": "fortunes",
+          "en": "a very large amount of money",
+          "vi": "khối tài sản lớn",
+          "quote": "Yet they initially made very few attempts to secure any such works. ·while the sisters were wealthy in relative terms, their income was nothing compared to the fortunes of American art collectors of this period, such as J.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 1 · Đoạn 4 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t1-p1-philanthropic",
+          "word": "philanthropic",
+          "en": "intended to help others through charitable giving",
+          "vi": "mang tính từ thiện",
+          "quote": "Their religious upbringing in rural Wales gave them a deep sense of social responsibility and they chose to use their inheritance for cultural and philanthropic* purposes.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t1-p1-relatively",
+          "word": "relatively",
+          "en": "in comparison with something else",
+          "vi": "tương đối",
+          "quote": "Margaret also stopped collecting around this time, but started again in the 1930s acquiring, on a relatively small scale, work by contemporary British artists.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 1 · Đoạn 8 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c21-t1-p2",
+      "title": "Why we need silence",
+      "book": 21,
+      "test": 1,
+      "part": 2,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c21-t1-p2-attuned",
+          "word": "attuned",
+          "en": "sensitive and responsive to something",
+          "vi": "nhạy bén; dễ phản ứng với",
+          "quote": "Humans are finely attuned to noise, and for good reason.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 2 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t1-p2-hormones",
+          "word": "hormones",
+          "en": "chemical messengers produced inside the body",
+          "vi": "hormone; nội tiết tố",
+          "quote": "Our blood pressure goes up, muscles tense and glands release hormones that prepare us for fight or flight.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 2 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t1-p2-perception",
+          "word": "perception",
+          "en": "the way something is noticed or understood",
+          "vi": "sự nhận thức; cách nhìn",
+          "quote": "While some people experience altered perception in the tanks, involving subtle humming sounds and visual effects, these effects are benign and do not detract from the benefits of the experience, says Justin Feinstein, a clinical neuropsychologist.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 2 · Đoạn 4 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t1-p2-stress",
+          "word": "stress",
+          "en": "mental or physical pressure",
+          "vi": "căng thẳng",
+          "quote": "Eric Pfeifer, a psychotherapy researcher, also concedes that some people may not benefit from silence, particularly those who are in a heightened state of stress.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 2 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t1-p2-threat",
+          "word": "threat",
+          "en": "something that could cause damage or harm",
+          "vi": "mối đe dọa",
+          "quote": "The World Health Organization has recently designated excessive noise as an 'underestimated threat' to public health, and has said that people living in cities such as Mumbai, Tokyo and Buenos Aires are being exposed to far more than the recommended 40 decibels of noise at night.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 2 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t1-p2-disease",
+          "word": "disease",
+          "en": "an illness affecting an organism",
+          "vi": "bệnh",
+          "quote": "When we are exposed to too much noise over the long term, however, those responses can lead to a multitude of health issues, from sleep disturbance to even cardiovascular disease.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 2 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t1-p2-participants",
+          "word": "Participants",
+          "en": "a person who takes part in an activity or study",
+          "vi": "người tham gia",
+          "quote": "Participants had their brains scanned using functional magnetic resonance imaging at the beginning and end of the trial.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 2 · Đoạn 5 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c21-t1-p3",
+      "title": "Book review: The World of Sugar by Ulbe Bosma",
+      "book": 21,
+      "test": 1,
+      "part": 3,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c21-t1-p3-subsidised",
+          "word": "subsidised",
+          "en": "financially supported to reduce costs or prices",
+          "vi": "được trợ cấp",
+          "quote": "It has also been massively subsidised and sold at artificially low prices on world markets, threatening the livelihood of producers of cane sugar.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t1-p3-livelihood",
+          "word": "livelihood",
+          "en": "the way someone earns enough to live",
+          "vi": "sinh kế",
+          "quote": "It has also been massively subsidised and sold at artificially low prices on world markets, threatening the livelihood of producers of cane sugar.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t1-p3-abolition",
+          "word": "abolition",
+          "en": "the act of officially ending a system or practice",
+          "vi": "sự bãi bỏ",
+          "quote": "Following the abolition of slavery in the British Empire, cane sugar was imported to Britain from places which retained the practice, such as Cuba and Brazil.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 3 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t1-p3-plantations",
+          "word": "plantations",
+          "en": "large areas where crops are grown commercially",
+          "vi": "các đồn điền",
+          "quote": "The sweet-toothed British first bought cane sugar from their own slavery-dependent colonial plantations.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 3 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t1-p3-refinement",
+          "word": "refinement",
+          "en": "processing a substance to make it purer",
+          "vi": "sự tinh chế",
+          "quote": "Further processes involved boiling (from the 19th century, this often involved vacuum systems) and the separation of sugar from other materials in a process known as refinement.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 3 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t1-p3-ubiquitous",
+          "word": "ubiquitous",
+          "en": "present or found almost everywhere",
+          "vi": "có mặt khắp nơi",
+          "quote": "Where once only tiny quantities of sugar could be produced, now new techniques, varieties, fertilisers, irrigation systems and much more have turned gleaming white sugar into a ubiquitous chemical.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 3 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t1-p3-irrigation",
+          "word": "irrigation",
+          "en": "supplying land with water for crops",
+          "vi": "sự tưới tiêu",
+          "quote": "Where once only tiny quantities of sugar could be produced, now new techniques, varieties, fertilisers, irrigation systems and much more have turned gleaming white sugar into a ubiquitous chemical.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 3 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t1-p3-agriculture",
+          "word": "agriculture",
+          "en": "the practice of growing crops and raising animals",
+          "vi": "nông nghiệp",
+          "quote": "But sugar production was never just a matter of agriculture.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 21 · Test 1 · Passage 3 · Đoạn 6 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c21-t2-p1",
+      "title": "Do animals dream?",
+      "book": 21,
+      "test": 2,
+      "part": 1,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c21-t2-p1-electrodes",
+          "word": "electrodes",
+          "en": "devices that detect or conduct electrical signals",
+          "vi": "các điện cực",
+          "quote": "Studies using electrodes attached to the heads of sleepers have shown that when we sleep, we do so in two ways that alternate throughout the night.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p1-alternate",
+          "word": "alternate",
+          "en": "to occur in turn, one after another",
+          "vi": "luân phiên; xen kẽ",
+          "quote": "Studies using electrodes attached to the heads of sleepers have shown that when we sleep, we do so in two ways that alternate throughout the night.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p1-paralysed",
+          "word": "paralysed",
+          "en": "temporarily unable to move",
+          "vi": "bị tê liệt; không cử động được",
+          "quote": "Our muscles also twitch slightly, though they are largely paralysed so we don't hurt ourselves.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p1-vivid",
+          "word": "vivid",
+          "en": "very clear and detailed in the mind",
+          "vi": "sống động; rõ nét",
+          "quote": "Most dream states, and certainly those with the most vivid dreams, happen during REM sleep.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p1-vibrations",
+          "word": "vibrations",
+          "en": "rapid small movements to and fro",
+          "vi": "các rung động",
+          "quote": "Dogs primarily navigate the world using smell while spiders rely much more on vibrations.",
+          "paragraphIndex": 8,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 1 · Đoạn 9 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p1-predator",
+          "word": "predator",
+          "en": "an animal that hunts other animals for food",
+          "vi": "động vật săn mồi",
+          "quote": "Costello, as the octopus was called, thrashed around, extended his mantle as if trying to make himself look bigger, and squirted ink as though he were being attacked by a predator.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 1 · Đoạn 8 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p1-evidence",
+          "word": "evidence",
+          "en": "information that supports or challenges a claim",
+          "vi": "bằng chứng",
+          "quote": "There's some evidence that other mammals may also dream.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 1 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p1-nevertheless",
+          "word": "Nevertheless",
+          "en": "despite what has just been said",
+          "vi": "tuy nhiên; dù vậy",
+          "quote": "Nevertheless, in many cases REM sleep does seem to have benefits.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 1 · Đoạn 5 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c21-t2-p2",
+      "title": "Mapungubwe",
+      "book": 21,
+      "test": 2,
+      "part": 2,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c21-t2-p2-flourished",
+          "word": "flourished",
+          "en": "developed and did very well",
+          "vi": "phát triển thịnh vượng",
+          "quote": "Located in southern Africa just below the Limpopo River, the kingdom of Mapungubwe, flourished between the 11th and 13th century CE",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 2 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p2-plateau",
+          "word": "plateau",
+          "en": "a large raised area of relatively flat land",
+          "vi": "cao nguyên",
+          "quote": "The area controlled by the rulers of Mapungubwe had at its heart a large sandstone plateau, which was easily defended due to its inaccessibility.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 2 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p2-droughts",
+          "word": "droughts",
+          "en": "a prolonged period of very low rainfall",
+          "vi": "hạn hán",
+          "quote": "The kingdom of Mapungubwe was already in decline by the late 13th century, probably because overpopulation placed too much stress on local resources, a situation that may have been brought to a crisis point by a series of droughts.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 2 · Đoạn 8 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p2-archaeology",
+          "word": "Archaeology",
+          "en": "the study of the past through physical remains",
+          "vi": "khảo cổ học",
+          "quote": "Archaeology has revealed extensive layers of bones and manure, which indicate that from the 9th century CE there were large cattle herds, the traditional source of political power in southern African communities.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 2 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p2-population",
+          "word": "population",
+          "en": "the number or group of individuals in an area",
+          "vi": "quần thể; dân số",
+          "quote": "The total population of Mapungubwe at its peak in the mid-13th century was around 5,000 people.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 2 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p2-resources",
+          "word": "resources",
+          "en": "a supply or asset that can be used",
+          "vi": "nguồn lực; tài nguyên",
+          "quote": "The kingdom of Mapungubwe was already in decline by the late 13th century, probably because overpopulation placed too much stress on local resources, a situation that may have been brought to a crisis point by a series of droughts.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 2 · Đoạn 8 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p2-evidence",
+          "word": "evidence",
+          "en": "information that supports or challenges a claim",
+          "vi": "bằng chứng",
+          "quote": "One such object that has been discovered may have been a sceptre, while additional evidence of local gold-working is a rhinoceros figurine made from small hammered sheets, and thousands of small gold beads.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 2 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p2-indicated",
+          "word": "indicated",
+          "en": "to show or suggest something",
+          "vi": "cho thấy; gợi ra",
+          "quote": "Occupation on the hill dates from the 11 th century and the entire complex was surrounded by a wooden palisade*, as indicated by postholes made in the rock.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 2 · Đoạn 3 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c21-t2-p3",
+      "title": "Artificial Intelligence",
+      "book": 21,
+      "test": 2,
+      "part": 3,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c21-t2-p3-sensationalist",
+          "word": "sensationalist",
+          "en": "presented to attract attention through shock or excitement",
+          "vi": "giật gân",
+          "quote": "There seems to be no shortage of sensationalist news about how AI could cure diseases, accelerate human innovation and improve human creativity.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p3-accelerate",
+          "word": "accelerate",
+          "en": "to make something happen or develop faster",
+          "vi": "đẩy nhanh; thúc đẩy",
+          "quote": "There seems to be no shortage of sensationalist news about how AI could cure diseases, accelerate human innovation and improve human creativity.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p3-artificial",
+          "word": "artificial",
+          "en": "made by people rather than occurring naturally",
+          "vi": "nhân tạo",
+          "quote": "In many countries in the West, hysteria about the future of artificial intelligence (AI) is everywhere.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p3-intelligence",
+          "word": "intelligence",
+          "en": "the ability to learn, understand and reason",
+          "vi": "trí thông minh",
+          "quote": "In many countries in the West, hysteria about the future of artificial intelligence (AI) is everywhere.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p3-diseases",
+          "word": "diseases",
+          "en": "an illness affecting an organism",
+          "vi": "bệnh",
+          "quote": "There seems to be no shortage of sensationalist news about how AI could cure diseases, accelerate human innovation and improve human creativity.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p3-demonstrate",
+          "word": "demonstrate",
+          "en": "to show clearly using explanation or evidence",
+          "vi": "chứng minh; minh họa",
+          "quote": "These examples demonstrate that there is no AI solution for everything.",
+          "paragraphIndex": 12,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 3 · Đoạn 13 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p3-drawbacks",
+          "word": "drawbacks",
+          "en": "a disadvantage or difficulty",
+          "vi": "bất lợi",
+          "quote": "The medical profession has also recognised the drawbacks to AI.",
+          "paragraphIndex": 10,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 3 · Đoạn 11 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t2-p3-infrastructure",
+          "word": "infrastructure",
+          "en": "basic systems and facilities needed by a society",
+          "vi": "cơ sở hạ tầng",
+          "quote": "AI systems need a lot of data to function, but the public sector typically does not have the appropriate data infrastructure to support advanced machine learning.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 21 · Test 2 · Passage 3 · Đoạn 6 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c21-t3-p1",
+      "title": "Saving the saiga",
+      "book": 21,
+      "test": 3,
+      "part": 1,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c21-t3-p1-herds",
+          "word": "herds",
+          "en": "groups of animals that live or move together",
+          "vi": "các đàn động vật",
+          "quote": "In the worst cases, herds may starve to death after being trapped.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 1 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p1-confined",
+          "word": "confined",
+          "en": "restricted to a particular place or limit",
+          "vi": "bị giới hạn trong",
+          "quote": "Today, the saiga is largely confined to a single country: Kazakhstan.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p1-native",
+          "word": "native",
+          "en": "originating naturally in a particular place",
+          "vi": "bản địa",
+          "quote": "The saiga, a species of antelope native to Central Asia, once roamed the vast grasslands of this region in enormous herds, many millions strong.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p1-extinction",
+          "word": "extinction",
+          "en": "the disappearance of an entire species",
+          "vi": "sự tuyệt chủng",
+          "quote": "It was almost driven to extinction by hunters in the 19th century.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 1 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p1-endangered",
+          "word": "endangered",
+          "en": "at risk of disappearing as a species",
+          "vi": "có nguy cơ tuyệt chủng",
+          "quote": "The world's strangest-looking antelope remains critically endangered, but the direction of travel is positive.",
+          "paragraphIndex": 9,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 1 · Đoạn 10 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p1-habitat",
+          "word": "habitat",
+          "en": "the natural place in which an organism lives",
+          "vi": "môi trường sống tự nhiên",
+          "quote": "Another threat to the survival of the saiga is loss of habitat, as a result of agricultural expansion and human settlement.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 1 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p1-conservation",
+          "word": "Conservation",
+          "en": "protection and careful management of nature",
+          "vi": "bảo tồn thiên nhiên",
+          "quote": "But thanks to the intervention of the Altyn Dala Conservation Initiative, the most recent episodes in the ongoing story of the saiga have been relatively uplifting.",
+          "paragraphIndex": 9,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 1 · Đoạn 10 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p1-species",
+          "word": "species",
+          "en": "a group of organisms of the same biological kind",
+          "vi": "loài",
+          "quote": "These so-called mass mortality events represent an unpredictable and serious threat to the species.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 1 · Đoạn 7 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c21-t3-p2",
+      "title": "The problems of getting around the city of Dar es Salaam",
+      "book": 21,
+      "test": 3,
+      "part": 2,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c21-t3-p2-projections",
+          "word": "projections",
+          "en": "estimates of what may happen in the future",
+          "vi": "các dự báo",
+          "quote": "United Nations projections anticipate it will become a megacity within seven years as its population passes 10 million, reaching 13.4 million by 2035.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 2 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p2-settlements",
+          "word": "settlements",
+          "en": "places where people have established homes",
+          "vi": "các khu dân cư",
+          "quote": "Today, four out of five of its people live in single-storey informal settlements on the spreading edges of the city, where the journey to and from the centre regularly takes over two hours.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 2 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p2-arterial",
+          "word": "arterial",
+          "en": "describing major routes that carry traffic into or through a city",
+          "vi": "thuộc tuyến giao thông huyết mạch",
+          "quote": "Dar es Salaam's reliance on four arterial roads into the city is a legacy of the colonial government that planned the city at the start of the 20th century to cater for a population of 35,000.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 2 · Đoạn 4 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p2-periphery",
+          "word": "periphery",
+          "en": "the outer edge of an area",
+          "vi": "vùng ven; rìa ngoài",
+          "quote": "Nearly all the expansion is happening on the periphery, and nearly all takes place informally without any agreed strategy.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 2 · Đoạn 4 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p2-capacity",
+          "word": "capacity",
+          "en": "the maximum amount a system can carry or hold",
+          "vi": "sức chứa; công suất tối đa",
+          "quote": "A shortage of buses after a serious flood at the main depot during the rainy season means the system is carrying 200,000 people a day - half the expected capacity.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 2 · Đoạn 8 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p2-accessible",
+          "word": "accessible",
+          "en": "able to be reached or used by people",
+          "vi": "có thể tiếp cận; sử dụng được",
+          "quote": "Ticket purchase and control takes place at stations prior to boarding and the buses are step-free, which means the entire route is accessible to people using wheelchairs or who are travelling with baby buggies.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 2 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p2-population",
+          "word": "population",
+          "en": "the number or group of individuals in an area",
+          "vi": "quần thể; dân số",
+          "quote": "Its population has increased eightfold since 1980 and swells by half a million people every year.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 2 · Đoạn 1 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c21-t3-p3",
+      "title": "Rethinking the Past",
+      "book": 21,
+      "test": 3,
+      "part": 3,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c21-t3-p3-evolution",
+          "word": "Evolution",
+          "en": "the process of biological change across generations",
+          "vi": "sự tiến hóa",
+          "quote": "Evolution usually works by incremental steps and so does technology.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 3 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p3-crucial",
+          "word": "crucial",
+          "en": "extremely important to an outcome",
+          "vi": "then chốt; cực kỳ quan trọng",
+          "quote": "Discoveries have come thick and fast over the last decade or so, and these have forced us to rethink many crucial points, such as how old our species is - about 300,000 years old as opposed to 200,000 - and what extinct hominins, such as our cousins the Neanderthals, were really like.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p3-species",
+          "word": "species",
+          "en": "a group of organisms of the same biological kind",
+          "vi": "loài",
+          "quote": "That's almost 200,000 years before our species, Homo sapiens, evolved.",
+          "paragraphIndex": 2,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 3 · Đoạn 3 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p3-archaeology",
+          "word": "Archaeology",
+          "en": "the study of the past through physical remains",
+          "vi": "khảo cổ học",
+          "quote": "Archaeology was invented by individuals with now unfashionably patriarchal views about gender, and those notions fed into their research.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 3 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p3-evidence",
+          "word": "evidence",
+          "en": "information that supports or challenges a claim",
+          "vi": "bằng chứng",
+          "quote": "But there was never that much evidence that human evolution worked this way.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 3 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p3-significant",
+          "word": "significant",
+          "en": "important; in research, meeting a stated statistical criterion",
+          "vi": "đáng kể; có ý nghĩa thống kê trong ngữ cảnh nghiên cứu",
+          "quote": "Today's researchers are trying to unpick this stuff, and there have been some significant steps in recent years.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 3 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p3-research",
+          "word": "research",
+          "en": "systematic investigation to develop knowledge",
+          "vi": "nghiên cứu",
+          "quote": "Archaeology was invented by individuals with now unfashionably patriarchal views about gender, and those notions fed into their research.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 3 · Đoạn 7 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t3-p3-nevertheless",
+          "word": "Nevertheless",
+          "en": "despite what has just been said",
+          "vi": "tuy nhiên; dù vậy",
+          "quote": "Nevertheless, in the Rising Star cave system in South Africa where the H. naledi remains were found, researchers have found what seem to be etchings - resembling rudimentary artwork - on the cave walls, though these have yet to be firmly dated.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 21 · Test 3 · Passage 3 · Đoạn 4 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c21-t4-p1",
+      "title": "The problems and benefits created by the spread of the water hyacinth in Kenya",
+      "book": 21,
+      "test": 4,
+      "part": 1,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c21-t4-p1-obstructing",
+          "word": "obstructing",
+          "en": "blocking or making movement difficult",
+          "vi": "cản trở; gây tắc nghẽn",
+          "quote": "Scientists there called it the 'world's worst aquatic weed', after it spread from the southernmost tip of Africa in the early 1900s and started obstructing major dams and rivers.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p1-aquatic-weed",
+          "word": "aquatic weed",
+          "en": "an unwanted plant that grows in water",
+          "vi": "cỏ dại thủy sinh",
+          "quote": "Scientists there called it the 'world's worst aquatic weed', after it spread from the southernmost tip of Africa in the early 1900s and started obstructing major dams and rivers.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p1-native",
+          "word": "native",
+          "en": "originating naturally in a particular place",
+          "vi": "bản địa",
+          "quote": "of the water hyacinth in Kenya Water hyacinth (Eichhornia crassipes), an aquatic plant native to South America, first appeared in countries in Africa in the early 1900s.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 1 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p1-habitat",
+          "word": "habitat",
+          "en": "the natural place in which an organism lives",
+          "vi": "môi trường sống tự nhiên",
+          "quote": "There, with no natural predators and perfect temperature conditions, the plant began spreading in the open water, blocking fishing routes and providing a new habitat for disease-carrying mosquitoes.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 1 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p1-predators",
+          "word": "predators",
+          "en": "an animal that hunts other animals for food",
+          "vi": "động vật săn mồi",
+          "quote": "There, with no natural predators and perfect temperature conditions, the plant began spreading in the open water, blocking fishing routes and providing a new habitat for disease-carrying mosquitoes.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 1 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p1-population",
+          "word": "population",
+          "en": "the number or group of individuals in an area",
+          "vi": "quần thể; dân số",
+          "quote": "In Dunga, the machines produce enough gas to serve about 60% of the village's population.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 1 · Đoạn 8 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p1-diseases",
+          "word": "diseases",
+          "en": "an illness affecting an organism",
+          "vi": "bệnh",
+          "quote": "She says families who switch to the smokeless cooking method could expect fewer respiratory diseases.",
+          "paragraphIndex": 9,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 1 · Đoạn 10 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p1-predicted",
+          "word": "predicted",
+          "en": "to say what is expected to happen",
+          "vi": "dự đoán",
+          "quote": "Just about 4kg of the dried plant would be enough to cater for a large family's daily energy needs, early research predicted.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 1 · Đoạn 5 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c21-t4-p2",
+      "title": "How could multilingualism benefit India's poorest schoolchildren?",
+      "book": 21,
+      "test": 4,
+      "part": 2,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c21-t4-p2-multilingualism",
+          "word": "Multilingualism",
+          "en": "the use or knowledge of several languages",
+          "vi": "việc sử dụng nhiều ngôn ngữ",
+          "quote": "The overriding aim of the four-year project, called 'Multilingualism and Multiliteracy', is to find out why in a country where multilingualism is so common (more than 255 million people in India speak at least two languages, and nearly 90 million speak three or more languages), the many benefits of speaking more than one language, observed in schools in Europe for instance, do not apply to many of India's schoolchildren.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 2 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p2-bustling",
+          "word": "bustling",
+          "en": "full of busy activity",
+          "vi": "nhộn nhịp",
+          "quote": "The crowded and bustling streets of Delhi teem with life.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 2 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p2-evidence",
+          "word": "evidence",
+          "en": "information that supports or challenges a claim",
+          "vi": "bằng chứng",
+          "quote": "According to Tsimpli, most of the evidence from this and other projects shows that English instruction for children from low socio-economic areas might not be the best way for them to learn, at least in the first three years of primary education.",
+          "paragraphIndex": 5,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 2 · Đoạn 6 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p2-survival",
+          "word": "survival",
+          "en": "the state of continuing to live or exist",
+          "vi": "sự sống sót",
+          "quote": "They are likely to mature faster and come into closer contact with the numeracy skills essential for day-to-day survival.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 2 · Đoạn 8 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p2-research",
+          "word": "research",
+          "en": "systematic investigation to develop knowledge",
+          "vi": "nghiên cứu",
+          "quote": "The research project, which focuses on 8 to 11-yearold schoolchildren in rural and urban areas, collects data on whether the schoolchildren live in slum* or non-slum areas.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 2 · Đoạn 4 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p2-effective",
+          "word": "effective",
+          "en": "producing the intended result",
+          "vi": "có hiệu lực; đạt kết quả mong muốn",
+          "quote": "The trick may be to bridge school skills with life skills and make use of the richness of a child's life experience to help them learn in the most effective ways possible,' says Tsimpli.",
+          "paragraphIndex": 10,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 2 · Đoạn 11 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p2-urban",
+          "word": "urban",
+          "en": "relating to a town or city",
+          "vi": "thuộc đô thị",
+          "quote": "Many of the children have moved from remote, rural areas to urban areas.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 2 · Đoạn 4 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p2-infrastructure",
+          "word": "infrastructure",
+          "en": "basic systems and facilities needed by a society",
+          "vi": "cơ sở hạ tầng",
+          "quote": "They are so poor they have to live in slums and, as a result of migration, they may speak languages that are different from the regional language. * slum: a very densely populated area in which the infrastructure is incomplete and services inadequate or non-existent Having already tested 1,000 children, the researchers will now embark on retesting them.",
+          "paragraphIndex": 3,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 2 · Đoạn 4 trong bài đọc hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "c21-t4-p3",
+      "title": "The Globemakers: The Curious Story of an Ancient Craft",
+      "book": 21,
+      "test": 4,
+      "part": 3,
+      "mode": "full",
+      "cards": [
+        {
+          "id": "c21-t4-p3-bespoke",
+          "word": "bespoke",
+          "en": "made specially for a particular customer",
+          "vi": "được làm riêng theo yêu cầu",
+          "quote": "It ended with his establishing the world's only bespoke globemaking company.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p3-obstacles",
+          "word": "obstacles",
+          "en": "things that block progress or make it difficult",
+          "vi": "trở ngại",
+          "quote": "What seemed simple enough to start with triggered an almost obsessive, decade-long journey, marked by a series of obstacles that would have deterred anyone less determined.",
+          "paragraphIndex": 0,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 3 · Đoạn 1 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p3-craftsmanship",
+          "word": "craftsmanship",
+          "en": "skill in making things carefully by hand",
+          "vi": "tay nghề thủ công",
+          "quote": "But it is more than enough to stir up admiration for the craftsmanship of the great mapmakers of the past and the obsessive determination of a modern successor who revived their almost moribund art.",
+          "paragraphIndex": 7,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 3 · Đoạn 8 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p3-painstaking",
+          "word": "painstaking",
+          "en": "requiring great care and patient effort",
+          "vi": "tỉ mỉ; công phu",
+          "quote": "Bellerby's frustration at the painstaking process of attaching the gores to the globe surface - after having found a glue with precisely the right adhesive qualities - is palpable.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 3 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p3-spherical",
+          "word": "spherical",
+          "en": "shaped like a ball",
+          "vi": "có dạng hình cầu",
+          "quote": "After all, contrary to stubbornly held popular views of our ancestors' geographical ignorance, we have known that the world is spherical since at least the 6th century BCE.",
+          "paragraphIndex": 1,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 3 · Đoạn 2 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p3-adhesive",
+          "word": "adhesive",
+          "en": "able to stick things together",
+          "vi": "có tính kết dính",
+          "quote": "Bellerby's frustration at the painstaking process of attaching the gores to the globe surface - after having found a glue with precisely the right adhesive qualities - is palpable.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 3 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p3-experiments",
+          "word": "experiments",
+          "en": "a test designed to investigate an idea",
+          "vi": "thí nghiệm",
+          "quote": "This series of abortive experiments taught Bellerby a lot about the challenges of making globes, which he communicates here to the reader.",
+          "paragraphIndex": 4,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 3 · Đoạn 5 trong bài đọc hệ thống."
+        },
+        {
+          "id": "c21-t4-p3-ancient",
+          "word": "ancient",
+          "en": "belonging to the very distant past",
+          "vi": "cổ đại",
+          "quote": "Although a celebration of the revival of an ancient craft, Bellerby's book is also a lament for the fading away of centuries-old traditions.",
+          "paragraphIndex": 6,
+          "sourceNote": "Cambridge 21 · Test 4 · Passage 3 · Đoạn 7 trong bài đọc hệ thống."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,896 @@
+{
+  "schemaVersion": 1,
+  "language": "en-vi",
+  "title": "Task 1 · Nhìn dữ liệu, viết rõ ý",
+  "sourcePolicy": "Một bài dùng dữ liệu chọn lọc từ native Doc của cô; ba bài là dữ liệu giả định có nhãn rõ. Tất cả bài mẫu được viết mới; không gán band đã được chấm.",
+  "models": [
+    {
+      "id": "energy-mix",
+      "task": "Academic Writing Task 1",
+      "title": "Nhu cầu năng lượng và cơ cấu nguồn cung",
+      "prompt": "The line graph shows energy consumption in Country A between 1990 and 2020. The table gives the percentage supplied by four energy sources in 1990 and 2020. Summarise the main features and make relevant comparisons. Write at least 150 words.",
+      "chartType": "line-and-table",
+      "data": {
+        "unit": "million tonnes of oil equivalent",
+        "line": {
+          "years": [
+            1990,
+            2000,
+            2010,
+            2020
+          ],
+          "series": [
+            {
+              "name": "Total energy consumption",
+              "values": [
+                120,
+                165,
+                230,
+                260
+              ]
+            }
+          ]
+        },
+        "table": {
+          "unit": "% of total consumption",
+          "columns": [
+            "Source",
+            "1990",
+            "2020"
+          ],
+          "rows": [
+            [
+              "Coal",
+              55,
+              30
+            ],
+            [
+              "Oil",
+              28,
+              22
+            ],
+            [
+              "Natural gas",
+              12,
+              26
+            ],
+            [
+              "Renewables",
+              5,
+              22
+            ]
+          ]
+        }
+      },
+      "source": {
+        "kind": "adapted-teacher-data",
+        "url": "https://docs.google.com/document/d/1-MtPPJboD0MmQwwYOGtVAmSsxyX3OCt1g6ECb3tZeLQ/edit",
+        "title": "IELTS_Writing_Task1_Mixed_Charts_Band6-7-8",
+        "location": "PHẦN G, ĐỀ 2",
+        "adaptation": "Dùng bốn mốc của đường biểu diễn; bảng chỉ giữ hai năm đầu/cuối có dữ liệu xác định trong nội dung. Biểu đồ phải dựng lại đúng bộ dữ liệu này. Bài mẫu mới, không giữ nhãn band của tài liệu nguồn."
+      },
+      "modelLabel": "Bài mẫu luyện tập được biên soạn mới; chưa được giám khảo chấm band.",
+      "band": null,
+      "modelEn": "The line graph shows how much energy Country A consumed between 1990 and 2020, while the table compares the contributions of four energy sources at the beginning and end of this period.\n\nOverall, total consumption more than doubled, although growth was slower after 2010. Coal remained the largest source, but its share fell considerably as natural gas and renewables became more prominent.\n\nConsumption stood at 120 million tonnes of oil equivalent in 1990 and rose to 165 million in 2000. It then increased by 65 million over the next decade, reaching 230 million in 2010. The final ten years saw a smaller increase of 30 million, bringing the total to 260 million.\n\nIn the table, coal accounted for 55% of consumption in 1990, followed by oil at 28%. By 2020, these figures had fallen to 30% and 22%, respectively. By contrast, natural gas increased from 12% to 26%, while the renewable share rose from 5% to 22%, equalling that of oil.",
+      "wordCount": 161,
+      "modelVi": "Biểu đồ đường cho biết lượng năng lượng quốc gia A tiêu thụ từ năm 1990 đến 2020, còn bảng so sánh đóng góp của bốn nguồn năng lượng ở đầu và cuối giai đoạn.\n\nNhìn chung, tổng tiêu thụ tăng hơn gấp đôi, dù tăng chậm hơn sau năm 2010. Than vẫn là nguồn lớn nhất, nhưng tỷ trọng giảm đáng kể trong khi khí tự nhiên và năng lượng tái tạo chiếm tỷ trọng cao hơn.\n\nTiêu thụ ở mức 120 triệu tấn dầu tương đương năm 1990 và tăng lên 165 triệu năm 2000. Sau đó tăng thêm 65 triệu trong thập kỷ tiếp theo, đạt 230 triệu năm 2010. Mười năm cuối ghi nhận mức tăng nhỏ hơn, là 30 triệu, đưa tổng lên 260 triệu.\n\nTrong bảng, than chiếm 55% tiêu thụ năm 1990, tiếp theo là dầu ở mức 28%. Đến năm 2020, các tỷ lệ này đã giảm lần lượt còn 30% và 22%. Ngược lại, khí tự nhiên tăng từ 12% lên 26%, còn tỷ trọng tái tạo tăng từ 5% lên 22%, bằng tỷ trọng dầu.",
+      "sentences": [
+        {
+          "en": "The line graph shows how much energy Country A consumed between 1990 and 2020, while the table compares the contributions of four energy sources at the beginning and end of this period.",
+          "vi": "Biểu đồ đường cho biết lượng năng lượng quốc gia A tiêu thụ từ năm 1990 đến 2020, còn bảng so sánh đóng góp của bốn nguồn năng lượng ở đầu và cuối giai đoạn.",
+          "hints": [
+            "Giới thiệu cả đường biểu diễn và bảng; nêu phạm vi thời gian."
+          ],
+          "cloze": [
+            {
+              "answer": "while",
+              "hint": "Liên từ giới thiệu thông tin thứ hai.",
+              "explanationVi": "While nối hai mệnh đề, mỗi mệnh đề có chủ ngữ và động từ."
+            }
+          ],
+          "paragraph": 1,
+          "id": "energy-mix-s1"
+        },
+        {
+          "en": "Overall, total consumption more than doubled, although growth was slower after 2010.",
+          "vi": "Nhìn chung, tổng tiêu thụ tăng hơn gấp đôi, dù tăng chậm hơn sau năm 2010.",
+          "hints": [
+            "So 260 với 2 × 120; so mức tăng từng thập kỷ."
+          ],
+          "cloze": [
+            {
+              "answer": "more than doubled",
+              "hint": "260 lớn hơn hai lần 120.",
+              "explanationVi": "More than doubled mô tả tăng vượt gấp đôi, không chỉ tăng gấp đôi."
+            }
+          ],
+          "paragraph": 2,
+          "id": "energy-mix-s2"
+        },
+        {
+          "en": "Coal remained the largest source, but its share fell considerably as natural gas and renewables became more prominent.",
+          "vi": "Than vẫn là nguồn lớn nhất, nhưng tỷ trọng giảm đáng kể trong khi khí tự nhiên và năng lượng tái tạo chiếm tỷ trọng cao hơn.",
+          "hints": [
+            "So tỷ trọng, không suy ra lượng than tuyệt đối giảm."
+          ],
+          "cloze": [
+            {
+              "answer": "its share",
+              "hint": "Cụm danh từ chỉ tỷ trọng của than.",
+              "explanationVi": "Share ở đây là phần trăm trong tổng; không đồng nghĩa với lượng tuyệt đối."
+            }
+          ],
+          "paragraph": 2,
+          "id": "energy-mix-s3"
+        },
+        {
+          "en": "Consumption stood at 120 million tonnes of oil equivalent in 1990 and rose to 165 million in 2000.",
+          "vi": "Tiêu thụ ở mức 120 triệu tấn dầu tương đương năm 1990 và tăng lên 165 triệu năm 2000.",
+          "hints": [
+            "Dùng quá khứ đơn; giữ đúng đơn vị."
+          ],
+          "cloze": [
+            {
+              "answer": "stood at",
+              "hint": "Cụm mô tả mức tại một thời điểm.",
+              "explanationVi": "Stood at + số liệu mô tả giá trị tại mốc được nêu."
+            }
+          ],
+          "paragraph": 3,
+          "id": "energy-mix-s4"
+        },
+        {
+          "en": "It then increased by 65 million over the next decade, reaching 230 million in 2010.",
+          "vi": "Sau đó tăng thêm 65 triệu trong thập kỷ tiếp theo, đạt 230 triệu năm 2010.",
+          "hints": [
+            "230 − 165 = 65; by chỉ mức tăng."
+          ],
+          "cloze": [
+            {
+              "answer": "by",
+              "hint": "Giới từ chỉ mức tăng thêm.",
+              "explanationVi": "Increased by 65 mô tả chênh lệch; increased to 230 mô tả mức cuối."
+            }
+          ],
+          "paragraph": 3,
+          "id": "energy-mix-s5"
+        },
+        {
+          "en": "The final ten years saw a smaller increase of 30 million, bringing the total to 260 million.",
+          "vi": "Mười năm cuối ghi nhận mức tăng nhỏ hơn, là 30 triệu, đưa tổng lên 260 triệu.",
+          "hints": [
+            "260 − 230 = 30; không dùng levelled off vì vẫn tăng."
+          ],
+          "cloze": [
+            {
+              "answer": "a smaller increase",
+              "hint": "So mức tăng cuối kỳ với thập kỷ trước.",
+              "explanationVi": "Smaller là dạng so sánh của small; increase ở đây là danh từ."
+            }
+          ],
+          "paragraph": 3,
+          "id": "energy-mix-s6"
+        },
+        {
+          "en": "In the table, coal accounted for 55% of consumption in 1990, followed by oil at 28%.",
+          "vi": "Trong bảng, than chiếm 55% tiêu thụ năm 1990, tiếp theo là dầu ở mức 28%.",
+          "hints": [
+            "Nêu hai nguồn dẫn đầu ở năm đầu."
+          ],
+          "cloze": [
+            {
+              "answer": "accounted for",
+              "hint": "Động từ chỉ chiếm một tỷ lệ.",
+              "explanationVi": "Accounted for + tỷ lệ; không thêm of sau for."
+            }
+          ],
+          "paragraph": 4,
+          "id": "energy-mix-s7"
+        },
+        {
+          "en": "By 2020, these figures had fallen to 30% and 22%, respectively.",
+          "vi": "Đến năm 2020, các tỷ lệ này đã giảm lần lượt còn 30% và 22%.",
+          "hints": [
+            "Respectively giữ thứ tự coal rồi oil."
+          ],
+          "cloze": [
+            {
+              "answer": "respectively",
+              "hint": "Trạng từ ghép hai tỷ lệ với hai nguồn theo thứ tự.",
+              "explanationVi": "30% ứng với coal; 22% ứng với oil."
+            }
+          ],
+          "paragraph": 4,
+          "id": "energy-mix-s8"
+        },
+        {
+          "en": "By contrast, natural gas increased from 12% to 26%, while the renewable share rose from 5% to 22%, equalling that of oil.",
+          "vi": "Ngược lại, khí tự nhiên tăng từ 12% lên 26%, còn tỷ trọng tái tạo tăng từ 5% lên 22%, bằng tỷ trọng dầu.",
+          "hints": [
+            "Natural gas ở đây nói về tỷ trọng theo ngữ cảnh bảng."
+          ],
+          "cloze": [
+            {
+              "answer": "equalling that of oil",
+              "hint": "Cụm diễn tả tỷ trọng 22% bằng dầu.",
+              "explanationVi": "That thay cho share, giúp không lặp từ."
+            }
+          ],
+          "paragraph": 4,
+          "id": "energy-mix-s9"
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "en": "account for + percentage",
+          "vi": "chiếm một tỷ lệ"
+        },
+        {
+          "en": "increase by / increase to",
+          "vi": "tăng thêm / tăng lên mức"
+        },
+        {
+          "en": "the share of",
+          "vi": "tỷ trọng của"
+        }
+      ],
+      "accuracyChecks": [
+        "Tổng từng cột nguồn năng lượng = 100%.",
+        "260/120 > 2; mức tăng 2000–2010 là 65, 2010–2020 là 30.",
+        "Tỷ trọng than giảm không có nghĩa lượng than tuyệt đối giảm: 55% × 120 = 66; 30% × 260 = 78. Không suy diễn quan hệ nguyên nhân."
+      ],
+      "practice": {
+        "typing": "Chép từng câu, sau đó che mẫu và gõ lại.",
+        "dictation": "Nghe từng câu bằng giọng tổng hợp nếu thiết bị hỗ trợ tiếng Anh, gõ lại rồi mở đáp án.",
+        "assessmentNotice": "So khớp khi chép chỉ kiểm tra khả năng tái hiện mẫu. Khi viết tự do, cách diễn đạt khác vẫn có thể đúng; không tự quy đổi điểm gõ thành band IELTS."
+      }
+    },
+    {
+      "id": "commuting",
+      "task": "Academic Writing Task 1",
+      "title": "Phương tiện đi làm trong một thành phố giả định",
+      "prompt": "The bar chart compares the main means of travelling to work in a city in 2010 and 2020. Summarise the main features and make relevant comparisons. Write at least 150 words.",
+      "chartType": "grouped-bar",
+      "data": {
+        "unit": "% of commuters",
+        "categories": [
+          "Car",
+          "Bus",
+          "Train",
+          "Bicycle"
+        ],
+        "series": [
+          {
+            "name": "2010",
+            "values": [
+              50,
+              25,
+              15,
+              10
+            ]
+          },
+          {
+            "name": "2020",
+            "values": [
+              35,
+              30,
+              20,
+              15
+            ]
+          }
+        ]
+      },
+      "source": {
+        "kind": "original-synthetic-practice",
+        "title": "Dữ liệu giả định do Ms. Hien Learning biên soạn",
+        "notice": "Không phải đề thi Cambridge hoặc thống kê thực tế."
+      },
+      "modelLabel": "Bài mẫu luyện tập được biên soạn mới; chưa được giám khảo chấm band.",
+      "band": null,
+      "modelEn": "The bar chart compares the proportions of commuters who used four different forms of transport in a city in 2010 and 2020.\n\nOverall, cars remained the most common means of getting to work, despite a substantial fall in their share. The other three modes all gained popularity, and the gap between cars and buses narrowed markedly.\n\nIn 2010, exactly half of commuters travelled by car, compared with a quarter who took the bus. Train passengers accounted for a further 15%, while bicycles were the least used option, at 10%.\n\nBy 2020, the proportion travelling by car had dropped to 35%, a decline of 15 percentage points. Bus use rose by five points to 30%, placing it only five points behind cars. The shares for trains and bicycles also increased by five points each, reaching 20% and 15%, respectively. Together, these two alternatives represented just over a third of commuters in the later year, compared with a quarter in 2010.",
+      "wordCount": 159,
+      "modelVi": "Biểu đồ cột so sánh tỷ lệ người đi làm sử dụng bốn phương tiện trong một thành phố năm 2010 và 2020.\n\nNhìn chung, ô tô vẫn là phương tiện đi làm phổ biến nhất dù tỷ trọng giảm đáng kể. Ba phương tiện còn lại đều tăng tỷ trọng, và chênh lệch giữa ô tô với xe buýt thu hẹp rõ rệt.\n\nNăm 2010, đúng một nửa đi bằng ô tô, so với một phần tư đi xe buýt. Người đi tàu chiếm thêm 15%, còn xe đạp ít được dùng nhất, ở mức 10%.\n\nĐến năm 2020, tỷ lệ đi ô tô giảm còn 35%, giảm 15 điểm phần trăm. Tỷ lệ đi xe buýt tăng năm điểm lên 30%, chỉ còn thấp hơn ô tô năm điểm. Tỷ trọng đi tàu và xe đạp cũng tăng mỗi loại năm điểm, lần lượt đạt 20% và 15%. Gộp lại, hai phương tiện này chiếm hơn một phần ba vào năm sau, so với một phần tư năm 2010.",
+      "sentences": [
+        {
+          "en": "The bar chart compares the proportions of commuters who used four different forms of transport in a city in 2010 and 2020.",
+          "vi": "Biểu đồ cột so sánh tỷ lệ người đi làm sử dụng bốn phương tiện trong một thành phố năm 2010 và 2020.",
+          "hints": [
+            "Nêu đối tượng, đơn vị tỷ lệ và hai năm."
+          ],
+          "cloze": [
+            {
+              "answer": "the proportions of",
+              "hint": "Cụm chỉ các tỷ lệ.",
+              "explanationVi": "Sau proportions of là danh từ hoặc cụm danh từ."
+            }
+          ],
+          "paragraph": 1,
+          "id": "commuting-s1"
+        },
+        {
+          "en": "Overall, cars remained the most common means of getting to work, despite a substantial fall in their share.",
+          "vi": "Nhìn chung, ô tô vẫn là phương tiện đi làm phổ biến nhất dù tỷ trọng giảm đáng kể.",
+          "hints": [
+            "35 vẫn cao hơn 30, 20 và 15."
+          ],
+          "cloze": [
+            {
+              "answer": "despite",
+              "hint": "Theo sau là một cụm danh từ.",
+              "explanationVi": "Despite + danh từ; although + mệnh đề."
+            }
+          ],
+          "paragraph": 2,
+          "id": "commuting-s2"
+        },
+        {
+          "en": "The other three modes all gained popularity, and the gap between cars and buses narrowed markedly.",
+          "vi": "Ba phương tiện còn lại đều tăng tỷ trọng, và chênh lệch giữa ô tô với xe buýt thu hẹp rõ rệt.",
+          "hints": [
+            "So khoảng cách 25 điểm với 5 điểm phần trăm."
+          ],
+          "cloze": [
+            {
+              "answer": "narrowed",
+              "hint": "Động từ chỉ khoảng cách thu hẹp.",
+              "explanationVi": "Narrow có thể dùng như động từ; quá khứ là narrowed."
+            }
+          ],
+          "paragraph": 2,
+          "id": "commuting-s3"
+        },
+        {
+          "en": "In 2010, exactly half of commuters travelled by car, compared with a quarter who took the bus.",
+          "vi": "Năm 2010, đúng một nửa đi bằng ô tô, so với một phần tư đi xe buýt.",
+          "hints": [
+            "50% = một nửa; 25% = một phần tư."
+          ],
+          "cloze": [
+            {
+              "answer": "a quarter",
+              "hint": "Phân số tương ứng với 25%.",
+              "explanationVi": "A quarter of + danh từ; ở câu này danh từ được hiểu từ ngữ cảnh."
+            }
+          ],
+          "paragraph": 3,
+          "id": "commuting-s4"
+        },
+        {
+          "en": "Train passengers accounted for a further 15%, while bicycles were the least used option, at 10%.",
+          "vi": "Người đi tàu chiếm thêm 15%, còn xe đạp ít được dùng nhất, ở mức 10%.",
+          "hints": [
+            "Chỉ so tỷ lệ; không có số người tuyệt đối."
+          ],
+          "cloze": [
+            {
+              "answer": "the least used option",
+              "hint": "Phương án được dùng ít nhất.",
+              "explanationVi": "Least tạo cấu trúc so sánh cực tiểu."
+            }
+          ],
+          "paragraph": 3,
+          "id": "commuting-s5"
+        },
+        {
+          "en": "By 2020, the proportion travelling by car had dropped to 35%, a decline of 15 percentage points.",
+          "vi": "Đến năm 2020, tỷ lệ đi ô tô giảm còn 35%, giảm 15 điểm phần trăm.",
+          "hints": [
+            "50 − 35 = 15 điểm phần trăm; không gọi giảm 15%."
+          ],
+          "cloze": [
+            {
+              "answer": "percentage points",
+              "hint": "Đơn vị chênh lệch giữa hai tỷ lệ.",
+              "explanationVi": "Từ 50% xuống 35% là giảm 15 điểm phần trăm, hay giảm 30% tương đối."
+            }
+          ],
+          "paragraph": 4,
+          "id": "commuting-s6"
+        },
+        {
+          "en": "Bus use rose by five points to 30%, placing it only five points behind cars.",
+          "vi": "Tỷ lệ đi xe buýt tăng năm điểm lên 30%, chỉ còn thấp hơn ô tô năm điểm.",
+          "hints": [
+            "35 − 30 = 5."
+          ],
+          "cloze": [
+            {
+              "answer": "behind",
+              "hint": "Giới từ chỉ thấp hơn trong thứ hạng.",
+              "explanationVi": "Behind cars diễn tả tỷ lệ thấp hơn ô tô trong so sánh này."
+            }
+          ],
+          "paragraph": 4,
+          "id": "commuting-s7"
+        },
+        {
+          "en": "The shares for trains and bicycles also increased by five points each, reaching 20% and 15%, respectively.",
+          "vi": "Tỷ trọng đi tàu và xe đạp cũng tăng mỗi loại năm điểm, lần lượt đạt 20% và 15%.",
+          "hints": [
+            "Giữ thứ tự train rồi bicycle."
+          ],
+          "cloze": [
+            {
+              "answer": "each",
+              "hint": "Từ chỉ mỗi phương tiện đều tăng cùng mức.",
+              "explanationVi": "Each gắn mức tăng năm điểm với từng nhóm."
+            }
+          ],
+          "paragraph": 4,
+          "id": "commuting-s8"
+        },
+        {
+          "en": "Together, these two alternatives represented just over a third of commuters in the later year, compared with a quarter in 2010.",
+          "vi": "Gộp lại, hai phương tiện này chiếm hơn một phần ba vào năm sau, so với một phần tư năm 2010.",
+          "hints": [
+            "20 + 15 = 35%; 15 + 10 = 25%."
+          ],
+          "cloze": [
+            {
+              "answer": "just over a third",
+              "hint": "35% cao hơn một chút so với một phần ba.",
+              "explanationVi": "Một phần ba xấp xỉ 33,3%; 35% có thể mô tả là just over a third."
+            }
+          ],
+          "paragraph": 4,
+          "id": "commuting-s9"
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "en": "a decline of 15 percentage points",
+          "vi": "giảm 15 điểm phần trăm"
+        },
+        {
+          "en": "the gap narrowed",
+          "vi": "chênh lệch thu hẹp"
+        },
+        {
+          "en": "just over a third",
+          "vi": "hơn một phần ba một chút"
+        }
+      ],
+      "accuracyChecks": [
+        "Tỷ lệ mỗi năm cộng lại = 100%.",
+        "Mức tăng bus/train/bicycle đều là 5 điểm phần trăm.",
+        "Không có dữ liệu về nguyên nhân thay đổi hoặc số lượng người."
+      ],
+      "practice": {
+        "typing": "Chép từng câu, sau đó che mẫu và gõ lại.",
+        "dictation": "Nghe từng câu bằng giọng tổng hợp nếu thiết bị hỗ trợ tiếng Anh, gõ lại rồi mở đáp án.",
+        "assessmentNotice": "So khớp khi chép chỉ kiểm tra khả năng tái hiện mẫu. Khi viết tự do, cách diễn đạt khác vẫn có thể đúng; không tự quy đổi điểm gõ thành band IELTS."
+      }
+    },
+    {
+      "id": "library-services",
+      "task": "Academic Writing Task 1",
+      "title": "Lượt sử dụng dịch vụ thư viện giả định",
+      "prompt": "The line graph shows annual use of three services at a university library from 2018 to 2022. Summarise the main features and make relevant comparisons. Write at least 150 words.",
+      "chartType": "line",
+      "data": {
+        "unit": "thousand uses per year",
+        "years": [
+          2018,
+          2019,
+          2020,
+          2021,
+          2022
+        ],
+        "series": [
+          {
+            "name": "Print book loans",
+            "values": [
+              80,
+              75,
+              40,
+              55,
+              60
+            ]
+          },
+          {
+            "name": "E-book downloads",
+            "values": [
+              20,
+              30,
+              65,
+              75,
+              90
+            ]
+          },
+          {
+            "name": "Study-room bookings",
+            "values": [
+              30,
+              35,
+              10,
+              25,
+              40
+            ]
+          }
+        ]
+      },
+      "source": {
+        "kind": "original-synthetic-practice",
+        "title": "Dữ liệu giả định do Ms. Hien Learning biên soạn",
+        "notice": "Số liệu luyện đọc biểu đồ; không mô tả một trường đại học có thật."
+      },
+      "modelLabel": "Bài mẫu luyện tập được biên soạn mới; chưa được giám khảo chấm band.",
+      "band": null,
+      "modelEn": "The line graph compares annual print book loans, e-book downloads and study-room bookings at a university library over the five years from 2018 to 2022.\n\nOverall, e-book downloads increased throughout the period and became the most frequently used service. Both physical services recorded a low point in 2020 before recovering, although only room bookings finished above their initial level.\n\nPrint book loans were initially the highest figure, at 80 thousand, while downloads and room bookings stood at 20 thousand and 30 thousand, respectively. After a small fall in 2019, loans dropped sharply to 40 thousand in 2020. They subsequently recovered to 60 thousand by 2022, but remained 20 thousand below their starting point.\n\nIn contrast, downloads rose to 30 thousand in 2019 and then more than doubled to 65 thousand in 2020, overtaking print loans. Further growth took the figure to 90 thousand in the final year. Room bookings followed a different pattern, rising to 35 thousand, falling to 10 thousand, and then climbing to 40 thousand.",
+      "wordCount": 167,
+      "modelVi": "Biểu đồ đường so sánh lượt mượn sách giấy, tải sách điện tử và đặt phòng học hằng năm tại một thư viện đại học trong năm năm từ 2018 đến 2022.\n\nNhìn chung, lượt tải sách điện tử tăng suốt giai đoạn và trở thành dịch vụ có nhiều lượt sử dụng nhất. Hai dịch vụ tại thư viện đều chạm mức thấp nhất năm 2020 rồi phục hồi, nhưng chỉ lượt đặt phòng kết thúc cao hơn ban đầu.\n\nBan đầu, lượt mượn sách giấy cao nhất ở mức 80 nghìn, còn tải sách và đặt phòng lần lượt ở mức 20 nghìn và 30 nghìn. Sau khi giảm nhẹ năm 2019, lượt mượn giảm mạnh còn 40 nghìn năm 2020. Sau đó phục hồi lên 60 nghìn vào năm 2022, nhưng vẫn thấp hơn mức ban đầu 20 nghìn.\n\nNgược lại, lượt tải tăng lên 30 nghìn năm 2019 rồi tăng hơn gấp đôi lên 65 nghìn năm 2020, vượt lượt mượn sách giấy. Mức tăng tiếp theo đưa con số lên 90 nghìn vào năm cuối. Lượt đặt phòng có diễn biến khác: tăng lên 35 nghìn, giảm còn 10 nghìn rồi tăng lên 40 nghìn.",
+      "sentences": [
+        {
+          "en": "The line graph compares annual print book loans, e-book downloads and study-room bookings at a university library over the five years from 2018 to 2022.",
+          "vi": "Biểu đồ đường so sánh lượt mượn sách giấy, tải sách điện tử và đặt phòng học hằng năm tại một thư viện đại học trong năm năm từ 2018 đến 2022.",
+          "hints": [
+            "Dùng lượt sử dụng, không gọi số sinh viên."
+          ],
+          "cloze": [
+            {
+              "answer": "over the five years",
+              "hint": "Cụm chỉ giai đoạn năm năm.",
+              "explanationVi": "Các năm 2018, 2019, 2020, 2021, 2022 tạo năm mốc hằng năm."
+            }
+          ],
+          "paragraph": 1,
+          "id": "library-services-s1"
+        },
+        {
+          "en": "Overall, e-book downloads increased throughout the period and became the most frequently used service.",
+          "vi": "Nhìn chung, lượt tải sách điện tử tăng suốt giai đoạn và trở thành dịch vụ có nhiều lượt sử dụng nhất.",
+          "hints": [
+            "Kiểm tra tất cả năm mốc tải sách đều tăng."
+          ],
+          "cloze": [
+            {
+              "answer": "throughout",
+              "hint": "Giới từ diễn tả suốt cả giai đoạn.",
+              "explanationVi": "Throughout the period phù hợp vì không có mốc giảm trong chuỗi."
+            }
+          ],
+          "paragraph": 2,
+          "id": "library-services-s2"
+        },
+        {
+          "en": "Both physical services recorded a low point in 2020 before recovering, although only room bookings finished above their initial level.",
+          "vi": "Hai dịch vụ tại thư viện đều chạm mức thấp nhất năm 2020 rồi phục hồi, nhưng chỉ lượt đặt phòng kết thúc cao hơn ban đầu.",
+          "hints": [
+            "Loans cuối60 < đầu80; room cuối40 > đầu30."
+          ],
+          "cloze": [
+            {
+              "answer": "although",
+              "hint": "Liên từ giới thiệu một điểm hạn chế của nhận xét trước.",
+              "explanationVi": "Although + mệnh đề có chủ ngữ và động từ."
+            }
+          ],
+          "paragraph": 2,
+          "id": "library-services-s3"
+        },
+        {
+          "en": "Print book loans were initially the highest figure, at 80 thousand, while downloads and room bookings stood at 20 thousand and 30 thousand, respectively.",
+          "vi": "Ban đầu, lượt mượn sách giấy cao nhất ở mức 80 nghìn, còn tải sách và đặt phòng lần lượt ở mức 20 nghìn và 30 nghìn.",
+          "hints": [
+            "Giữ đúng thousand uses, không viết triệu."
+          ],
+          "cloze": [
+            {
+              "answer": "initially",
+              "hint": "Trạng từ chỉ thời điểm đầu.",
+              "explanationVi": "Initially có thể mở đầu một câu mô tả năm đầu."
+            }
+          ],
+          "paragraph": 3,
+          "id": "library-services-s4"
+        },
+        {
+          "en": "After a small fall in 2019, loans dropped sharply to 40 thousand in 2020.",
+          "vi": "Sau khi giảm nhẹ năm 2019, lượt mượn giảm mạnh còn 40 nghìn năm 2020.",
+          "hints": [
+            "80 → 75 → 40."
+          ],
+          "cloze": [
+            {
+              "answer": "dropped sharply",
+              "hint": "Động từ và trạng từ chỉ giảm mạnh.",
+              "explanationVi": "Sharply bổ nghĩa cho dropped, không dùng tính từ sharp ở vị trí này."
+            }
+          ],
+          "paragraph": 3,
+          "id": "library-services-s5"
+        },
+        {
+          "en": "They subsequently recovered to 60 thousand by 2022, but remained 20 thousand below their starting point.",
+          "vi": "Sau đó phục hồi lên 60 nghìn vào năm 2022, nhưng vẫn thấp hơn mức ban đầu 20 nghìn.",
+          "hints": [
+            "80 − 60 = 20."
+          ],
+          "cloze": [
+            {
+              "answer": "recovered to",
+              "hint": "Cụm chỉ phục hồi lên một mức.",
+              "explanationVi": "Recovered to + mức cuối; recovered by + mức tăng thêm."
+            }
+          ],
+          "paragraph": 3,
+          "id": "library-services-s6"
+        },
+        {
+          "en": "In contrast, downloads rose to 30 thousand in 2019 and then more than doubled to 65 thousand in 2020, overtaking print loans.",
+          "vi": "Ngược lại, lượt tải tăng lên 30 nghìn năm 2019 rồi tăng hơn gấp đôi lên 65 nghìn năm 2020, vượt lượt mượn sách giấy.",
+          "hints": [
+            "65 > 2 × 30 và 65 > 40."
+          ],
+          "cloze": [
+            {
+              "answer": "overtaking",
+              "hint": "Dạng -ing của động từ chỉ vượt lên.",
+              "explanationVi": "Chủ thể vượt lên là downloads; không phải print loans."
+            }
+          ],
+          "paragraph": 4,
+          "id": "library-services-s7"
+        },
+        {
+          "en": "Further growth took the figure to 90 thousand in the final year.",
+          "vi": "Mức tăng tiếp theo đưa con số lên 90 nghìn vào năm cuối.",
+          "hints": [
+            "Năm cuối là 2022."
+          ],
+          "cloze": [
+            {
+              "answer": "the final year",
+              "hint": "Cụm thay thế cho 2022 trong ngữ cảnh.",
+              "explanationVi": "Tham chiếu thời gian giúp hạn chế lặp năm."
+            }
+          ],
+          "paragraph": 4,
+          "id": "library-services-s8"
+        },
+        {
+          "en": "Room bookings followed a different pattern, rising to 35 thousand, falling to 10 thousand, and then climbing to 40 thousand.",
+          "vi": "Lượt đặt phòng có diễn biến khác: tăng lên 35 nghìn, giảm còn 10 nghìn rồi tăng lên 40 nghìn.",
+          "hints": [
+            "Tóm tắt 2019, 2020 và 2022; không tự nêu nguyên nhân."
+          ],
+          "cloze": [
+            {
+              "answer": "followed a different pattern",
+              "hint": "Cụm chỉ diễn biến khác.",
+              "explanationVi": "Pattern mô tả hình thái thay đổi, không giải thích nguyên nhân."
+            }
+          ],
+          "paragraph": 4,
+          "id": "library-services-s9"
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "en": "reach a low point",
+          "vi": "chạm mức thấp nhất"
+        },
+        {
+          "en": "recover to",
+          "vi": "phục hồi lên mức"
+        },
+        {
+          "en": "overtake",
+          "vi": "vượt lên trên"
+        }
+      ],
+      "accuracyChecks": [
+        "Đơn vị: nghìn lượt sử dụng, không phải người dùng duy nhất.",
+        "Không có bằng chứng trong biểu đồ để kết luận nguyên nhân giảm năm 2020.",
+        "Lượt tải tăng ở mọi mốc; lượt mượn sách năm cuối thấp hơn năm đầu."
+      ],
+      "practice": {
+        "typing": "Chép từng câu, sau đó che mẫu và gõ lại.",
+        "dictation": "Nghe từng câu bằng giọng tổng hợp nếu thiết bị hỗ trợ tiếng Anh, gõ lại rồi mở đáp án.",
+        "assessmentNotice": "So khớp khi chép chỉ kiểm tra khả năng tái hiện mẫu. Khi viết tự do, cách diễn đạt khác vẫn có thể đúng; không tự quy đổi điểm gõ thành band IELTS."
+      }
+    },
+    {
+      "id": "adult-courses",
+      "task": "Academic Writing Task 1",
+      "title": "Lý do học và cách tài trợ khóa học giả định",
+      "prompt": "The bar chart shows the main reason adults gave for taking a course, and the pie chart shows how their course fees were funded. Summarise the main features and make relevant comparisons. Write at least 150 words.",
+      "chartType": "bar-and-pie",
+      "data": {
+        "bar": {
+          "unit": "% of respondents; one main reason each",
+          "categories": [
+            "Career development",
+            "Personal interest",
+            "Qualification",
+            "Meeting people"
+          ],
+          "values": [
+            40,
+            30,
+            20,
+            10
+          ]
+        },
+        "pie": {
+          "unit": "% of total course fees",
+          "categories": [
+            "Learners",
+            "Employers",
+            "Public funding"
+          ],
+          "values": [
+            50,
+            30,
+            20
+          ]
+        },
+        "context": "A hypothetical survey of adult learners; no year given."
+      },
+      "source": {
+        "kind": "original-synthetic-practice",
+        "title": "Dữ liệu giả định do Ms. Hien Learning biên soạn",
+        "notice": "Bộ số liệu mới dùng để luyện hai biểu đồ khác mẫu số; không phải đề IDP hoặc Cambridge."
+      },
+      "modelLabel": "Bài mẫu luyện tập được biên soạn mới; chưa được giám khảo chấm band.",
+      "band": null,
+      "modelEn": "The bar chart presents the main reasons adults gave for attending a course, while the pie chart shows the sources of funding for their course fees.\n\nOverall, career development is the most frequently reported motivation, whereas meeting other people is the least common. Learners themselves cover half of all fees, with the remaining half shared between employers and public funding.\n\nCareer development accounts for 40% of responses, making it the leading reason by a margin of ten percentage points over personal interest. Obtaining a qualification is the main aim of a further 20% of learners, while only 10% select meeting people. The figure for career development is therefore twice that for qualifications and four times the proportion for social reasons.\n\nTurning to fees, learners provide 50% of the total, compared with 30% supplied by employers and 20% from public sources. The employer contribution is ten percentage points higher than the public share, and these two external sources together equal the amount paid by learners.",
+      "wordCount": 164,
+      "modelVi": "Biểu đồ cột trình bày lý do chính người lớn đưa ra khi tham gia khóa học, còn biểu đồ tròn cho biết các nguồn tài trợ học phí.\n\nNhìn chung, phát triển sự nghiệp là động lực được nêu nhiều nhất, trong khi gặp gỡ người khác ít phổ biến nhất. Người học tự trả một nửa tổng học phí, còn nửa kia được chia giữa đơn vị sử dụng lao động và nguồn tài trợ công.\n\nPhát triển sự nghiệp chiếm 40% câu trả lời, là lý do dẫn đầu và cao hơn hứng thú cá nhân mười điểm phần trăm. Lấy bằng cấp là mục tiêu chính của thêm 20% người học, còn chỉ 10% chọn gặp gỡ người khác. Vì thế, tỷ lệ phát triển sự nghiệp gấp đôi tỷ lệ lấy bằng và gấp bốn tỷ lệ lý do giao tiếp.\n\nVề học phí, người học đóng góp 50% tổng số, so với 30% từ đơn vị sử dụng lao động và 20% từ nguồn công. Đóng góp của đơn vị sử dụng lao động cao hơn nguồn công mười điểm phần trăm; hai nguồn bên ngoài gộp lại bằng số tiền người học trả.",
+      "sentences": [
+        {
+          "en": "The bar chart presents the main reasons adults gave for attending a course, while the pie chart shows the sources of funding for their course fees.",
+          "vi": "Biểu đồ cột trình bày lý do chính người lớn đưa ra khi tham gia khóa học, còn biểu đồ tròn cho biết các nguồn tài trợ học phí.",
+          "hints": [
+            "Lý do tính theo người; nguồn tài trợ tính theo học phí."
+          ],
+          "cloze": [
+            {
+              "answer": "sources of funding",
+              "hint": "Cụm danh từ chỉ các nguồn tài trợ.",
+              "explanationVi": "Funding là danh từ không đếm được trong nghĩa tài trợ."
+            }
+          ],
+          "paragraph": 1,
+          "id": "adult-courses-s1"
+        },
+        {
+          "en": "Overall, career development is the most frequently reported motivation, whereas meeting other people is the least common.",
+          "vi": "Nhìn chung, phát triển sự nghiệp là động lực được nêu nhiều nhất, trong khi gặp gỡ người khác ít phổ biến nhất.",
+          "hints": [
+            "Biểu đồ không có năm: dùng hiện tại đơn."
+          ],
+          "cloze": [
+            {
+              "answer": "whereas",
+              "hint": "Liên từ đối chiếu hai nhóm cao nhất và thấp nhất.",
+              "explanationVi": "Whereas nối hai mệnh đề có ý đối chiếu."
+            }
+          ],
+          "paragraph": 2,
+          "id": "adult-courses-s2"
+        },
+        {
+          "en": "Learners themselves cover half of all fees, with the remaining half shared between employers and public funding.",
+          "vi": "Người học tự trả một nửa tổng học phí, còn nửa kia được chia giữa đơn vị sử dụng lao động và nguồn tài trợ công.",
+          "hints": [
+            "50 + 30 + 20 = 100% học phí."
+          ],
+          "cloze": [
+            {
+              "answer": "the remaining half",
+              "hint": "Một nửa còn lại.",
+              "explanationVi": "Remaining bổ nghĩa cho half; không diễn tả 50% số người học."
+            }
+          ],
+          "paragraph": 2,
+          "id": "adult-courses-s3"
+        },
+        {
+          "en": "Career development accounts for 40% of responses, making it the leading reason by a margin of ten percentage points over personal interest.",
+          "vi": "Phát triển sự nghiệp chiếm 40% câu trả lời, là lý do dẫn đầu và cao hơn hứng thú cá nhân mười điểm phần trăm.",
+          "hints": [
+            "40 − 30 = 10 điểm phần trăm."
+          ],
+          "cloze": [
+            {
+              "answer": "by a margin of",
+              "hint": "Cụm diễn tả chênh lệch so sánh.",
+              "explanationVi": "By a margin of ten percentage points nêu độ chênh giữa hai tỷ lệ."
+            }
+          ],
+          "paragraph": 3,
+          "id": "adult-courses-s4"
+        },
+        {
+          "en": "Obtaining a qualification is the main aim of a further 20% of learners, while only 10% select meeting people.",
+          "vi": "Lấy bằng cấp là mục tiêu chính của thêm 20% người học, còn chỉ 10% chọn gặp gỡ người khác.",
+          "hints": [
+            "Mỗi người chọn một lý do chính theo đề giả định."
+          ],
+          "cloze": [
+            {
+              "answer": "Obtaining a qualification",
+              "hint": "Cụm danh động từ làm chủ ngữ.",
+              "explanationVi": "Obtaining a qualification được xem như chủ ngữ số ít, đi với is."
+            }
+          ],
+          "paragraph": 3,
+          "id": "adult-courses-s5"
+        },
+        {
+          "en": "The figure for career development is therefore twice that for qualifications and four times the proportion for social reasons.",
+          "vi": "Vì thế, tỷ lệ phát triển sự nghiệp gấp đôi tỷ lệ lấy bằng và gấp bốn tỷ lệ lý do giao tiếp.",
+          "hints": [
+            "40 = 2 × 20 = 4 × 10."
+          ],
+          "cloze": [
+            {
+              "answer": "twice that for",
+              "hint": "Cấu trúc so sánh gấp đôi.",
+              "explanationVi": "That thay cho the figure, giữ đối tượng so sánh là tỷ lệ."
+            }
+          ],
+          "paragraph": 3,
+          "id": "adult-courses-s6"
+        },
+        {
+          "en": "Turning to fees, learners provide 50% of the total, compared with 30% supplied by employers and 20% from public sources.",
+          "vi": "Về học phí, người học đóng góp 50% tổng số, so với 30% từ đơn vị sử dụng lao động và 20% từ nguồn công.",
+          "hints": [
+            "Không quy đổi thành tỷ lệ người nhận hỗ trợ."
+          ],
+          "cloze": [
+            {
+              "answer": "Turning to fees",
+              "hint": "Cụm chuyển sang biểu đồ học phí.",
+              "explanationVi": "Cụm này đổi trọng tâm thông tin mà không tự suy ra mối liên hệ nhân quả."
+            }
+          ],
+          "paragraph": 4,
+          "id": "adult-courses-s7"
+        },
+        {
+          "en": "The employer contribution is ten percentage points higher than the public share, and these two external sources together equal the amount paid by learners.",
+          "vi": "Đóng góp của đơn vị sử dụng lao động cao hơn nguồn công mười điểm phần trăm; hai nguồn bên ngoài gộp lại bằng số tiền người học trả.",
+          "hints": [
+            "30 − 20 = 10; 30 + 20 = 50."
+          ],
+          "cloze": [
+            {
+              "answer": "together equal",
+              "hint": "Cụm chỉ hai nguồn cộng lại bằng một nguồn khác.",
+              "explanationVi": "Chủ ngữ these two external sources là số nhiều nên dùng equal."
+            }
+          ],
+          "paragraph": 4,
+          "id": "adult-courses-s8"
+        }
+      ],
+      "usefulPhrases": [
+        {
+          "en": "cover half of all fees",
+          "vi": "chi trả một nửa tổng học phí"
+        },
+        {
+          "en": "by a margin of",
+          "vi": "với mức chênh lệch"
+        },
+        {
+          "en": "twice that for",
+          "vi": "gấp đôi tỷ lệ của"
+        }
+      ],
+      "accuracyChecks": [
+        "Hai biểu đồ có mẫu số khác nhau: người trả lời và tổng học phí.",
+        "Mỗi nhóm lý do cộng = 100% vì đề quy định mỗi người chọn một lý do chính.",
+        "Không có bảng chéo để khẳng định người học vì sự nghiệp được chủ lao động tài trợ."
+      ],
+      "practice": {
+        "typing": "Chép từng câu, sau đó che mẫu và gõ lại.",
+        "dictation": "Nghe từng câu bằng giọng tổng hợp nếu thiết bị hỗ trợ tiếng Anh, gõ lại rồi mở đáp án.",
+        "assessmentNotice": "So khớp khi chép chỉ kiểm tra khả năng tái hiện mẫu. Khi viết tự do, cách diễn đạt khác vẫn có thể đúng; không tự quy đổi điểm gõ thành band IELTS."
+      }
+    }
+  ]
+}

@@ -1,0 +1,657 @@
+{
+  "schemaVersion": 1,
+  "language": "vi",
+  "title": "Mindset Training · Nhẹ nhàng học tiếp",
+  "intro": "Sáu góc thực hành ngắn giúp em nhìn rõ điều đang vướng và chọn một bước vừa sức. Em được bỏ qua câu hỏi, đổi lựa chọn hoặc dừng bất cứ lúc nào.",
+  "scope": "Nội dung giáo dục và tự phản ánh; không chẩn đoán, trị liệu hoặc phân loại tính cách. Khung giờ học do sinh viên tự chọn, không suy đoán nhịp sinh học.",
+  "journalNotice": "Nhật ký là tùy chọn. Khi tích hợp, lưu cục bộ trên thiết bị và cho phép xóa; không tự gửi cho giáo viên hay máy chủ.",
+  "companionNotice": "Bạn đồng hành dùng các gợi ý được soạn sẵn và chạy offline; không phải dịch vụ tư vấn trực tiếp.",
+  "fallback": {
+    "message": "Mình chưa hiểu hết điều đang làm em khó học. Em có thể chọn tình huống gần nhất, hoặc viết một điều muốn hỏi cô.",
+    "moduleChoices": [
+      "start-small",
+      "clear-next-step",
+      "learn-from-errors",
+      "speak-one-idea",
+      "own-progress",
+      "rest-and-return"
+    ]
+  },
+  "modules": [
+    {
+      "id": "start-small",
+      "title": "Bắt đầu bằng một bản nháp nhỏ",
+      "subtitle": "Em được phép học khi chưa sẵn sàng hoàn hảo.",
+      "durationMinutes": 8,
+      "difficultyTags": [
+        "cầu toàn",
+        "sợ sai",
+        "không dám bắt đầu",
+        "trì hoãn",
+        "writing"
+      ],
+      "source": {
+        "type": "teacher-provided-pdf",
+        "path": "D:/KHOA HOC TONG HOP CHUNG/TronBo120BanDoTuDuy6Buoc240Trang-hien gemini compose.pdf",
+        "references": [
+          {
+            "map": "001",
+            "title": "Trì hoãn vì áp lực hoàn hảo",
+            "pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "adaptation": "Biên soạn mới theo tình huống học IELTS; vận dụng khung sáu bước của tài liệu."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Thấu hiểu",
+          "explanation": "Khi đặt yêu cầu quá cao ngay từ đầu, một bài học nhỏ cũng có thể trở nên nặng nề. Bản nháp là nơi thử và sửa, chưa phải bài thi.",
+          "journalPrompt": "Em đang mong lần thử đầu phải làm được điều gì?",
+          "suggestedAction": "Đổi tên việc hôm nay thành “bản nháp để học”.",
+          "optional": true
+        },
+        {
+          "step": 2,
+          "title": "Nhận diện",
+          "explanation": "Dấu hiệu có thể là mở nhiều tài liệu nhưng chưa viết, sửa một câu rất lâu, hoặc chờ có đủ từ vựng mới nói. Em tự chọn điều đúng với mình.",
+          "journalPrompt": "Điều nào đang cản em: thiếu ý, thiếu từ, hay lo người khác nhận xét?",
+          "suggestedAction": "Khoanh một trở ngại cụ thể, không gắn nhãn cho bản thân.",
+          "optional": true
+        },
+        {
+          "step": 3,
+          "title": "Nhìn ra vòng lặp",
+          "explanation": "Một vòng lặp thường gặp: đặt chuẩn cao → lo sai → tránh làm → thiếu cơ hội thử → thấy mình chưa tiến bộ. Đây là một khả năng để xem xét, không phải kết luận về em.",
+          "journalPrompt": "Ở mắt xích nào em có thể thay đổi một việc nhỏ?",
+          "suggestedAction": "Chọn “thử một câu” thay cho “hoàn thành cả bài”.",
+          "optional": true
+        },
+        {
+          "step": 4,
+          "title": "Khám phá",
+          "explanation": "Một mục tiêu vừa sức có thể là viết câu có chủ ngữ và động từ rõ; chưa cần dùng từ khó.",
+          "journalPrompt": "Nếu chỉ có hai phút, em có thể tạo ra sản phẩm gì nhìn thấy được?",
+          "suggestedAction": "Viết một câu trả lời cho câu hỏi Task 2 quen thuộc.",
+          "optional": true
+        },
+        {
+          "step": 5,
+          "title": "Đi sâu hơn",
+          "explanation": "Nhận xét hữu ích mô tả bài làm và cách sửa. Nhận xét như “mình kém” không chỉ ra bước tiếp theo.",
+          "journalPrompt": "Em sẽ nói gì với một người bạn vừa viết bản nháp giống em?",
+          "suggestedAction": "Viết lại lời tự nhận xét bằng một câu thân thiện, cụ thể.",
+          "optional": true
+        },
+        {
+          "step": 6,
+          "title": "Bước tiếp theo",
+          "explanation": "Kết thúc một lượt nhỏ cũng là học. Em có thể dừng sau bước đã chọn, hoặc tiếp tục khi còn sức.",
+          "journalPrompt": "Bước nhỏ nào em chọn hôm nay? Khi nào em muốn quay lại?",
+          "suggestedAction": "Đặt hai phút: viết một câu, đọc lại và sửa đúng một điểm.",
+          "optional": true
+        }
+      ],
+      "companion": {
+        "firstResponse": "Có vẻ việc bắt đầu đang nặng hơn em mong muốn. Mình có thể cùng thu nhỏ bài học; em không cần làm cả bài ngay.",
+        "choiceQuestion": "Em muốn thử viết một câu hay chỉ gạch ba ý trước?",
+        "tinyActions": [
+          {
+            "label": "Gạch ba ý bằng tiếng Việt",
+            "minutes": 2,
+            "skill": "writing"
+          },
+          {
+            "label": "Viết một câu nháp bằng tiếng Anh",
+            "minutes": 2,
+            "skill": "writing"
+          }
+        ],
+        "followUp": "Sau lượt thử, em thấy bước nào dễ hơn dự đoán? Nếu vẫn khó, mình có thể giảm còn một cụm từ."
+      }
+    },
+    {
+      "id": "clear-next-step",
+      "title": "Gỡ rối khi không biết học từ đâu",
+      "subtitle": "Biến “học IELTS” thành một bước nhìn thấy được.",
+      "durationMinutes": 8,
+      "difficultyTags": [
+        "mơ hồ",
+        "quá tải",
+        "không biết bắt đầu",
+        "nhiều tài liệu",
+        "planning"
+      ],
+      "source": {
+        "type": "teacher-provided-pdf",
+        "path": "D:/KHOA HOC TONG HOP CHUNG/TronBo120BanDoTuDuy6Buoc240Trang-hien gemini compose.pdf",
+        "references": [
+          {
+            "map": "002",
+            "title": "Trì hoãn vì nhiệm vụ quá mơ hồ",
+            "pages": [
+              7,
+              8
+            ]
+          }
+        ],
+        "adaptation": "Biên soạn mới theo tình huống học IELTS; vận dụng khung sáu bước của tài liệu."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Thấu hiểu",
+          "explanation": "“Luyện Reading” là một mục tiêu rộng. Việc chưa biết làm gì trước không đồng nghĩa với thiếu cố gắng.",
+          "journalPrompt": "Nhiệm vụ nào đang quá rộng với em?",
+          "suggestedAction": "Ghi tên một bài cụ thể thay cho tên cả kỹ năng.",
+          "optional": true
+        },
+        {
+          "step": 2,
+          "title": "Nhận diện",
+          "explanation": "Tìm phần thông tin còn thiếu: tài liệu ở đâu, làm câu nào, dùng bao nhiêu phút, hay kiểm tra bằng cách nào.",
+          "journalPrompt": "Em thiếu thông tin nào để bắt đầu?",
+          "suggestedAction": "Mở một bài trong hệ thống và chọn một nhóm câu hỏi.",
+          "optional": true
+        },
+        {
+          "step": 3,
+          "title": "Nhìn ra vòng lặp",
+          "explanation": "Việc mơ hồ có thể khiến em tìm thêm tài liệu; càng nhiều lựa chọn, quyết định càng khó.",
+          "journalPrompt": "Việc tìm thêm nguồn đang giải quyết nhu cầu gì?",
+          "suggestedAction": "Giữ một tài liệu cần dùng; để nguồn khác vào danh sách xem sau.",
+          "optional": true
+        },
+        {
+          "step": 4,
+          "title": "Khám phá",
+          "explanation": "Một nhiệm vụ rõ có động từ, phạm vi và dấu hiệu hoàn thành: “đọc câu hỏi 1–3, làm thử, rồi kiểm tra dẫn chứng”.",
+          "journalPrompt": "Học xong hôm nay, em muốn có kết quả nhỏ nào?",
+          "suggestedAction": "Viết một câu kế hoạch với ba phần: làm gì, bao nhiêu, kiểm tra ra sao.",
+          "optional": true
+        },
+        {
+          "step": 5,
+          "title": "Đi sâu hơn",
+          "explanation": "Chưa cần giải quyết mọi điểm yếu trong một buổi. Một vướng mắc cụ thể giúp em chọn cách luyện phù hợp hơn.",
+          "journalPrompt": "Em muốn cải thiện tìm vị trí, hiểu câu, hay phân biệt đáp án?",
+          "suggestedAction": "Chọn một kỹ năng nhỏ để theo dõi trong lượt này.",
+          "optional": true
+        },
+        {
+          "step": 6,
+          "title": "Bước tiếp theo",
+          "explanation": "Kế hoạch có thể thay đổi sau khi thử. Điều chỉnh phạm vi giúp kế hoạch thực tế hơn.",
+          "journalPrompt": "Bước đầu này có vừa với thời gian rảnh hôm nay không?",
+          "suggestedAction": "Dành năm phút làm ba câu và ghi một điều cần hỏi giáo viên.",
+          "optional": true
+        }
+      ],
+      "companion": {
+        "firstResponse": "Nhiều tài liệu cùng lúc có thể khiến em khó chọn. Mình thử làm rõ đúng một việc trước nhé.",
+        "choiceQuestion": "Em muốn chọn một bài Reading hay chia nhỏ bài Writing?",
+        "tinyActions": [
+          {
+            "label": "Chọn ba câu Reading trong một bài",
+            "minutes": 5,
+            "skill": "reading"
+          },
+          {
+            "label": "Viết mục tiêu một câu cho buổi học",
+            "minutes": 2,
+            "skill": "planning"
+          }
+        ],
+        "followUp": "Em đã biết bước tiếp theo chưa? Nếu chưa, hãy ghi câu hỏi cần cô giải thích; chưa cần mở thêm nguồn."
+      }
+    },
+    {
+      "id": "learn-from-errors",
+      "title": "Sai một câu, học một điều",
+      "subtitle": "Tách lỗi trong bài làm khỏi cách nhìn về bản thân.",
+      "durationMinutes": 8,
+      "difficultyTags": [
+        "tự trách",
+        "sai nhiều",
+        "điểm thấp",
+        "mất tự tin",
+        "feedback"
+      ],
+      "source": {
+        "type": "teacher-provided-pdf",
+        "path": "D:/KHOA HOC TONG HOP CHUNG/TronBo120BanDoTuDuy6Buoc240Trang-hien gemini compose.pdf",
+        "references": [
+          {
+            "map": "041",
+            "title": "Tiếng nói chỉ trích gay gắt sau lỗi nhỏ",
+            "pages": [
+              85,
+              86
+            ]
+          },
+          {
+            "map": "081",
+            "title": "Niềm tin “Mình không có năng khiếu”",
+            "pages": [
+              165,
+              166
+            ]
+          }
+        ],
+        "adaptation": "Biên soạn mới theo tình huống học IELTS; vận dụng khung sáu bước của tài liệu."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Thấu hiểu",
+          "explanation": "Một đáp án sai chỉ cho biết lượt làm này chưa đạt yêu cầu ở đâu đó. Nó không đo toàn bộ khả năng học của em.",
+          "journalPrompt": "Chuyện gì đã xảy ra trong bài làm, nếu chỉ kể bằng dữ kiện?",
+          "suggestedAction": "Ghi: “Mình chọn…, đáp án là…” thay cho lời chê bản thân.",
+          "optional": true
+        },
+        {
+          "step": 2,
+          "title": "Nhận diện",
+          "explanation": "Có thể em đang bỏ sót từ phủ định, chưa hiểu từ khóa, nhầm giới hạn số từ, hoặc đánh máy sai. Mỗi loại lỗi cần cách sửa khác nhau.",
+          "journalPrompt": "Lỗi này đến từ hiểu bài, chiến lược, hay hình thức đáp án?",
+          "suggestedAction": "Chọn một loại lỗi; nếu chưa rõ, đánh dấu cần cô xem.",
+          "optional": true
+        },
+        {
+          "step": 3,
+          "title": "Nhìn ra vòng lặp",
+          "explanation": "Tự trách → ngại xem lại → bỏ qua nguyên nhân → lặp lỗi là một vòng lặp có thể thay đổi bằng việc xem một lỗi nhỏ.",
+          "journalPrompt": "Em thường làm gì ngay sau khi thấy đáp án sai?",
+          "suggestedAction": "Tạm dừng nhận xét điểm số, mở lại đúng câu chứa dẫn chứng.",
+          "optional": true
+        },
+        {
+          "step": 4,
+          "title": "Khám phá",
+          "explanation": "So sánh câu hỏi với dẫn chứng, không chỉ chép đáp án. Chỉ ra từ hoặc quan hệ ý làm thay đổi kết quả.",
+          "journalPrompt": "Từ hoặc ý nào phân biệt lựa chọn của em với đáp án?",
+          "suggestedAction": "Highlight một cụm dẫn chứng và giải thích bằng tiếng Việt.",
+          "optional": true
+        },
+        {
+          "step": 5,
+          "title": "Đi sâu hơn",
+          "explanation": "Kỹ năng có thể được luyện theo phần nhỏ. Một lần sửa có ý nghĩa hơn lời hứa “lần sau cẩn thận”.",
+          "journalPrompt": "Một quy tắc cụ thể nào em muốn thử ở lần tiếp theo?",
+          "suggestedAction": "Ví dụ: “Kiểm tra danh từ số ít/số nhiều trước khi nộp”.",
+          "optional": true
+        },
+        {
+          "step": 6,
+          "title": "Bước tiếp theo",
+          "explanation": "Thử lại giúp xem cách sửa có dùng được không. Nếu vẫn nhầm, ghi chỗ chưa hiểu để hỏi.",
+          "journalPrompt": "Sau khi sửa, em có tự giải thích được vì sao đáp án phù hợp không?",
+          "suggestedAction": "Đóng đáp án, làm lại một câu và ghi lý do trong một dòng.",
+          "optional": true
+        }
+      ],
+      "companion": {
+        "firstResponse": "Thấy nhiều lỗi có thể làm em nản. Mình chọn một lỗi đủ nhỏ để hiểu và sửa trước; chưa cần xử lý cả bài.",
+        "choiceQuestion": "Em muốn tìm dẫn chứng Reading hay sửa một câu Writing?",
+        "tinyActions": [
+          {
+            "label": "Giải thích lại một đáp án bằng dẫn chứng",
+            "minutes": 4,
+            "skill": "reading"
+          },
+          {
+            "label": "Viết lại một câu và ghi quy tắc đã sửa",
+            "minutes": 4,
+            "skill": "writing"
+          }
+        ],
+        "followUp": "Lần này em đã biết thêm điều gì về lỗi đó? Nếu lời giải chưa thuyết phục, em có thể lưu câu hỏi để cô kiểm tra."
+      }
+    },
+    {
+      "id": "speak-one-idea",
+      "title": "Nói một ý, rồi thêm một chi tiết",
+      "subtitle": "Tập diễn đạt trong không gian em thấy thoải mái.",
+      "durationMinutes": 8,
+      "difficultyTags": [
+        "sợ nói",
+        "bí từ",
+        "ngại ghi âm",
+        "sợ đánh giá",
+        "speaking"
+      ],
+      "source": {
+        "type": "teacher-provided-pdf",
+        "path": "D:/KHOA HOC TONG HOP CHUNG/TronBo120BanDoTuDuy6Buoc240Trang-hien gemini compose.pdf",
+        "references": [
+          {
+            "map": "032",
+            "title": "Nỗi sợ phát biểu trước đám đông",
+            "pages": [
+              67,
+              68
+            ]
+          }
+        ],
+        "adaptation": "Biên soạn mới theo tình huống học IELTS; vận dụng khung sáu bước của tài liệu."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Thấu hiểu",
+          "explanation": "Lo trước khi nói có thể xuất hiện cả khi em đã chuẩn bị. Bài luyện riêng cho phép thử, ngừng và làm lại.",
+          "journalPrompt": "Lúc nào em thấy khó nhất: bắt đầu, tìm từ, hay nghe lại?",
+          "suggestedAction": "Chọn luyện riêng, chưa cần chia sẻ bản ghi.",
+          "optional": true
+        },
+        {
+          "step": 2,
+          "title": "Nhận diện",
+          "explanation": "Hãy mô tả điều em nhận thấy thay vì đoán người nghe sẽ nghĩ gì.",
+          "journalPrompt": "Em đang thiếu một ý để nói, một từ, hay thời gian chuẩn bị?",
+          "suggestedAction": "Viết một từ khóa cho câu hỏi Speaking quen thuộc.",
+          "optional": true
+        },
+        {
+          "step": 3,
+          "title": "Nhìn ra vòng lặp",
+          "explanation": "Sợ quên từ → cố học thuộc cả bài → khó ứng biến → càng lo là một vòng lặp có thể xảy ra.",
+          "journalPrompt": "Em đang dựa vào một bài thuộc lòng hay vài ý chính?",
+          "suggestedAction": "Giữ ba từ khóa, cất đoạn văn mẫu trước khi thử nói.",
+          "optional": true
+        },
+        {
+          "step": 4,
+          "title": "Khám phá",
+          "explanation": "Một cách triển khai để tập là: trả lời trực tiếp → lý do → ví dụ ngắn. Đây là lựa chọn luyện tập, không phải công thức bắt buộc cho mọi câu.",
+          "journalPrompt": "Một trải nghiệm thật nào giúp em minh họa ý vừa nói?",
+          "suggestedAction": "Nói hai câu: ý chính và một chi tiết cá nhân.",
+          "optional": true
+        },
+        {
+          "step": 5,
+          "title": "Đi sâu hơn",
+          "explanation": "Khi bí từ, em có thể dùng từ đơn giản hơn hoặc diễn đạt lại. Dừng ngắn để nghĩ cũng có thể là một phần tự nhiên của câu trả lời.",
+          "journalPrompt": "Em có thể giải thích từ khó đó bằng những từ quen thuộc nào?",
+          "suggestedAction": "Thử nói lại một cụm bằng cách mô tả chức năng hoặc ví dụ.",
+          "optional": true
+        },
+        {
+          "step": 6,
+          "title": "Bước tiếp theo",
+          "explanation": "Khi nghe lại, nhận ra một ý đã truyền đạt được và chọn một điểm để luyện tiếp. Không cần sửa mọi lỗi trong một lượt.",
+          "journalPrompt": "Người nghe có hiểu câu trả lời chính của em không?",
+          "suggestedAction": "Ghi âm khoảng 20 giây nếu em muốn; đánh dấu một chỗ cần nói rõ hơn.",
+          "optional": true
+        }
+      ],
+      "companion": {
+        "firstResponse": "Em có thể tập ở chế độ riêng và chưa cần gửi bản ghi. Mình bắt đầu bằng một ý em thật sự muốn nói nhé.",
+        "choiceQuestion": "Em muốn chuẩn bị ba từ khóa hay nói hai câu trước?",
+        "tinyActions": [
+          {
+            "label": "Viết ba từ khóa cho một câu hỏi",
+            "minutes": 2,
+            "skill": "speaking"
+          },
+          {
+            "label": "Nói hai câu, có thể ghi âm riêng",
+            "minutes": 2,
+            "skill": "speaking"
+          }
+        ],
+        "followUp": "Em đã truyền đạt được ý nào? Chọn một điểm rõ ràng trước khi xem phần cần sửa."
+      }
+    },
+    {
+      "id": "own-progress",
+      "title": "Tiến bộ theo điểm xuất phát của em",
+      "subtitle": "Lấy cách làm hay từ người khác, giữ mục tiêu vừa sức cho mình.",
+      "durationMinutes": 8,
+      "difficultyTags": [
+        "so sánh",
+        "bạn giỏi hơn",
+        "chậm tiến bộ",
+        "band",
+        "motivation"
+      ],
+      "source": {
+        "type": "teacher-provided-pdf",
+        "path": "D:/KHOA HOC TONG HOP CHUNG/TronBo120BanDoTuDuy6Buoc240Trang-hien gemini compose.pdf",
+        "references": [
+          {
+            "map": "037",
+            "title": "So sánh bản thân với người giỏi nhất",
+            "pages": [
+              77,
+              78
+            ]
+          }
+        ],
+        "adaptation": "Biên soạn mới theo tình huống học IELTS; vận dụng khung sáu bước của tài liệu."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Thấu hiểu",
+          "explanation": "Điểm số của người khác không cho biết toàn bộ thời gian học, nền tảng hay sự hỗ trợ họ có. Em có quyền chọn thước đo phù hợp với mình.",
+          "journalPrompt": "Em đang so kết quả nào, trong những điều kiện nào?",
+          "suggestedAction": "Ghi một khác biệt về thời gian, mục tiêu hoặc trải nghiệm học.",
+          "optional": true
+        },
+        {
+          "step": 2,
+          "title": "Nhận diện",
+          "explanation": "So sánh có thể giúp tìm cách làm hữu ích; cũng có thể khiến em bỏ qua tiến bộ nhỏ.",
+          "journalPrompt": "Sau khi xem bài người khác, em muốn thử một cách học hay thấy muốn bỏ cuộc?",
+          "suggestedAction": "Gọi tên cảm giác hiện tại, không cần phán xét.",
+          "optional": true
+        },
+        {
+          "step": 3,
+          "title": "Nhìn ra vòng lặp",
+          "explanation": "Chỉ nhìn thành phẩm tốt nhất của người khác rồi nhìn bản nháp của mình có thể tạo ra một phép so thiếu dữ kiện.",
+          "journalPrompt": "Em đang xem thành phẩm hay quá trình luyện tập của họ?",
+          "suggestedAction": "Quay lại một bài cũ của chính em để có điểm so cụ thể.",
+          "optional": true
+        },
+        {
+          "step": 4,
+          "title": "Khám phá",
+          "explanation": "Chọn một chỉ báo nhỏ: tìm dẫn chứng đúng, nhớ từ sau một ngày, hay diễn đạt được một ý không cần mẫu.",
+          "journalPrompt": "Dấu hiệu tiến bộ nào em có thể kiểm tra được tuần này?",
+          "suggestedAction": "Chọn một chỉ báo ngoài điểm band để ghi lại.",
+          "optional": true
+        },
+        {
+          "step": 5,
+          "title": "Đi sâu hơn",
+          "explanation": "Một mục tiêu thực tế cần tính đến thời gian và điều kiện hiện tại. Em có thể hỏi cô để xác định ưu tiên.",
+          "journalPrompt": "Mục tiêu nào là của em, mục tiêu nào đến từ áp lực bên ngoài?",
+          "suggestedAction": "Viết một lý do cá nhân khiến việc học có ý nghĩa.",
+          "optional": true
+        },
+        {
+          "step": 6,
+          "title": "Bước tiếp theo",
+          "explanation": "Đánh giá sau vài lượt luyện tương tự giúp thấy thay đổi rõ hơn so với một lần làm bài.",
+          "journalPrompt": "Tuần tới em muốn lặp lại dạng bài nào để so với chính mình?",
+          "suggestedAction": "Lưu một bài ngắn làm mốc và hẹn một lượt thử tương tự.",
+          "optional": true
+        }
+      ],
+      "companion": {
+        "firstResponse": "Nhìn người khác tiến nhanh có thể khiến mình sốt ruột. Mình thử tìm một dấu hiệu tiến bộ của riêng em, với điều kiện học hiện tại nhé.",
+        "choiceQuestion": "Em muốn nhìn lại bài cũ hay chọn một mục tiêu nhỏ cho tuần này?",
+        "tinyActions": [
+          {
+            "label": "So một câu mới với câu cũ của chính em",
+            "minutes": 3,
+            "skill": "writing"
+          },
+          {
+            "label": "Chọn một dấu hiệu tiến bộ có thể kiểm tra",
+            "minutes": 2,
+            "skill": "planning"
+          }
+        ],
+        "followUp": "Em muốn giữ cách học nào và điều chỉnh điều gì? Nhịp học có thể đổi khi hoàn cảnh của em đổi."
+      }
+    },
+    {
+      "id": "rest-and-return",
+      "title": "Nghỉ một chút, quay lại vừa sức",
+      "subtitle": "Một buổi bị lỡ không xóa những gì em đã học.",
+      "durationMinutes": 8,
+      "difficultyTags": [
+        "mệt",
+        "hết sức",
+        "lỡ lịch",
+        "bỏ một ngày",
+        "khó quay lại",
+        "planning"
+      ],
+      "source": {
+        "type": "teacher-provided-pdf",
+        "path": "D:/KHOA HOC TONG HOP CHUNG/TronBo120BanDoTuDuy6Buoc240Trang-hien gemini compose.pdf",
+        "references": [
+          {
+            "map": "004",
+            "title": "Trì hoãn do cạn kiệt năng lượng",
+            "pages": [
+              11,
+              12
+            ]
+          },
+          {
+            "map": "102",
+            "title": "Tâm lý “lỡ 1 ngày là bỏ luôn cả chuỗi”",
+            "pages": [
+              207,
+              208
+            ]
+          }
+        ],
+        "adaptation": "Biên soạn mới theo tình huống học IELTS; vận dụng khung sáu bước của tài liệu."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Thấu hiểu",
+          "explanation": "Lịch học có thể bị gián đoạn vì nhiều lý do. Em có thể điều chỉnh kế hoạch theo thời gian và mức sẵn sàng tự cảm nhận hôm nay.",
+          "journalPrompt": "Điều gì đã khiến kế hoạch hôm nay khó thực hiện?",
+          "suggestedAction": "Mô tả hoàn cảnh bằng một câu, chưa cần quy lỗi.",
+          "optional": true
+        },
+        {
+          "step": 2,
+          "title": "Nhận diện",
+          "explanation": "Tự chọn một mức năng lượng hiện tại nếu thấy hữu ích. Đây là tự quan sát để sắp xếp việc học, không phải chẩn đoán hay xác định nhịp sinh học.",
+          "journalPrompt": "Hôm nay em muốn nghỉ, học nhẹ, hay làm một bài cần tập trung?",
+          "suggestedAction": "Chọn một trong ba mức: nghỉ / nhẹ / tập trung.",
+          "optional": true
+        },
+        {
+          "step": 3,
+          "title": "Nhìn ra vòng lặp",
+          "explanation": "Lỡ một buổi → nghĩ “hỏng hết rồi” → chờ tuần mới → càng khó quay lại là một vòng lặp có thể thu nhỏ.",
+          "journalPrompt": "Điều gì sẽ thay đổi nếu buổi tiếp theo chỉ dài hai phút?",
+          "suggestedAction": "Bỏ yêu cầu phải học bù toàn bộ thời gian đã lỡ.",
+          "optional": true
+        },
+        {
+          "step": 4,
+          "title": "Khám phá",
+          "explanation": "Buổi nhẹ có thể là ôn ba từ, nghe lại một câu, hoặc chỉ sắp tài liệu. Em cũng có thể chọn nghỉ và hẹn lại.",
+          "journalPrompt": "Lựa chọn nào vừa sức với hoàn cảnh hôm nay?",
+          "suggestedAction": "Chọn một việc nhẹ hoặc ghi thời điểm xem lại kế hoạch.",
+          "optional": true
+        },
+        {
+          "step": 5,
+          "title": "Đi sâu hơn",
+          "explanation": "Một kế hoạch có khoảng trống giúp thích nghi. Không cần giữ chuỗi ngày liên tục để ghi nhận tiến bộ.",
+          "journalPrompt": "Lịch đang quá dày ở ngày nào? Em muốn giảm phần nào?",
+          "suggestedAction": "Dời hoặc bỏ một nhiệm vụ chưa cấp thiết, giữ việc ưu tiên.",
+          "optional": true
+        },
+        {
+          "step": 6,
+          "title": "Bước tiếp theo",
+          "explanation": "Quay lại là một lựa chọn nhỏ có thể làm khi phù hợp, không phải hình phạt vì đã nghỉ.",
+          "journalPrompt": "Em muốn lần trở lại bắt đầu bằng bài nào, vào lúc nào thuận tiện?",
+          "suggestedAction": "Đặt một buổi ngắn trong ngày rảnh; cho phép đổi lịch nếu cần.",
+          "optional": true
+        }
+      ],
+      "companion": {
+        "firstResponse": "Hôm nay em có thể giảm khối lượng hoặc nghỉ. Một buổi bị lỡ không xóa công sức trước đó; mình cùng chọn bước quay lại vừa sức nhé.",
+        "choiceQuestion": "Em muốn nghỉ và đổi lịch, hay ôn ba từ trong hai phút?",
+        "tinyActions": [
+          {
+            "label": "Nghỉ và chọn lại một khung giờ thuận tiện",
+            "minutes": 0,
+            "skill": "planning"
+          },
+          {
+            "label": "Ôn ba từ đã học",
+            "minutes": 2,
+            "skill": "vocabulary"
+          }
+        ],
+        "followUp": "Lựa chọn này có làm buổi học nhẹ hơn không? Nếu khó khăn kéo dài và ảnh hưởng sinh hoạt, em có thể trao đổi với người em tin cậy hoặc người có chuyên môn phù hợp."
+      }
+    }
+  ],
+  "readingRecommendations": {
+    "label": "Đọc thêm nếu em muốn",
+    "notice": "Đây là nguồn bổ trợ, không bắt buộc mua hay đọc. Liên kết chính thức xác nhận thông tin sách; các bài luyện không khẳng định đã tóm tắt toàn bộ sách.",
+    "books": [
+      {
+        "title": "Atomic Habits",
+        "author": "James Clear",
+        "url": "https://jamesclear.com/books",
+        "publisherUrl": "https://www.penguinrandomhouse.com/books/543993/atomic-habits-by-james-clear/",
+        "why": "Tham khảo cách thiết kế thói quen nhỏ và môi trường học thuận tiện.",
+        "relatedModules": [
+          "start-small",
+          "rest-and-return"
+        ]
+      },
+      {
+        "title": "Self-Compassion",
+        "author": "Kristin Neff",
+        "url": "https://self-compassion.org/books-by-kristin-neff/",
+        "why": "Tham khảo cách đáp lại sai sót bằng sự tử tế với bản thân. Không thay thế hỗ trợ chuyên môn khi cần.",
+        "relatedModules": [
+          "learn-from-errors",
+          "own-progress"
+        ]
+      },
+      {
+        "title": "A Mind for Numbers",
+        "author": "Barbara Oakley",
+        "url": "https://barbaraoakley.com/books/a-mind-for-numbers/",
+        "publisherUrl": "https://www.penguinrandomhouse.com/books/314056/a-mind-for-numbers-by-barbara-oakley-phd/",
+        "why": "Sách về cách học, với nhiều ví dụ toán và khoa học; có thể tham khảo thói quen luyện tập. Không phải sách luyện IELTS.",
+        "relatedModules": [
+          "clear-next-step",
+          "learn-from-errors"
+        ]
+      },
+      {
+        "title": "Mindset",
+        "author": "Carol S. Dweck",
+        "url": "https://www.penguinrandomhouse.com/books/44330/mindset-by-carol-s-dweck-phd/9781400062751/",
+        "why": "Tham khảo cách nhìn kỹ năng như điều có thể phát triển qua luyện tập và phản hồi. Không dùng để phân loại tính cách hay dự đoán band.",
+        "relatedModules": [
+          "own-progress",
+          "learn-from-errors"
+        ]
+      }
+    ]
+  }
+}
