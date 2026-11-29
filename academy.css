@@ -1,6 +1,6 @@
 /* Hita Learning · aviation-inspired, independent MS HIEN learning space. */
 :root{--hita-navy:#0b223b;--hita-gold:#d9ba80;--hita-ink:#17334e;--hita-muted:#52677b;--hita-line:#dce4eb;--hita-paper:#f5f7fa}
-.avatar-portrait{display:block;flex-shrink:0;width:76px;height:76px;aspect-ratio:1;background-image:url('/assets/hita/companion-atlas.webp');background-size:400% 300%;background-position:var(--avatar-x) var(--avatar-y);background-repeat:no-repeat}
+.avatar-portrait{display:block;flex-shrink:0;width:76px;height:76px;aspect-ratio:1;background-image:var(--avatar-sheet,url('/assets/hita/companion-atlas.webp'));background-size:var(--avatar-cols,400%) var(--avatar-rows,300%);background-position:var(--avatar-x) var(--avatar-y);background-repeat:no-repeat}
 html[data-academy=hita]{--ink:#17334e;--blue:#236f93;--paper:#f5f7fa;--orange:#bd9855;--line:#dce4eb}
 .with-learning-sidebar{background:var(--hita-paper)}
 .learning-sidebar{background:linear-gradient(160deg,#102d4b,#071a2e);border-right:1px solid #294159;color:#fff}

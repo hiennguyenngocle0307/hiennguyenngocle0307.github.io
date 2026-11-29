@@ -1,0 +1,24 @@
+{
+  "mode": "built-in image generation",
+  "assets": [
+    {
+      "file": "story-atlas.webp",
+      "columns": 6,
+      "rows": 4,
+      "prompt": "Premium 3D chibi student avatar atlas, exactly six columns by four rows, 24 centered bust portraits in equal square cells with transparent clear gutters. Friendly original fantasy story characters, not existing franchise characters. Row1: young adult wizard round glasses red scarf; young adult witch curly brown hair with book; red-haired young adult wizard green scarf; dreamy silver-haired adult witch star earrings; blond adult wizard emerald cloak; adult plant-loving wizard. Row2: elderly star wizard with silver beard; wise woman professor green hat; dark-robed adult scholar; friendly large bearded adult ranger; friendly forest sprite with green tunic; snowy owl. Row3: friendly blue robot cat with star collar; yellow robot bunny; adult student with glasses yellow sweater; adult musician pink cardigan; cheerful adult strongman orange jacket; adult inventor with pointed black hair green sweater. Row4: blonde Egyptian queen in modest blue gold clothing; dark-haired adult pharaoh; black-haired adult Egyptian queen in modest emerald gown; dark-haired adult prince purple cloak; adult Egyptian papyrus scholar; falcon guardian. Fully clothed, expressive faces, consistent soft toy material and studio light, no text, logos, watermarks or labels."
+    },
+    {
+      "file": "fantasy-atlas.webp",
+      "columns": 6,
+      "rows": 4,
+      "prompt": "Create a premium 3D chibi avatar sprite atlas for students, transparent background, exactly SIX columns by FOUR rows with 24 identical square cells, centered bust portraits, no overlap, enough transparent gutters, consistent proportions and studio lighting, beautifully expressive faces. Original fantasy and anime-style characters. Row 1: moon princess silver hair blue gown tiara; rose princess brown skin pink gown; sea princess teal hair pearl tiara; sun princess golden curls orange gown; snow princess white hair lavender gown; forest princess dark green hair flower crown. Row 2: brave anime girl with short auburn hair and navy jacket; anime boy scholar silver hair blue glasses; anime girl musician purple hair with headphones; anime boy adventurer brown hair cream scarf; anime girl pilot with goggles dark skin; anime boy artist black hair red beret. Row 3: chibi fairy with lilac wings; chibi mermaid with pearl hair clips; chibi star witch navy point hat; chibi gentle knight silver armor; chibi sky ranger teal hood; chibi robot princess ivory-gold. Row 4: anime girl scientist glasses mint lab coat; anime boy chef white chef hat; anime girl detective checked cape; anime boy astronaut open helmet; anime girl book lover orange sweater; anime boy dragon tamer burgundy cape with tiny dragon perched on shoulder. Tasteful, adorable, fully clothed, diverse skin tones and features. No existing franchise characters in this atlas. No text, labels, logos or watermark."
+    },
+    {
+      "file": "block-atlas.webp",
+      "columns": 5,
+      "rows": 4,
+      "prompt": "Create a premium adorable 3D avatar sprite atlas for a student learning website. Transparent background, exactly FIVE columns by FOUR rows of equal square cells, 20 different centered bust portraits, uniform scale, generous clear gutters, no overlap. Friendly original blocky game-style characters reminiscent of Roblox proportions, plus four animal companions. Row 1: blocky girl pilot with navy cap; blocky boy flight engineer with goggles; blocky girl princess with tiara; blocky boy wizard with round spectacles; blocky neutral astronaut with open white helmet. Row 2: blocky girl musician teal headphones; blocky boy detective tan hat; blocky girl scientist round glasses; blocky boy athlete varsity jacket; blocky neutral adventurer cream scarf. Row 3: blocky girl artist red beret; blocky boy chef white hat; blocky girl ocean explorer cyan jacket; blocky boy knight silver armor; blocky neutral forest guardian green cape. Row 4: blocky girl coder purple hoodie; cute elephant Hita with navy aviation goggles; cute capybara in university sweater; cute corgi with cream pilot scarf; cute penguin with gold aviator pin. Soft sophisticated studio light, polished toy materials, expressive eyes, diverse skin tones and hairstyles, fully clothed. No Roblox logos or official branding, no text, no gridlines or watermark."
+    }
+  ],
+  "note": "The story group uses original thematic characters. Attempts to generate the specifically named franchise cast were rejected by the image tool; the displayed characters are not labelled as those official characters."
+}

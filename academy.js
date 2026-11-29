@@ -22,7 +22,7 @@ function init(){
   ['writing','Writing','Viết từng ý & hiểu cách sửa','/writing/','pen'],
   ['speaking','Speaking','Nghĩ rõ, nói bằng ý của em','/speaking/#topics','mic'],
   ['vocabulary','Từ vựng & trí nhớ','Đoán nghĩa, chơi và nhớ lại','/#vocabulary','spark'],
-  ['podcast','Podcast B2–C2','Nghe một câu chuyện mới','/speaking/#podcasts','wave']
+  ['podcast','Podcast B2–C2','30 bài · script, shadowing & nói','/#podcast-lab','wave']
  ];
  const glyphs={book:'▤',headphones:'♫',pen:'✎',mic:'◉',spark:'Aa',wave:'≋'};
  function openWelcome(){
@@ -40,7 +40,7 @@ function init(){
 }
 function installFeedback(){
  const selector='.answer-explanation,.skill-feedback,.cloze-feedback,#feedback,#typing-feedback,#vocab-feedback,.writing-feedback,.coach-report';let armed=0,budget=0;const previous=new WeakMap();
- document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.matches('[data-cloze-check],[data-vocab-choice],[data-match-meaning],[data-action="check"],[data-quiz]')||/kiểm tra|đối chiếu|nộp bài|nộp &|check/i.test(b.textContent)){armed=Date.now()+10000;budget=1;}},true);
+ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.matches('[data-cloze-check],[data-vocab-choice],[data-match-meaning],[data-action="check"],[data-quiz],[data-grammar-answer]')||/kiểm tra|đối chiếu|nộp bài|nộp &|check/i.test(b.textContent)){armed=Date.now()+10000;budget=1;}},true);
  document.addEventListener('submit',()=>{armed=Date.now()+10000;budget=1;},true);window.addEventListener('hashchange',()=>{armed=0;budget=0;});
  const textOf=el=>[...el.childNodes].filter(n=>!n.classList?.contains('hita-feedback')).map(n=>n.textContent).join(' ').slice(0,5000);
  const observer=new MutationObserver(records=>{if(!budget||Date.now()>armed)return;const hosts=new Set();for(const record of records){const parent=record.target.nodeType===1?record.target:record.target.parentElement;const closest=parent?.closest(selector);if(closest)hosts.add(closest);for(const node of record.addedNodes){if(node.nodeType!==1||node.closest('.hita-feedback'))continue;if(node.matches(selector))hosts.add(node);node.querySelectorAll(selector).forEach(n=>hosts.add(n));}}

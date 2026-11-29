@@ -7,3 +7,5 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 /* Keep lesson instructions and feedback readable on every device. */
 body{font-size:16px}.panel p,.step p,.analysis-grid p,.analysis-grid li,.selfcheck label,.translation,.reference p,.issue-card p{font-size:14px}.sidebar nav a{font-size:13px}.mode-bar button,.button{font-size:13px}.issue-card.selected{box-shadow:0 0 0 3px #cadcf7}.lesson-card p{font-size:14px}.reference .model-sentence{font-size:19px}.grammar-lesson .worked p{font-size:19px}
+
+.live-error-switch{display:flex;align-items:center;gap:10px;margin:16px 0;font-size:13px;color:#35516a}.live-error-switch input{width:18px;height:18px;accent-color:#1b4b6c;flex-shrink:0}
