@@ -1,0 +1,2961 @@
+{
+  "version": 1,
+  "idioms": [
+    {
+      "id": "idiom-01",
+      "phrase": "break the ice",
+      "vi": "phá tan sự ngượng ngùng",
+      "story": "At the first aviation club meeting, Linh asked everyone about a place they hoped to visit; the quiet room soon filled with conversation.",
+      "cue": "An idiom that eases the start of a new group conversation",
+      "good": "Linh asked a light opening question and helped everyone begin talking.",
+      "bad": "Linh broke the ice by blaming a classmate for being shy.",
+      "repair": "Start with a friendly, low-pressure question."
+    },
+    {
+      "id": "idiom-02",
+      "phrase": "on the same page",
+      "vi": "hiểu và thống nhất cùng một điều",
+      "story": "Before the group presentation, Minh repeated the deadline and checked that every teammate understood the same plan.",
+      "cue": "An idiom for shared understanding about a plan",
+      "good": "They checked the task list so the whole team understood the plan.",
+      "bad": "They were on the same page because they read different instructions.",
+      "repair": "Confirm the shared plan, then name what is agreed."
+    },
+    {
+      "id": "idiom-03",
+      "phrase": "a piece of cake",
+      "vi": "việc rất dễ",
+      "story": "After practising the check-in dialogue several times, Mai said the familiar role-play was easy for her.",
+      "cue": "An informal way to say a task feels very easy",
+      "good": "After practice, the short role-play was a piece of cake for Mai.",
+      "bad": "The emergency drill was a piece of cake, so nobody needed training.",
+      "repair": "Use only for a genuinely easy, low-stakes task."
+    },
+    {
+      "id": "idiom-04",
+      "phrase": "under the weather",
+      "vi": "hơi mệt hoặc không khỏe",
+      "story": "Nam felt unwell before class, so he sent his partner a message and rested instead of attending the speaking club.",
+      "cue": "An informal way to say you feel slightly ill",
+      "good": "Nam was feeling under the weather and stayed home to rest.",
+      "bad": "Nam was under the weather because it was raining outside.",
+      "repair": "Say “I’m feeling a little unwell” in formal contexts."
+    },
+    {
+      "id": "idiom-05",
+      "phrase": "on cloud nine",
+      "vi": "vô cùng vui sướng",
+      "story": "After receiving news that her scholarship application had succeeded, An called her sister and could hardly stop smiling.",
+      "cue": "A strong informal expression for feeling extremely happy",
+      "good": "An was on cloud nine after hearing about the scholarship.",
+      "bad": "An was on cloud nine because she was sitting on an aircraft.",
+      "repair": "Use for strong happiness, not neutral satisfaction."
+    },
+    {
+      "id": "idiom-06",
+      "phrase": "once in a blue moon",
+      "vi": "rất hiếm khi",
+      "story": "Because her schedule was usually full, Hoa visited the old bookshop only on rare free weekends.",
+      "cue": "An idiom for something that happens very rarely",
+      "good": "Hoa visits the bookshop once in a blue moon.",
+      "bad": "Hoa visits once in a blue moon every Saturday.",
+      "repair": "Do not pair it with a frequent schedule."
+    },
+    {
+      "id": "idiom-07",
+      "phrase": "cost an arm and a leg",
+      "vi": "rất đắt",
+      "story": "The group compared several flight-simulator courses because one private option was far more expensive than their budget allowed.",
+      "cue": "An informal expression for a very high price",
+      "good": "The private course costs an arm and a leg.",
+      "bad": "The course cost an arm and a leg because it was free.",
+      "repair": "Use “very expensive” in formal writing."
+    },
+    {
+      "id": "idiom-08",
+      "phrase": "hit the nail on the head",
+      "vi": "nói đúng trọng tâm",
+      "story": "The tutor said the main problem was unclear evidence, and the student agreed because that described the essay exactly.",
+      "cue": "An idiom for identifying the point accurately",
+      "good": "The tutor hit the nail on the head about the missing evidence.",
+      "bad": "The tutor hit the nail on the head by guessing without reading.",
+      "repair": "Use when a comment is precisely right."
+    },
+    {
+      "id": "idiom-09",
+      "phrase": "out of the blue",
+      "vi": "bất ngờ, không báo trước",
+      "story": "A former classmate unexpectedly sent Vy a message after several years without contact.",
+      "cue": "An idiom for something happening unexpectedly",
+      "good": "The message arrived out of the blue.",
+      "bad": "The scheduled weekly message came out of the blue every Monday.",
+      "repair": "Use for an unexpected event."
+    },
+    {
+      "id": "idiom-10",
+      "phrase": "in the long run",
+      "vi": "về lâu dài",
+      "story": "Although the vocabulary notebook took extra time each day, Trang felt the repeated review would help her remember more over the semester.",
+      "cue": "An expression for considering a longer period",
+      "good": "In the long run, short daily reviews may save Trang time.",
+      "bad": "In the long run, she studied for five minutes yesterday.",
+      "repair": "Use to discuss longer-term effects."
+    },
+    {
+      "id": "idiom-11",
+      "phrase": "at the end of the day",
+      "vi": "suy cho cùng",
+      "story": "The team considered cost and convenience, but finally decided that student safety mattered most.",
+      "cue": "An informal way to introduce the final point or priority",
+      "good": "At the end of the day, safety mattered most to the team.",
+      "bad": "At the end of the day, the meeting began at 9 a.m.",
+      "repair": "Often conversational; prefer “Ultimately” in formal essays."
+    },
+    {
+      "id": "idiom-12",
+      "phrase": "better late than never",
+      "vi": "muộn còn hơn không",
+      "story": "Khanh missed the first study session but joined the next one and began catching up with the shared notes.",
+      "cue": "An expression that welcomes a late start",
+      "good": "Khanh finally joined the group; better late than never.",
+      "bad": "Khanh arrived late, so the group cancelled the course.",
+      "repair": "Use to encourage someone who starts later."
+    },
+    {
+      "id": "idiom-13",
+      "phrase": "burn the midnight oil",
+      "vi": "thức khuya làm việc",
+      "story": "Before the project deadline, Phuc stayed up late finishing the charts, then planned to start earlier next time.",
+      "cue": "An informal idiom for working late into the night",
+      "good": "Phuc burned the midnight oil to finish the charts.",
+      "bad": "Phuc burned the midnight oil by turning on a lamp at noon.",
+      "repair": "Avoid presenting overwork as a healthy routine."
+    },
+    {
+      "id": "idiom-14",
+      "phrase": "call it a day",
+      "vi": "dừng công việc trong ngày",
+      "story": "After reviewing two passages carefully, the students packed their notes and decided to stop for the evening.",
+      "cue": "An idiom for ending work for now",
+      "good": "They called it a day after finishing their review.",
+      "bad": "They called it a day but continued studying all night.",
+      "repair": "Use when work is finished for the current session."
+    },
+    {
+      "id": "idiom-15",
+      "phrase": "give someone a hand",
+      "vi": "giúp đỡ ai",
+      "story": "When a new student struggled to find the lab, Huy walked with her and showed her the room.",
+      "cue": "An informal way to offer practical help",
+      "good": "Huy gave the new student a hand by showing her the lab.",
+      "bad": "Huy gave her a hand by refusing to help.",
+      "repair": "Use “assist” in formal writing."
+    },
+    {
+      "id": "idiom-16",
+      "phrase": "lend an ear",
+      "vi": "lắng nghe ai tâm sự",
+      "story": "After a difficult presentation, Minh asked his friend to listen while he explained what had worried him.",
+      "cue": "An idiom for listening sympathetically",
+      "good": "Minh’s friend lent an ear while he talked through the presentation.",
+      "bad": "His friend lent an ear by interrupting every sentence.",
+      "repair": "Use for attentive listening, not simply hearing a sound."
+    },
+    {
+      "id": "idiom-17",
+      "phrase": "keep an eye on",
+      "vi": "để mắt theo dõi",
+      "story": "The group asked one teammate to watch the departure board while the others collected their bags.",
+      "cue": "An idiom for watching or monitoring something",
+      "good": "Lan kept an eye on the departure board.",
+      "bad": "Lan kept an eye on the board by ignoring it.",
+      "repair": "Use for monitoring; not for a one-time glance."
+    },
+    {
+      "id": "idiom-18",
+      "phrase": "get the ball rolling",
+      "vi": "bắt đầu một hoạt động",
+      "story": "To start the discussion, the facilitator invited each student to share one idea about the topic.",
+      "cue": "An idiom for getting an activity started",
+      "good": "The facilitator got the ball rolling with a simple question.",
+      "bad": "The facilitator got the ball rolling by ending the meeting before it began.",
+      "repair": "Use at the beginning of a process."
+    },
+    {
+      "id": "idiom-19",
+      "phrase": "go the extra mile",
+      "vi": "cố gắng thêm một bước",
+      "story": "The volunteer not only gave directions to visitors but also walked them to the correct gate.",
+      "cue": "An idiom for making extra effort",
+      "good": "The volunteer went the extra mile by escorting the visitors.",
+      "bad": "She went the extra mile by doing only the required task.",
+      "repair": "Use when someone does more than the minimum."
+    },
+    {
+      "id": "idiom-20",
+      "phrase": "step out of your comfort zone",
+      "vi": "thử điều mới dù còn ngại",
+      "story": "Although Bao felt nervous, he volunteered to ask the first question at the international student event.",
+      "cue": "An expression for trying something unfamiliar or challenging",
+      "good": "Bao stepped out of his comfort zone by speaking first.",
+      "bad": "Bao stepped out of his comfort zone by avoiding every new activity.",
+      "repair": "Use for a constructive personal challenge."
+    },
+    {
+      "id": "idiom-21",
+      "phrase": "learn the ropes",
+      "vi": "học cách làm một công việc mới",
+      "story": "During her first week at the airport café, Thu watched an experienced colleague and practised the ordering system.",
+      "cue": "An idiom for learning the basic procedures",
+      "good": "Thu was learning the ropes at her new job.",
+      "bad": "Thu learned the ropes by refusing to learn the procedures.",
+      "repair": "Use when becoming familiar with a role or process."
+    },
+    {
+      "id": "idiom-22",
+      "phrase": "in the same boat",
+      "vi": "cùng chung hoàn cảnh khó khăn",
+      "story": "Several students had missed the bus, so they shared a taxi and arrived at the test centre together.",
+      "cue": "An idiom for sharing a similar situation",
+      "good": "The students were in the same boat after missing the bus.",
+      "bad": "They were in the same boat because one had a ticket and the others did not.",
+      "repair": "Use when people face a similar circumstance."
+    },
+    {
+      "id": "idiom-23",
+      "phrase": "on the right track",
+      "vi": "đang đi đúng hướng",
+      "story": "The teacher said the paragraph had a clear claim and relevant support, and suggested adding one more explanation.",
+      "cue": "An idiom for progressing in a suitable direction",
+      "good": "The paragraph is on the right track, though it needs clearer explanation.",
+      "bad": "The paragraph is on the right track despite not answering the question.",
+      "repair": "Use to encourage progress while naming the next step."
+    },
+    {
+      "id": "idiom-24",
+      "phrase": "back to square one",
+      "vi": "quay lại từ đầu",
+      "story": "The team discovered that their survey question was confusing, so they redesigned it before collecting responses.",
+      "cue": "An idiom for returning to the beginning after a setback",
+      "good": "The unclear survey sent the team back to square one.",
+      "bad": "The team was back to square one after completing every planned step successfully.",
+      "repair": "Use after a plan fails and must restart."
+    },
+    {
+      "id": "idiom-25",
+      "phrase": "a blessing in disguise",
+      "vi": "điều tưởng không hay nhưng hóa ra có lợi",
+      "story": "When the outdoor event was postponed, the students used the extra day to improve their presentation.",
+      "cue": "An expression for a difficulty that later brings an advantage",
+      "good": "The postponement was a blessing in disguise because the team improved its slides.",
+      "bad": "The postponement was a blessing in disguise because it ruined the event and helped nobody.",
+      "repair": "Use only when a later benefit actually appears."
+    },
+    {
+      "id": "idiom-26",
+      "phrase": "every cloud has a silver lining",
+      "vi": "trong cái rủi có cái may",
+      "story": "After her train was cancelled, Nhi found a quiet café nearby and finished reading the article she had been putting off.",
+      "cue": "An expression that encourages finding a positive aspect",
+      "good": "The cancellation had a silver lining: Nhi finished her reading.",
+      "bad": "Every cloud has a silver lining, so the cancellation had no cost or inconvenience.",
+      "repair": "Acknowledge the difficulty before mentioning a possible positive."
+    },
+    {
+      "id": "idiom-27",
+      "phrase": "see the bright side",
+      "vi": "nhìn vào mặt tích cực",
+      "story": "The class lost one practice room, but the teacher found a smaller space where pairs could still rehearse.",
+      "cue": "An expression for focusing on a positive aspect",
+      "good": "The class tried to see the bright side and practised in pairs.",
+      "bad": "The class saw the bright side by pretending no problem existed.",
+      "repair": "Do not use it to dismiss another person’s concern."
+    },
+    {
+      "id": "idiom-28",
+      "phrase": "take something with a pinch of salt",
+      "vi": "đừng tin hoàn toàn",
+      "story": "Before sharing an unfamiliar travel post, the students checked the date and compared its claims with an official airport notice.",
+      "cue": "An idiom for treating a claim with some doubt",
+      "good": "They took the old post with a pinch of salt until they checked it.",
+      "bad": "They took the official current notice with a pinch of salt because they trusted rumours more.",
+      "repair": "Use when evidence or reliability is uncertain."
+    },
+    {
+      "id": "idiom-29",
+      "phrase": "read between the lines",
+      "vi": "hiểu hàm ý",
+      "story": "The message said the schedule might change, so Mai understood that the organisers were not yet certain.",
+      "cue": "An idiom for noticing an implied meaning",
+      "good": "Mai read between the lines and realised the schedule was uncertain.",
+      "bad": "Mai read between the lines by treating a clear direct instruction as a secret message.",
+      "repair": "Use for a reasonable implication supported by context."
+    },
+    {
+      "id": "idiom-30",
+      "phrase": "spill the beans",
+      "vi": "lỡ tiết lộ bí mật",
+      "story": "While discussing the surprise farewell, one teammate accidentally told the guest about the planned celebration.",
+      "cue": "An informal idiom for revealing a secret",
+      "good": "He spilled the beans about the surprise party.",
+      "bad": "He spilled the beans by keeping the surprise completely secret.",
+      "repair": "Use in casual conversation."
+    },
+    {
+      "id": "idiom-31",
+      "phrase": "let the cat out of the bag",
+      "vi": "vô tình làm lộ bí mật",
+      "story": "The invitation was meant to be a surprise, but a student mentioned the date in front of the guest.",
+      "cue": "An informal idiom for accidentally revealing a secret",
+      "good": "She let the cat out of the bag about the celebration.",
+      "bad": "She let the cat out of the bag by carefully keeping quiet.",
+      "repair": "Similar to “spill the beans”; informal."
+    },
+    {
+      "id": "idiom-32",
+      "phrase": "bite the bullet",
+      "vi": "can đảm làm việc khó chịu",
+      "story": "Though she disliked speaking in front of a large group, Ha volunteered to present the first section and prepared carefully.",
+      "cue": "An idiom for facing an unpleasant task bravely",
+      "good": "Ha bit the bullet and gave the presentation.",
+      "bad": "Ha bit the bullet by avoiding the presentation altogether.",
+      "repair": "Use for accepting a difficult but necessary action."
+    },
+    {
+      "id": "idiom-33",
+      "phrase": "bite off more than you can chew",
+      "vi": "nhận quá nhiều việc",
+      "story": "Nam agreed to organise three events during exam week and soon realised he had too little time for each.",
+      "cue": "An idiom for taking on more than you can manage",
+      "good": "Nam had bitten off more than he could chew.",
+      "bad": "Nam bit off more than he could chew by completing one small task.",
+      "repair": "Use when workload exceeds capacity."
+    },
+    {
+      "id": "idiom-34",
+      "phrase": "cut corners",
+      "vi": "làm tắt, bỏ qua bước cần thiết",
+      "story": "To finish early, the group skipped checking the sources and later found several inaccurate claims in its slides.",
+      "cue": "An idiom for saving time or money by lowering standards",
+      "good": "The group cut corners by not checking its sources.",
+      "bad": "The group cut corners by carefully verifying every source.",
+      "repair": "Use when an important quality or safety step is skipped."
+    },
+    {
+      "id": "idiom-35",
+      "phrase": "to cut a long story short",
+      "vi": "nói ngắn gọn lại",
+      "story": "After explaining the missed connection and the long queue, Phuong summarised that she would arrive an hour late.",
+      "cue": "An informal phrase introducing a brief summary",
+      "good": "To cut a long story short, Phuong would arrive an hour late.",
+      "bad": "To cut a long story short, Phuong added several more pages of detail.",
+      "repair": "Use before a concise summary in conversation."
+    },
+    {
+      "id": "idiom-36",
+      "phrase": "hit the books",
+      "vi": "bắt đầu học nghiêm túc",
+      "story": "With finals approaching, the friends agreed to review their notes at the library after lunch.",
+      "cue": "An informal idiom for studying seriously",
+      "good": "They planned to hit the books after lunch.",
+      "bad": "They hit the books by closing them and going shopping.",
+      "repair": "Use informally, not in formal academic essays."
+    },
+    {
+      "id": "idiom-37",
+      "phrase": "keep your fingers crossed",
+      "vi": "hy vọng điều tốt sẽ xảy ra",
+      "story": "After submitting her application, Yen hoped for an interview and told her friend she was keeping her fingers crossed.",
+      "cue": "An idiom for hoping for a good result",
+      "good": "Yen was keeping her fingers crossed for an interview.",
+      "bad": "Yen kept her fingers crossed because she knew the result for certain.",
+      "repair": "Use for hope when the outcome is uncertain."
+    },
+    {
+      "id": "idiom-38",
+      "phrase": "all ears",
+      "vi": "đang chăm chú lắng nghe",
+      "story": "The tutor invited questions, and the students leaned forward because they were ready to hear the explanation.",
+      "cue": "An informal way to say you are listening carefully",
+      "good": "When the tutor began, the class was all ears.",
+      "bad": "The class was all ears while everyone talked over the tutor.",
+      "repair": "Use in friendly conversation."
+    },
+    {
+      "id": "idiom-39",
+      "phrase": "pull someone’s leg",
+      "vi": "trêu đùa ai",
+      "story": "When Long said he had seen a penguin at the bus stop, his friends laughed because he was joking.",
+      "cue": "An informal idiom for teasing or joking",
+      "good": "Long was pulling his friend’s leg about the penguin.",
+      "bad": "Long pulled his friend’s leg by giving accurate directions.",
+      "repair": "Make clear it is a joke so it is not mistaken for deception."
+    },
+    {
+      "id": "idiom-40",
+      "phrase": "get cold feet",
+      "vi": "chùn bước vì lo lắng",
+      "story": "Just before the interview, Phat felt anxious and considered cancelling, although he had prepared for weeks.",
+      "cue": "An idiom for becoming nervous before an important action",
+      "good": "Phat got cold feet before the interview.",
+      "bad": "Phat got cold feet because he was physically standing in cold water.",
+      "repair": "Use for sudden nervous hesitation."
+    },
+    {
+      "id": "idiom-41",
+      "phrase": "raining cats and dogs",
+      "vi": "mưa rất to",
+      "story": "The students waited indoors because heavy rain was falling over the campus.",
+      "cue": "An informal expression for very heavy rain",
+      "good": "It was raining cats and dogs, so they stayed inside.",
+      "bad": "It was raining cats and dogs because a few drops fell.",
+      "repair": "Use as colourful informal speech; not literal."
+    },
+    {
+      "id": "idiom-42",
+      "phrase": "the tip of the iceberg",
+      "vi": "phần nổi của vấn đề",
+      "story": "The late departures seemed like one problem, but the report showed they were only a small visible part of wider staffing issues.",
+      "cue": "An idiom for a small visible part of a larger issue",
+      "good": "The delays were only the tip of the iceberg.",
+      "bad": "The delays were the tip of the iceberg because no wider issue existed.",
+      "repair": "Use when evidence suggests a much larger underlying situation."
+    },
+    {
+      "id": "idiom-43",
+      "phrase": "ring a bell",
+      "vi": "nghe quen quen",
+      "story": "The lecturer mentioned a researcher’s name, and it sounded familiar to Lan although she could not place it immediately.",
+      "cue": "An informal expression for seeming familiar",
+      "good": "That name rings a bell, but I cannot remember where I heard it.",
+      "bad": "The name rang a bell because it made a loud sound.",
+      "repair": "Use when something seems familiar."
+    },
+    {
+      "id": "idiom-44",
+      "phrase": "lose track of time",
+      "vi": "quên mất thời gian",
+      "story": "Khoa was so focused on editing the audio that he did not notice how late it had become.",
+      "cue": "An idiom for becoming unaware of time passing",
+      "good": "Khoa lost track of time while editing.",
+      "bad": "Khoa lost track of time by checking the clock every minute.",
+      "repair": "Use when attention makes time pass unnoticed."
+    },
+    {
+      "id": "idiom-45",
+      "phrase": "keep your chin up",
+      "vi": "giữ tinh thần, đừng nản",
+      "story": "After receiving feedback with several corrections, Linh thanked the tutor and planned to revise one paragraph at a time.",
+      "cue": "An encouraging expression after a setback",
+      "good": "Her friend told Linh to keep her chin up and revise steadily.",
+      "bad": "Her friend said keep your chin up to dismiss Linh’s disappointment.",
+      "repair": "Pair encouragement with practical support."
+    },
+    {
+      "id": "idiom-46",
+      "phrase": "up in the air",
+      "vi": "chưa được quyết định",
+      "story": "The study group had not chosen a meeting time because two members were waiting for their work schedules.",
+      "cue": "An idiom for something still undecided",
+      "good": "The meeting time is still up in the air.",
+      "bad": "The meeting time is up in the air because it was confirmed yesterday.",
+      "repair": "Use for plans or decisions that remain uncertain."
+    },
+    {
+      "id": "idiom-47",
+      "phrase": "touch and go",
+      "vi": "khá bấp bênh, chưa chắc chắn",
+      "story": "The team’s presentation nearly missed the deadline, and they were unsure whether the upload had finished.",
+      "cue": "An idiom for an uncertain or risky situation",
+      "good": "It was touch and go whether the file would upload in time.",
+      "bad": "The upload was touch and go even though it finished easily hours early.",
+      "repair": "Use when the outcome is uncertain, not for routine events."
+    },
+    {
+      "id": "idiom-48",
+      "phrase": "speak of the devil",
+      "vi": "vừa nhắc đã xuất hiện",
+      "story": "The students were talking about their tutor when she walked into the room, and they greeted her with a laugh.",
+      "cue": "An informal expression said when someone appears as they are being discussed",
+      "good": "Speak of the devil—we were just talking about you.",
+      "bad": "Speak of the devil—we never mentioned you and you did not arrive.",
+      "repair": "Use playfully with people you know; avoid formal settings."
+    },
+    {
+      "id": "idiom-49",
+      "phrase": "actions speak louder than words",
+      "vi": "hành động có sức thuyết phục hơn lời nói",
+      "story": "The club promised to reduce waste and then provided reusable cups at every meeting.",
+      "cue": "An expression that actions show commitment more clearly",
+      "good": "The reusable cups showed the club’s promise in practice; actions speak louder than words.",
+      "bad": "The club proved its commitment by making promises but taking no action.",
+      "repair": "Use when behaviour supports or contradicts claims."
+    },
+    {
+      "id": "idiom-50",
+      "phrase": "the best of both worlds",
+      "vi": "hưởng lợi từ cả hai lựa chọn",
+      "story": "The course combined online lessons for flexibility with monthly in-person workshops for practice.",
+      "cue": "An expression for enjoying advantages of two different options",
+      "good": "The blended course offered the best of both worlds.",
+      "bad": "The course offered the best of both worlds by removing both options.",
+      "repair": "Name the two benefits clearly."
+    }
+  ],
+  "phrasals": [
+    {
+      "id": "phrasal-01",
+      "phrase": "get along with",
+      "vi": "hòa thuận với",
+      "story": "A new cabin crew trainee found it easier to work after she listened carefully to her teammates.",
+      "good": "She gets along with her teammates.",
+      "bad": "She gets along her teammates.",
+      "why": "This verb needs with before the person."
+    },
+    {
+      "id": "phrasal-02",
+      "phrase": "look after",
+      "vi": "chăm sóc",
+      "story": "During the campus visit, a volunteer stayed with a younger student who felt unwell.",
+      "good": "The volunteer looked after the student.",
+      "bad": "The volunteer looked the student after.",
+      "why": "Look after is inseparable; the object stays after after."
+    },
+    {
+      "id": "phrasal-03",
+      "phrase": "look for",
+      "vi": "tìm kiếm",
+      "story": "Before boarding, Minh checked the waiting area for his missing notebook.",
+      "good": "Minh looked for his notebook.",
+      "bad": "Minh looked his notebook for.",
+      "why": "Look for is inseparable."
+    },
+    {
+      "id": "phrasal-04",
+      "phrase": "look forward to",
+      "vi": "mong chờ",
+      "story": "The students felt excited about their first airport field trip.",
+      "good": "They are looking forward to the field trip.",
+      "bad": "They are looking forward the field trip.",
+      "why": "To is a preposition here; use a noun or an -ing form after it."
+    },
+    {
+      "id": "phrasal-05",
+      "phrase": "come up with",
+      "vi": "nghĩ ra",
+      "story": "The group needed a clear title for its environmental project and suggested several possibilities.",
+      "good": "They came up with a title.",
+      "bad": "They came up a title with.",
+      "why": "The object follows the whole phrase come up with."
+    },
+    {
+      "id": "phrasal-06",
+      "phrase": "bring up",
+      "vi": "đề cập",
+      "story": "At the meeting, Vy raised the timetable problem so the class could discuss it.",
+      "good": "Vy brought up the timetable problem.",
+      "bad": "Vy brought the timetable problem up.",
+      "why": "Both are possible with a noun object; pronouns go in the middle: brought it up."
+    },
+    {
+      "id": "phrasal-07",
+      "phrase": "turn down",
+      "vi": "từ chối; vặn nhỏ",
+      "story": "The room was noisy, so Nam reduced the volume before the presentation began.",
+      "good": "Nam turned the volume down.",
+      "bad": "Nam turned down it.",
+      "why": "With this separable verb, a pronoun goes between: turn it down."
+    },
+    {
+      "id": "phrasal-08",
+      "phrase": "turn on",
+      "vi": "bật",
+      "story": "The instructor switched on the projector before the lesson.",
+      "good": "She turned the projector on.",
+      "bad": "She turned on it.",
+      "why": "A pronoun object goes between: turn it on."
+    },
+    {
+      "id": "phrasal-09",
+      "phrase": "turn off",
+      "vi": "tắt",
+      "story": "Before leaving the study room, the students switched off the lights.",
+      "good": "They turned the lights off.",
+      "bad": "They turned off them.",
+      "why": "A pronoun object goes between: turn them off."
+    },
+    {
+      "id": "phrasal-10",
+      "phrase": "give up",
+      "vi": "bỏ cuộc; từ bỏ",
+      "story": "After two unsuccessful attempts, Phuong kept practising instead of quitting.",
+      "good": "Phuong did not give up.",
+      "bad": "Phuong gave up to practise.",
+      "why": "Give up can take a noun or an -ing activity: give up practising."
+    },
+    {
+      "id": "phrasal-11",
+      "phrase": "take up",
+      "vi": "bắt đầu một sở thích/hoạt động",
+      "story": "To build confidence, Ha began practising public speaking at a student club.",
+      "good": "Ha took up public speaking.",
+      "bad": "Ha took public speaking up as a new hobby.",
+      "why": "Both positions work with a noun; with a pronoun use took it up."
+    },
+    {
+      "id": "phrasal-12",
+      "phrase": "put off",
+      "vi": "trì hoãn",
+      "story": "The team delayed its rehearsal until everyone had received the new script.",
+      "good": "They put off the rehearsal.",
+      "bad": "They put the rehearsal off until later.",
+      "why": "Both positions work with a noun; pronouns go in the middle."
+    },
+    {
+      "id": "phrasal-13",
+      "phrase": "work out",
+      "vi": "tìm ra; giải quyết",
+      "story": "The two students discussed the route until they found a solution.",
+      "good": "They worked out the route together.",
+      "bad": "They worked the route out together.",
+      "why": "Both positions can work with this noun object."
+    },
+    {
+      "id": "phrasal-14",
+      "phrase": "figure out",
+      "vi": "hiểu ra; tìm cách giải",
+      "story": "Mai examined the chart carefully until she understood what the figures meant.",
+      "good": "Mai figured out the chart.",
+      "bad": "Mai figured the chart out.",
+      "why": "Both positions can work with a noun; a pronoun goes in the middle."
+    },
+    {
+      "id": "phrasal-15",
+      "phrase": "find out",
+      "vi": "tìm ra thông tin",
+      "story": "The class checked the official website to learn when the building would open.",
+      "good": "They found out the opening time.",
+      "bad": "They found the opening time out.",
+      "why": "Find out is generally inseparable; place the information after out."
+    },
+    {
+      "id": "phrasal-16",
+      "phrase": "catch up with",
+      "vi": "bắt kịp; cập nhật với",
+      "story": "After missing one lesson, Kien read the notes and met his partner to cover the material.",
+      "good": "Kien caught up with the class.",
+      "bad": "Kien caught the class up with.",
+      "why": "With means reach the same level or reconnect."
+    },
+    {
+      "id": "phrasal-17",
+      "phrase": "run out of",
+      "vi": "dùng hết",
+      "story": "The group used all its printer paper just before the final handout was ready.",
+      "good": "They ran out of paper.",
+      "bad": "They ran paper out of.",
+      "why": "Out of stays before the thing that is finished."
+    },
+    {
+      "id": "phrasal-18",
+      "phrase": "carry on",
+      "vi": "tiếp tục",
+      "story": "Although the first recording was interrupted, the speaker continued after the connection returned.",
+      "good": "She carried on speaking.",
+      "bad": "She carried speaking on to.",
+      "why": "Carry on can be followed by an -ing activity."
+    },
+    {
+      "id": "phrasal-19",
+      "phrase": "go over",
+      "vi": "xem lại; rà soát",
+      "story": "Before submitting the report, the team reviewed each source and heading.",
+      "good": "They went over the report.",
+      "bad": "They went the report over.",
+      "why": "Go over is normally inseparable."
+    },
+    {
+      "id": "phrasal-20",
+      "phrase": "set up",
+      "vi": "thiết lập; sắp xếp",
+      "story": "The students arranged a weekly speaking group and invited classmates to join.",
+      "good": "They set up a speaking group.",
+      "bad": "They set a speaking group up.",
+      "why": "Both positions work with a noun; a pronoun goes in the middle."
+    },
+    {
+      "id": "phrasal-21",
+      "phrase": "look up to",
+      "vi": "ngưỡng mộ",
+      "story": "A junior student admired her mentor for being patient and dependable.",
+      "good": "She looks up to her mentor.",
+      "bad": "She looks her mentor up to.",
+      "why": "Look up to is inseparable when it means admire."
+    },
+    {
+      "id": "phrasal-22",
+      "phrase": "put up with",
+      "vi": "chịu đựng",
+      "story": "The team tolerated a noisy room until the booking for a quieter space was confirmed.",
+      "good": "They put up with the noise.",
+      "bad": "They put the noise up with.",
+      "why": "Put up with is inseparable."
+    },
+    {
+      "id": "phrasal-23",
+      "phrase": "break down",
+      "vi": "hỏng; suy sụp",
+      "story": "The airport shuttle stopped working on the way to the terminal.",
+      "good": "The shuttle broke down.",
+      "bad": "The shuttle broke the journey down.",
+      "why": "Break down can describe a machine stopping work."
+    },
+    {
+      "id": "phrasal-24",
+      "phrase": "make up for",
+      "vi": "bù đắp",
+      "story": "After missing practice, Son attended an extra session to compensate for the lost time.",
+      "good": "Son made up for the missed practice.",
+      "bad": "Son made the missed practice up for.",
+      "why": "Make up for is inseparable."
+    },
+    {
+      "id": "phrasal-25",
+      "phrase": "hand in",
+      "vi": "nộp",
+      "story": "The students submitted their reflection before the deadline.",
+      "good": "They handed in their reflections.",
+      "bad": "They handed their reflections in.",
+      "why": "Both noun positions work; a pronoun goes between: hand it in."
+    },
+    {
+      "id": "phrasal-26",
+      "phrase": "fill in",
+      "vi": "điền vào",
+      "story": "Before the visit, each student completed the emergency contact form.",
+      "good": "They filled in the form.",
+      "bad": "They filled the form in.",
+      "why": "Both positions work with a noun; a pronoun goes between."
+    },
+    {
+      "id": "phrasal-27",
+      "phrase": "check in",
+      "vi": "làm thủ tục nhận phòng/lên chuyến bay",
+      "story": "At the airport, the family registered for their flight at the desk.",
+      "good": "They checked in for the flight.",
+      "bad": "They checked the flight in.",
+      "why": "Check in is followed by for + flight, or an adverb such as online."
+    },
+    {
+      "id": "phrasal-28",
+      "phrase": "check out",
+      "vi": "trả phòng; xem thử",
+      "story": "Before leaving the hotel, the guests returned their keys at reception.",
+      "good": "They checked out at noon.",
+      "bad": "They checked the hotel out at noon.",
+      "why": "For leaving a hotel, check out does not take the hotel as its object."
+    },
+    {
+      "id": "phrasal-29",
+      "phrase": "pick up",
+      "vi": "đón; nhặt lên",
+      "story": "Linh collected her classmate from the station before the campus tour.",
+      "good": "Linh picked her classmate up.",
+      "bad": "Linh picked up her classmate.",
+      "why": "Both noun positions work; a pronoun goes in the middle: picked her up."
+    },
+    {
+      "id": "phrasal-30",
+      "phrase": "drop off",
+      "vi": "đưa ai đến rồi rời đi",
+      "story": "The driver left the students at the main entrance before parking the car.",
+      "good": "The driver dropped the students off.",
+      "bad": "The driver dropped off them.",
+      "why": "With a pronoun, say dropped them off."
+    },
+    {
+      "id": "phrasal-31",
+      "phrase": "put away",
+      "vi": "cất đi",
+      "story": "After studying, the students returned their books to the shelf.",
+      "good": "They put their books away.",
+      "bad": "They put away them.",
+      "why": "A pronoun goes in the middle: put them away."
+    },
+    {
+      "id": "phrasal-32",
+      "phrase": "talk over",
+      "vi": "thảo luận kỹ",
+      "story": "Before choosing a topic, the partners discussed the options carefully.",
+      "good": "They talked the options over.",
+      "bad": "They talked over them before choosing.",
+      "why": "Both may occur, but a pronoun commonly follows over: talked them over."
+    },
+    {
+      "id": "phrasal-33",
+      "phrase": "sort out",
+      "vi": "giải quyết; sắp xếp",
+      "story": "The coordinator resolved a timetable mix-up by contacting both groups.",
+      "good": "She sorted out the timetable problem.",
+      "bad": "She sorted the timetable problem out.",
+      "why": "Both noun positions work; a pronoun goes in the middle."
+    },
+    {
+      "id": "phrasal-34",
+      "phrase": "calm down",
+      "vi": "bình tĩnh lại",
+      "story": "Before her interview, Mai took a slow breath and became less anxious.",
+      "good": "Mai calmed down before the interview.",
+      "bad": "Mai calmed the interview down.",
+      "why": "Calm down is intransitive for becoming calmer; calm someone down means help them relax."
+    },
+    {
+      "id": "phrasal-35",
+      "phrase": "cheer up",
+      "vi": "vui lên; làm ai vui hơn",
+      "story": "After a disappointing result, her friends invited her for tea and helped her feel more hopeful.",
+      "good": "Her friends cheered her up.",
+      "bad": "Her friends cheered up her.",
+      "why": "With a pronoun, say cheered her up."
+    },
+    {
+      "id": "phrasal-36",
+      "phrase": "cut down on",
+      "vi": "cắt giảm",
+      "story": "To save money, the student decided to spend less on takeaway coffee.",
+      "good": "She cut down on takeaway coffee.",
+      "bad": "She cut takeaway coffee down on.",
+      "why": "On stays before the thing being reduced."
+    },
+    {
+      "id": "phrasal-37",
+      "phrase": "get over",
+      "vi": "vượt qua; hồi phục",
+      "story": "After feeling disappointed about one difficult test, Bao gradually regained his confidence.",
+      "good": "Bao got over the disappointment.",
+      "bad": "Bao got the disappointment over.",
+      "why": "Get over is normally inseparable."
+    },
+    {
+      "id": "phrasal-38",
+      "phrase": "carry out",
+      "vi": "thực hiện",
+      "story": "The researchers conducted the planned interviews with all volunteers.",
+      "good": "They carried out the interviews.",
+      "bad": "They carried the interviews out.",
+      "why": "Both positions work with a noun; a pronoun goes in the middle."
+    },
+    {
+      "id": "phrasal-39",
+      "phrase": "point out",
+      "vi": "chỉ ra",
+      "story": "The tutor drew attention to the sentence that did not support the paragraph claim.",
+      "good": "The tutor pointed out the sentence.",
+      "bad": "The tutor pointed the sentence out.",
+      "why": "Both positions work with a noun; a pronoun goes in the middle."
+    },
+    {
+      "id": "phrasal-40",
+      "phrase": "rely on",
+      "vi": "dựa vào",
+      "story": "The group used the official timetable as its main source when planning the visit.",
+      "good": "They relied on the official timetable.",
+      "bad": "They relied the official timetable on.",
+      "why": "On is a preposition and stays before its object."
+    },
+    {
+      "id": "phrasal-41",
+      "phrase": "deal with",
+      "vi": "xử lý; giải quyết",
+      "story": "The staff handled each passenger question calmly during the delay.",
+      "good": "The staff dealt with passenger questions.",
+      "bad": "The staff dealt passenger questions with.",
+      "why": "With is a preposition and stays before its object."
+    },
+    {
+      "id": "phrasal-42",
+      "phrase": "apply for",
+      "vi": "nộp đơn xin",
+      "story": "After checking the entry requirements, Minh submitted an application for the internship.",
+      "good": "Minh applied for the internship.",
+      "bad": "Minh applied the internship for.",
+      "why": "For stays before the position or opportunity."
+    },
+    {
+      "id": "phrasal-43",
+      "phrase": "take part in",
+      "vi": "tham gia",
+      "story": "The students joined a campus discussion about sustainable travel.",
+      "good": "They took part in the discussion.",
+      "bad": "They took the discussion part in.",
+      "why": "The phrase is take part in + activity."
+    }
+  ],
+  "notice": "Tình huống và lời thoại do MS HIEN biên soạn. Idioms thường thân mật; mỗi mục ghi rõ nơi cần tránh. Bài chọn đáp án phản hồi theo tình huống có sẵn, không chấm tự do như AI.",
+  "themes": [
+    {
+      "id": "theme-1",
+      "title": "Home & neighbourhood",
+      "items": [
+        {
+          "word": "within walking distance",
+          "type": "phrase",
+          "ipa": "= close enough to walk to",
+          "vi": "trong khoảng có thể đi bộ",
+          "example": "The market is within walking distance.",
+          "note": ""
+        },
+        {
+          "word": "a quiet break",
+          "type": "phrase",
+          "ipa": "= a calm pause",
+          "vi": "khoảng nghỉ yên tĩnh",
+          "example": "I need a quiet break after studying.",
+          "note": ""
+        },
+        {
+          "word": "get to know",
+          "type": "phrase",
+          "ipa": "= become familiar with",
+          "vi": "dần làm quen",
+          "example": "We got to know our neighbours.",
+          "note": ""
+        },
+        {
+          "word": "feel connected",
+          "type": "phrase",
+          "ipa": "= feel part of a group",
+          "vi": "cảm thấy gắn kết",
+          "example": "The park helps me feel connected.",
+          "note": ""
+        },
+        {
+          "word": "a sense of community",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "cảm giác thuộc về cộng đồng",
+          "example": "The shared garden gives residents a sense of community.",
+          "note": ""
+        },
+        {
+          "word": "local amenities",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "tiện ích địa phương",
+          "example": "Local amenities make everyday life more convenient.",
+          "note": ""
+        },
+        {
+          "word": "a residential area",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "khu dân cư",
+          "example": "I live in a quiet residential area.",
+          "note": ""
+        },
+        {
+          "word": "get around easily",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "đi lại thuận tiện",
+          "example": "The bus route helps me get around easily.",
+          "note": ""
+        },
+        {
+          "word": "feel at home",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "cảm thấy thoải mái, thân thuộc",
+          "example": "The neighbours made me feel at home.",
+          "note": "Dùng khi một nơi hoặc nhóm khiến em thấy thoải mái, không chỉ nói về căn nhà."
+        },
+        {
+          "word": "a stone’s throw away",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "rất gần",
+          "example": "The park is a stone’s throw away from my flat.",
+          "note": "Cách nói thân mật về khoảng cách rất gần; không phải khoảng đo chính xác."
+        }
+      ]
+    },
+    {
+      "id": "theme-2",
+      "title": "Learning a skill",
+      "items": [
+        {
+          "word": "at my own pace",
+          "type": "phrase",
+          "ipa": "= at a speed that suits me",
+          "vi": "theo nhịp riêng",
+          "example": "I practise at my own pace.",
+          "note": ""
+        },
+        {
+          "word": "the basics",
+          "type": "phrase",
+          "ipa": "= the first essential ideas",
+          "vi": "kiến thức cơ bản",
+          "example": "I need to understand the basics.",
+          "note": ""
+        },
+        {
+          "word": "break it into steps",
+          "type": "phrase",
+          "ipa": "= divide a task into stages",
+          "vi": "chia thành các bước",
+          "example": "I break it into steps when it feels difficult.",
+          "note": ""
+        },
+        {
+          "word": "make progress",
+          "type": "phrase",
+          "ipa": "= improve over time",
+          "vi": "tiến bộ",
+          "example": "I can see that I am making progress.",
+          "note": ""
+        },
+        {
+          "word": "pick up a skill",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "học được kỹ năng",
+          "example": "I picked up a few cooking skills from my aunt.",
+          "note": ""
+        },
+        {
+          "word": "get constructive feedback",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "nhận góp ý giúp cải thiện",
+          "example": "I get constructive feedback after each practice session.",
+          "note": ""
+        },
+        {
+          "word": "a steep learning curve",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "giai đoạn phải học nhiều điều khó trong thời gian ngắn",
+          "example": "Using the new software involved a steep learning curve.",
+          "note": ""
+        },
+        {
+          "word": "build confidence",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "xây dựng sự tự tin",
+          "example": "Small improvements helped me build confidence.",
+          "note": ""
+        },
+        {
+          "word": "get the hang of it",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "nắm được cách làm",
+          "example": "After a few lessons, I started to get the hang of it.",
+          "note": "Dùng cho việc dần hiểu cách thực hiện một kỹ năng."
+        },
+        {
+          "word": "learn the ropes",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "học cách làm những việc cơ bản",
+          "example": "A colleague helped me learn the ropes.",
+          "note": "Hợp khi bắt đầu công việc hoặc hoạt động mới, không chỉ việc học trên lớp."
+        }
+      ]
+    },
+    {
+      "id": "theme-3",
+      "title": "People & support",
+      "items": [
+        {
+          "word": "sort out my thoughts",
+          "type": "phrase",
+          "ipa": "= organise what I am thinking",
+          "vi": "sắp xếp suy nghĩ",
+          "example": "Talking helps me sort out my thoughts.",
+          "note": ""
+        },
+        {
+          "word": "take account of",
+          "type": "phrase",
+          "ipa": "= consider relevant circumstances",
+          "vi": "tính đến",
+          "example": "Good advice takes account of your time.",
+          "note": ""
+        },
+        {
+          "word": "in my own words",
+          "type": "phrase",
+          "ipa": "= without copying another person",
+          "vi": "bằng lời của mình",
+          "example": "I explained it in my own words.",
+          "note": ""
+        },
+        {
+          "word": "feel relieved",
+          "type": "phrase",
+          "ipa": "= feel less worried",
+          "vi": "cảm thấy nhẹ nhõm",
+          "example": "I felt relieved after our discussion.",
+          "note": ""
+        },
+        {
+          "word": "a supportive friend",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "người bạn biết hỗ trợ",
+          "example": "A supportive friend can help me see another option.",
+          "note": ""
+        },
+        {
+          "word": "offer practical advice",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "đưa lời khuyên thực tế",
+          "example": "My sister offered practical advice about managing my time.",
+          "note": ""
+        },
+        {
+          "word": "see another perspective",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "thấy góc nhìn khác",
+          "example": "Her questions helped me see another perspective.",
+          "note": ""
+        },
+        {
+          "word": "keep in touch",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "giữ liên lạc",
+          "example": "We keep in touch even though we study in different cities.",
+          "note": ""
+        },
+        {
+          "word": "lend a hand",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "giúp một tay",
+          "example": "My cousin lent me a hand when I moved.",
+          "note": "Dùng cho giúp đỡ thực tế; không cần có nghĩa đưa bàn tay theo nghĩa đen."
+        },
+        {
+          "word": "be on the same wavelength",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "dễ hiểu ý nhau, có cách nghĩ tương hợp",
+          "example": "We are usually on the same wavelength when planning a project.",
+          "note": "Không có nghĩa hai người luôn đồng ý về mọi chuyện."
+        }
+      ]
+    },
+    {
+      "id": "theme-4",
+      "title": "Journeys & travel",
+      "items": [
+        {
+          "word": "look forward to",
+          "type": "phrase",
+          "ipa": "= feel pleased about a future event",
+          "vi": "mong chờ",
+          "example": "I was looking forward to seeing the sea.",
+          "note": ""
+        },
+        {
+          "word": "within walking distance",
+          "type": "phrase",
+          "ipa": "= close enough to walk to",
+          "vi": "trong khoảng đi bộ",
+          "example": "The museum was within walking distance.",
+          "note": ""
+        },
+        {
+          "word": "turn out differently",
+          "type": "phrase",
+          "ipa": "= have an unexpected result",
+          "vi": "diễn ra khác dự tính",
+          "example": "The day turned out differently.",
+          "note": ""
+        },
+        {
+          "word": "leave room for",
+          "type": "phrase",
+          "ipa": "= allow some space or flexibility",
+          "vi": "chừa chỗ cho",
+          "example": "I leave room for unexpected stops.",
+          "note": ""
+        },
+        {
+          "word": "change of scenery",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "thay đổi khung cảnh",
+          "example": "A short trip gives me a welcome change of scenery.",
+          "note": ""
+        },
+        {
+          "word": "make travel arrangements",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "sắp xếp chuyến đi",
+          "example": "We made the travel arrangements a week in advance.",
+          "note": ""
+        },
+        {
+          "word": "explore at leisure",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "khám phá thong thả",
+          "example": "I prefer to explore the town at leisure.",
+          "note": ""
+        },
+        {
+          "word": "a memorable journey",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "chuyến đi đáng nhớ",
+          "example": "The rain turned an ordinary day into a memorable journey.",
+          "note": ""
+        },
+        {
+          "word": "go with the flow",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "linh hoạt theo tình huống",
+          "example": "When our plans changed, we decided to go with the flow.",
+          "note": "Dùng cho sự linh hoạt, không đồng nghĩa bỏ qua an toàn hay chuẩn bị."
+        },
+        {
+          "word": "off the beaten track",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "ít du khách biết tới",
+          "example": "We found a small village off the beaten track.",
+          "note": "Hợp với nơi ít nằm trên tuyến du lịch thông thường, không tự đồng nghĩa nguy hiểm."
+        }
+      ]
+    },
+    {
+      "id": "theme-5",
+      "title": "Technology & habits",
+      "items": [
+        {
+          "word": "put it away",
+          "type": "phrase",
+          "ipa": "= stop keeping it in front of you",
+          "vi": "cất đi",
+          "example": "I put it away during meals.",
+          "note": ""
+        },
+        {
+          "word": "break my concentration",
+          "type": "phrase",
+          "ipa": "= interrupt my attention",
+          "vi": "làm mất tập trung",
+          "example": "Alerts break my concentration.",
+          "note": ""
+        },
+        {
+          "word": "keep track of",
+          "type": "phrase",
+          "ipa": "= remain aware of progress or information",
+          "vi": "theo dõi",
+          "example": "I keep track of my tasks.",
+          "note": ""
+        },
+        {
+          "word": "make a conscious choice",
+          "type": "phrase",
+          "ipa": "= decide deliberately",
+          "vi": "lựa chọn có chủ đích",
+          "example": "I try to make a conscious choice.",
+          "note": ""
+        },
+        {
+          "word": "manage distractions",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "quản lý yếu tố gây xao nhãng",
+          "example": "I silence optional alerts to manage distractions.",
+          "note": ""
+        },
+        {
+          "word": "set a reminder",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "đặt lời nhắc",
+          "example": "I set a reminder before an important deadline.",
+          "note": ""
+        },
+        {
+          "word": "a reliable tool",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "công cụ đáng tin",
+          "example": "A simple calendar is a reliable tool for organising my week.",
+          "note": ""
+        },
+        {
+          "word": "use technology mindfully",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "dùng công nghệ có chủ đích",
+          "example": "I try to use technology mindfully rather than check every alert.",
+          "note": ""
+        },
+        {
+          "word": "at my fingertips",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "dễ dàng tìm hoặc sử dụng",
+          "example": "The app puts my notes at my fingertips.",
+          "note": "Dùng cho thông tin hoặc công cụ dễ tiếp cận, không phải mọi thứ đều có sẵn."
+        },
+        {
+          "word": "a double-edged sword",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "vừa có lợi vừa có hại",
+          "example": "Constant connectivity can be a double-edged sword.",
+          "note": "Sau cụm này cần giải thích rõ cả lợi ích và bất lợi; không dùng như lời khen đơn thuần."
+        }
+      ]
+    },
+    {
+      "id": "theme-6",
+      "title": "Nature & routines",
+      "items": [
+        {
+          "word": "a proper break",
+          "type": "phrase",
+          "ipa": "= a pause that feels sufficient",
+          "vi": "khoảng nghỉ thực sự",
+          "example": "A walk gives me a proper break.",
+          "note": ""
+        },
+        {
+          "word": "pay attention to",
+          "type": "phrase",
+          "ipa": "= notice carefully",
+          "vi": "chú ý đến",
+          "example": "I pay attention to ordinary sounds.",
+          "note": ""
+        },
+        {
+          "word": "on the way back",
+          "type": "phrase",
+          "ipa": "= while returning",
+          "vi": "trên đường về",
+          "example": "We bought breakfast on the way back.",
+          "note": ""
+        },
+        {
+          "word": "slow down",
+          "type": "phrase",
+          "ipa": "= reduce speed or pace",
+          "vi": "chậm lại",
+          "example": "I slow down and notice the trees.",
+          "note": ""
+        },
+        {
+          "word": "a shaded path",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "lối đi có bóng mát",
+          "example": "We followed a shaded path beside the river.",
+          "note": ""
+        },
+        {
+          "word": "notice small details",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "nhận thấy chi tiết nhỏ",
+          "example": "Walking slowly helps me notice small details.",
+          "note": ""
+        },
+        {
+          "word": "an accessible green space",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "không gian xanh dễ tiếp cận",
+          "example": "The area needs an accessible green space.",
+          "note": ""
+        },
+        {
+          "word": "protect local wildlife",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "bảo vệ động vật hoang dã địa phương",
+          "example": "Residents can help protect local wildlife.",
+          "note": ""
+        },
+        {
+          "word": "a breath of fresh air",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "điều mới mẻ, dễ chịu",
+          "example": "That quiet morning was a breath of fresh air after a busy week.",
+          "note": "Có nghĩa bóng về sự đổi mới dễ chịu; cũng có thể mang nghĩa đen tùy câu."
+        },
+        {
+          "word": "recharge my batteries",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "nghỉ để lấy lại năng lượng",
+          "example": "A short walk helps me recharge my batteries.",
+          "note": "Cách nói thân mật về nghỉ ngơi; không nói rằng nó chữa được bệnh."
+        }
+      ]
+    },
+    {
+      "id": "theme-7",
+      "title": "Work & teamwork",
+      "items": [
+        {
+          "word": "on my own",
+          "type": "phrase",
+          "ipa": "= without other people",
+          "vi": "tự mình",
+          "example": "I could not solve it on my own.",
+          "note": ""
+        },
+        {
+          "word": "take responsibility for",
+          "type": "phrase",
+          "ipa": "= be accountable for",
+          "vi": "chịu trách nhiệm về",
+          "example": "I took responsibility for the outline.",
+          "note": ""
+        },
+        {
+          "word": "run beyond the time limit",
+          "type": "phrase",
+          "ipa": "= take longer than allowed",
+          "vi": "vượt thời gian quy định",
+          "example": "Our rehearsal ran beyond the time limit.",
+          "note": ""
+        },
+        {
+          "word": "reach an agreement",
+          "type": "phrase",
+          "ipa": "= decide together",
+          "vi": "đạt thống nhất",
+          "example": "We reached an agreement about the main point.",
+          "note": ""
+        },
+        {
+          "word": "share responsibilities",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "chia sẻ trách nhiệm",
+          "example": "We agreed to share responsibilities fairly.",
+          "note": ""
+        },
+        {
+          "word": "meet a deadline",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "hoàn thành đúng hạn",
+          "example": "A clear outline helped us meet the deadline.",
+          "note": ""
+        },
+        {
+          "word": "resolve a disagreement",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "giải quyết bất đồng",
+          "example": "We resolved a disagreement by checking the purpose of the slide.",
+          "note": ""
+        },
+        {
+          "word": "coordinate our work",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "phối hợp công việc",
+          "example": "We used a shared document to coordinate our work.",
+          "note": ""
+        },
+        {
+          "word": "be on the same page",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "cùng hiểu hoặc thống nhất hướng làm",
+          "example": "Before writing, we checked that we were on the same page.",
+          "note": "Hợp khi kiểm tra sự thống nhất về mục tiêu hay kế hoạch."
+        },
+        {
+          "word": "pull my weight",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "làm đầy đủ phần trách nhiệm của mình",
+          "example": "I wanted to pull my weight in the group.",
+          "note": "Không phải làm nhiều hơn tất cả người khác; nghĩa là đóng góp phần hợp lý."
+        }
+      ]
+    },
+    {
+      "id": "theme-8",
+      "title": "Free time & creativity",
+      "items": [
+        {
+          "word": "give it a try",
+          "type": "phrase",
+          "ipa": "= try something unfamiliar",
+          "vi": "thử một lần",
+          "example": "I decided to give it a try.",
+          "note": ""
+        },
+        {
+          "word": "pay attention to the process",
+          "type": "phrase",
+          "ipa": "= focus on how an activity happens",
+          "vi": "chú ý quá trình",
+          "example": "I paid attention to the process.",
+          "note": ""
+        },
+        {
+          "word": "feel refreshing",
+          "type": "phrase",
+          "ipa": "= feel pleasantly different",
+          "vi": "tạo cảm giác mới mẻ",
+          "example": "Doing something by hand felt refreshing.",
+          "note": ""
+        },
+        {
+          "word": "take a risk",
+          "type": "phrase",
+          "ipa": "= try despite uncertainty",
+          "vi": "chấp nhận thử và có thể sai",
+          "example": "A hobby gives me room to take a risk.",
+          "note": ""
+        },
+        {
+          "word": "a creative outlet",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "hoạt động giúp thể hiện sáng tạo",
+          "example": "Sketching gives me a creative outlet after class.",
+          "note": ""
+        },
+        {
+          "word": "try something new",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "thử điều mới",
+          "example": "I enjoy trying something new at weekends.",
+          "note": ""
+        },
+        {
+          "word": "enjoy the process",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "tận hưởng quá trình",
+          "example": "I learned to enjoy the process instead of chasing a perfect result.",
+          "note": ""
+        },
+        {
+          "word": "a low-pressure activity",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "hoạt động ít áp lực",
+          "example": "Pottery was a low-pressure activity for me.",
+          "note": ""
+        },
+        {
+          "word": "give it a shot",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "thử làm",
+          "example": "I had never made pottery, but I decided to give it a shot.",
+          "note": "Thân mật; gần nghĩa give it a try."
+        },
+        {
+          "word": "lose track of time",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "mải làm đến quên thời gian",
+          "example": "When I sketch, I sometimes lose track of time.",
+          "note": "Dùng khi không nhận ra thời gian đã trôi, không chỉ đơn giản là làm lâu."
+        }
+      ]
+    },
+    {
+      "id": "theme-9",
+      "title": "Food & cooking",
+      "items": [
+        {
+          "word": "prepare a meal",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "chuẩn bị bữa ăn",
+          "example": "We prepared a meal together.",
+          "note": ""
+        },
+        {
+          "word": "fresh ingredients",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "nguyên liệu tươi",
+          "example": "The recipe uses fresh ingredients.",
+          "note": ""
+        },
+        {
+          "word": "adjust the seasoning",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "điều chỉnh gia vị",
+          "example": "Taste the soup before you adjust the seasoning.",
+          "note": ""
+        },
+        {
+          "word": "follow a recipe",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "làm theo công thức",
+          "example": "I followed a simple recipe.",
+          "note": ""
+        },
+        {
+          "word": "home-cooked food",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "đồ ăn nấu tại nhà",
+          "example": "I enjoy home-cooked food.",
+          "note": ""
+        },
+        {
+          "word": "share the work",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "chia sẻ công việc",
+          "example": "We shared the work in the kitchen.",
+          "note": ""
+        },
+        {
+          "word": "try a small amount",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "thử một lượng nhỏ",
+          "example": "Try a small amount before adding more sauce.",
+          "note": ""
+        },
+        {
+          "word": "suit my taste",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "hợp khẩu vị tôi",
+          "example": "I changed the sauce to suit my taste.",
+          "note": ""
+        },
+        {
+          "word": "a piece of cake",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "việc rất dễ",
+          "example": "Making the salad was a piece of cake.",
+          "note": "Nói về độ dễ của một việc; không dùng chỉ vì câu hỏi nhắc đến bánh."
+        },
+        {
+          "word": "the icing on the cake",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "điều tốt thêm vào một việc vốn đã tốt",
+          "example": "Cooking together was fun, and having no washing-up to do was the icing on the cake.",
+          "note": "Cần có lợi ích chính trước, rồi một điều tốt thêm; không đơn thuần chỉ món tráng miệng."
+        }
+      ]
+    },
+    {
+      "id": "theme-10",
+      "title": "Health & wellbeing",
+      "items": [
+        {
+          "word": "unwind after work",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "thư giãn sau công việc",
+          "example": "I unwind after work with a quiet walk.",
+          "note": ""
+        },
+        {
+          "word": "a manageable routine",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "thói quen vừa sức",
+          "example": "I chose a manageable routine.",
+          "note": ""
+        },
+        {
+          "word": "take a break from screens",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "nghỉ khỏi màn hình",
+          "example": "I take a break from screens in the evening.",
+          "note": ""
+        },
+        {
+          "word": "set a realistic goal",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "đặt mục tiêu thực tế",
+          "example": "I set a realistic goal for the week.",
+          "note": ""
+        },
+        {
+          "word": "keep it going",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "duy trì việc đó",
+          "example": "A reminder helped me keep it going.",
+          "note": ""
+        },
+        {
+          "word": "daily responsibilities",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "trách nhiệm hằng ngày",
+          "example": "A routine must fit daily responsibilities.",
+          "note": ""
+        },
+        {
+          "word": "a calmer evening",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "buổi tối bình tâm hơn",
+          "example": "Reading gives me a calmer evening.",
+          "note": ""
+        },
+        {
+          "word": "practical support",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "hỗ trợ thực tế",
+          "example": "Some people need practical support.",
+          "note": ""
+        },
+        {
+          "word": "recharge my batteries",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "nghỉ để lấy lại năng lượng",
+          "example": "A quiet afternoon helps me recharge my batteries.",
+          "note": "Cách nói hình ảnh về nghỉ ngơi; không mô tả tác dụng điều trị."
+        },
+        {
+          "word": "feel under the weather",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "cảm thấy không khỏe",
+          "example": "I stayed at home because I felt under the weather.",
+          "note": "Dùng cho cảm giác không khỏe khá chung; không phải thuật ngữ chẩn đoán bệnh."
+        }
+      ]
+    },
+    {
+      "id": "theme-11",
+      "title": "Sport & exercise",
+      "items": [
+        {
+          "word": "basic footwork",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "cách di chuyển chân cơ bản",
+          "example": "I want to learn basic footwork.",
+          "note": ""
+        },
+        {
+          "word": "a friendly match",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "trận giao hữu",
+          "example": "We played a friendly match.",
+          "note": ""
+        },
+        {
+          "word": "join in",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "tham gia cùng",
+          "example": "Everyone was encouraged to join in.",
+          "note": ""
+        },
+        {
+          "word": "at my own pace",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "theo tốc độ của tôi",
+          "example": "I prefer to learn at my own pace.",
+          "note": ""
+        },
+        {
+          "word": "build stamina",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "tăng sức bền",
+          "example": "Regular training can help players build stamina.",
+          "note": ""
+        },
+        {
+          "word": "change partners",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "đổi bạn tập",
+          "example": "We changed partners during the session.",
+          "note": ""
+        },
+        {
+          "word": "suitable equipment",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "dụng cụ phù hợp",
+          "example": "Beginners need suitable equipment.",
+          "note": ""
+        },
+        {
+          "word": "notice small improvements",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "nhận ra tiến bộ nhỏ",
+          "example": "Our coach noticed small improvements.",
+          "note": ""
+        },
+        {
+          "word": "get the ball rolling",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "khởi động một quá trình",
+          "example": "A short warm-up got the ball rolling at our first meeting.",
+          "note": "Có thể dùng ngoài thể thao; chỉ việc bắt đầu hoạt động, không nhất thiết có quả bóng."
+        },
+        {
+          "word": "a level playing field",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "điều kiện cạnh tranh công bằng",
+          "example": "Affordable equipment can help create a level playing field.",
+          "note": "Nói về cơ hội/điều kiện công bằng, không đơn thuần mặt sân bằng phẳng."
+        }
+      ]
+    },
+    {
+      "id": "theme-12",
+      "title": "Books & reading",
+      "items": [
+        {
+          "word": "a collection of short stories",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "tập truyện ngắn",
+          "example": "I borrowed a collection of short stories.",
+          "note": ""
+        },
+        {
+          "word": "follow the plot",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "theo dõi cốt truyện",
+          "example": "The familiar setting helped me follow the plot.",
+          "note": ""
+        },
+        {
+          "word": "a believable character",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "nhân vật có tính thuyết phục",
+          "example": "A believable character can still make surprising choices.",
+          "note": ""
+        },
+        {
+          "word": "borrow from a library",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "mượn từ thư viện",
+          "example": "I borrow books from a library.",
+          "note": ""
+        },
+        {
+          "word": "set aside time",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "dành riêng thời gian",
+          "example": "I set aside time to read.",
+          "note": ""
+        },
+        {
+          "word": "a clear stopping point",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "điểm dừng rõ ràng",
+          "example": "Each chapter gives me a clear stopping point.",
+          "note": ""
+        },
+        {
+          "word": "hold my attention",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "giữ sự chú ý của tôi",
+          "example": "The opening held my attention.",
+          "note": ""
+        },
+        {
+          "word": "recommend it to a friend",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "giới thiệu nó cho bạn",
+          "example": "I would recommend it to a friend.",
+          "note": ""
+        },
+        {
+          "word": "a page-turner",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "sách cuốn hút khiến muốn đọc tiếp",
+          "example": "The mystery was a real page-turner.",
+          "note": "Dùng khi cuốn sách thực sự khiến muốn đọc tiếp; không đồng nghĩa mọi cuốn sách hay."
+        },
+        {
+          "word": "read between the lines",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "hiểu hàm ý không được nói thẳng",
+          "example": "You need to read between the lines to understand her reply.",
+          "note": "Chỉ suy ra hàm ý từ ngữ cảnh, không phải đọc một dòng rồi bỏ một dòng."
+        }
+      ]
+    },
+    {
+      "id": "theme-13",
+      "title": "Films & entertainment",
+      "items": [
+        {
+          "word": "the main character",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "nhân vật chính",
+          "example": "I understood the main character’s decision.",
+          "note": ""
+        },
+        {
+          "word": "a memorable scene",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "cảnh đáng nhớ",
+          "example": "One memorable scene changed my view.",
+          "note": ""
+        },
+        {
+          "word": "interpret the ending",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "hiểu đoạn kết theo một cách",
+          "example": "We interpreted the ending differently.",
+          "note": ""
+        },
+        {
+          "word": "spark a conversation",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "khơi lên cuộc trò chuyện",
+          "example": "The film sparked a conversation.",
+          "note": ""
+        },
+        {
+          "word": "a convincing performance",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "diễn xuất thuyết phục",
+          "example": "The lead actor gave a convincing performance.",
+          "note": ""
+        },
+        {
+          "word": "watch with subtitles",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "xem cùng phụ đề",
+          "example": "I sometimes watch with subtitles.",
+          "note": ""
+        },
+        {
+          "word": "see it from another angle",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "nhìn từ góc khác",
+          "example": "My friend helped me see it from another angle.",
+          "note": ""
+        },
+        {
+          "word": "hold different views",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "có quan điểm khác nhau",
+          "example": "We held different views about the ending.",
+          "note": ""
+        },
+        {
+          "word": "keep me on the edge of my seat",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "khiến tôi hồi hộp theo dõi",
+          "example": "The final scene kept me on the edge of my seat.",
+          "note": "Hợp với hồi hộp/căng thẳng, không phải chỉ thích một phim yên bình."
+        },
+        {
+          "word": "steal the show",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "nổi bật hơn những người/phần còn lại",
+          "example": "A supporting actor stole the show.",
+          "note": "Nói về phần trình diễn đặc biệt nổi bật; không phải hành vi trộm cắp."
+        }
+      ]
+    },
+    {
+      "id": "theme-14",
+      "title": "Music & live events",
+      "items": [
+        {
+          "word": "a live performance",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "buổi biểu diễn trực tiếp",
+          "example": "We enjoyed a live performance.",
+          "note": ""
+        },
+        {
+          "word": "clap along",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "vỗ tay theo nhạc",
+          "example": "The audience clapped along.",
+          "note": ""
+        },
+        {
+          "word": "make eye contact",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "giao tiếp bằng mắt",
+          "example": "The singer made eye contact with the audience.",
+          "note": ""
+        },
+        {
+          "word": "a familiar song",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "bài hát quen thuộc",
+          "example": "They played a familiar song.",
+          "note": ""
+        },
+        {
+          "word": "set the mood",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "tạo không khí",
+          "example": "The opening song set the mood.",
+          "note": ""
+        },
+        {
+          "word": "background music",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "nhạc nền",
+          "example": "I prefer soft background music.",
+          "note": ""
+        },
+        {
+          "word": "a supportive audience",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "khán giả biết ủng hộ",
+          "example": "A supportive audience helped her relax.",
+          "note": ""
+        },
+        {
+          "word": "change the pace",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "thay đổi nhịp độ",
+          "example": "The band changed the pace.",
+          "note": ""
+        },
+        {
+          "word": "music to my ears",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "tin/điều nghe rất vui lòng",
+          "example": "Hearing that the tickets were free was music to my ears.",
+          "note": "Dùng cho điều nghe thấy khiến vui lòng, không chỉ mô tả âm nhạc hay."
+        },
+        {
+          "word": "strike a chord",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "gợi đồng cảm hoặc cảm xúc",
+          "example": "The song’s message struck a chord with me.",
+          "note": "Có thể nói về lời nhắn/thông điệp gợi cảm xúc, không bắt buộc chơi hợp âm."
+        }
+      ]
+    },
+    {
+      "id": "theme-15",
+      "title": "Family & generations",
+      "items": [
+        {
+          "word": "an older relative",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "người thân lớn tuổi",
+          "example": "I learned this from an older relative.",
+          "note": ""
+        },
+        {
+          "word": "pass on knowledge",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "truyền lại kiến thức",
+          "example": "Families can pass on knowledge through shared tasks.",
+          "note": ""
+        },
+        {
+          "word": "spend time together",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "dành thời gian cùng nhau",
+          "example": "We spend time together at breakfast.",
+          "note": ""
+        },
+        {
+          "word": "a patient explanation",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "lời giải thích kiên nhẫn",
+          "example": "Her patient explanation helped me understand.",
+          "note": ""
+        },
+        {
+          "word": "a shared responsibility",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "trách nhiệm chung",
+          "example": "Looking after the plants became a shared responsibility.",
+          "note": ""
+        },
+        {
+          "word": "learn from experience",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "học từ trải nghiệm",
+          "example": "We can learn from experience.",
+          "note": ""
+        },
+        {
+          "word": "a different generation",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "thế hệ khác",
+          "example": "My cousin belongs to a different generation.",
+          "note": ""
+        },
+        {
+          "word": "listen without judging",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "lắng nghe không phán xét",
+          "example": "It helps to listen without judging.",
+          "note": ""
+        },
+        {
+          "word": "run in the family",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "có đặc điểm phổ biến trong gia đình",
+          "example": "An interest in music seems to run in the family.",
+          "note": "Dùng cho đặc điểm/sở thích lặp ở nhiều người; không tự chứng minh nguyên nhân di truyền."
+        },
+        {
+          "word": "see eye to eye",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "đồng quan điểm",
+          "example": "We do not always see eye to eye about technology.",
+          "note": "Thường dùng với on/about một vấn đề; bất đồng không có nghĩa quan hệ xấu."
+        }
+      ]
+    },
+    {
+      "id": "theme-16",
+      "title": "Friends & communication",
+      "items": [
+        {
+          "word": "keep in touch",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "giữ liên lạc",
+          "example": "We keep in touch through voice messages.",
+          "note": ""
+        },
+        {
+          "word": "make an assumption",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "đưa ra giả định",
+          "example": "I made an assumption without asking.",
+          "note": ""
+        },
+        {
+          "word": "give someone time",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "cho ai thời gian",
+          "example": "Give people time to organise their thoughts.",
+          "note": ""
+        },
+        {
+          "word": "clear up a misunderstanding",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "làm rõ hiểu lầm",
+          "example": "A conversation cleared up the misunderstanding.",
+          "note": ""
+        },
+        {
+          "word": "ask a follow-up question",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "hỏi câu tiếp nối",
+          "example": "She asked a follow-up question.",
+          "note": ""
+        },
+        {
+          "word": "take a point seriously",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "coi trọng một ý kiến",
+          "example": "Good listeners take your point seriously.",
+          "note": ""
+        },
+        {
+          "word": "share an outline in advance",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "chia sẻ dàn ý trước",
+          "example": "We shared an outline in advance.",
+          "note": ""
+        },
+        {
+          "word": "feel heard",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "cảm thấy được lắng nghe",
+          "example": "A thoughtful reply helped me feel heard.",
+          "note": ""
+        },
+        {
+          "word": "break the ice",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "làm bớt ngượng lúc đầu",
+          "example": "A simple question helped break the ice.",
+          "note": "Dùng ở giai đoạn đầu tương tác; không đồng nghĩa giải quyết mọi bất đồng."
+        },
+        {
+          "word": "have a heart-to-heart",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "có cuộc trò chuyện chân thành, riêng tư",
+          "example": "We had a heart-to-heart about our worries.",
+          "note": "Hợp với trao đổi cảm xúc riêng tư; không dùng cho mọi cuộc trò chuyện xã giao."
+        }
+      ]
+    },
+    {
+      "id": "theme-17",
+      "title": "Shopping & money",
+      "items": [
+        {
+          "word": "within my budget",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "trong ngân sách của tôi",
+          "example": "I compared bags within my budget.",
+          "note": ""
+        },
+        {
+          "word": "compare a few options",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "so sánh vài lựa chọn",
+          "example": "I compare a few options before buying.",
+          "note": ""
+        },
+        {
+          "word": "value for money",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "giá trị tương xứng số tiền",
+          "example": "Durability matters when judging value for money.",
+          "note": ""
+        },
+        {
+          "word": "an impulse purchase",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "món mua tùy hứng",
+          "example": "Waiting a day can prevent an impulse purchase.",
+          "note": ""
+        },
+        {
+          "word": "meet my needs",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "đáp ứng nhu cầu tôi",
+          "example": "The simpler bag met my needs.",
+          "note": ""
+        },
+        {
+          "word": "a temporary discount",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "giảm giá tạm thời",
+          "example": "A temporary discount can create urgency.",
+          "note": ""
+        },
+        {
+          "word": "read customer reviews",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "đọc đánh giá khách hàng",
+          "example": "I read customer reviews carefully.",
+          "note": ""
+        },
+        {
+          "word": "everyday use",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "việc sử dụng hằng ngày",
+          "example": "The bag is comfortable for everyday use.",
+          "note": ""
+        },
+        {
+          "word": "cost an arm and a leg",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "rất đắt",
+          "example": "The designer version costs an arm and a leg.",
+          "note": "Cách nói thân mật, nhấn giá rất cao; không gắn cho mọi món hơi đắt."
+        },
+        {
+          "word": "tighten my belt",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "giảm chi tiêu",
+          "example": "I had to tighten my belt after moving.",
+          "note": "Chỉ việc tiết kiệm vì cần hạn chế chi tiêu, không phải thao tác thắt lưng."
+        }
+      ]
+    },
+    {
+      "id": "theme-18",
+      "title": "Clothes & personal style",
+      "items": [
+        {
+          "word": "a comfortable fit",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "độ vừa vặn thoải mái",
+          "example": "These shoes have a comfortable fit.",
+          "note": ""
+        },
+        {
+          "word": "light fabrics",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "vải nhẹ",
+          "example": "I prefer light fabrics in warm weather.",
+          "note": ""
+        },
+        {
+          "word": "dress for the occasion",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "mặc phù hợp dịp",
+          "example": "I try to dress for the occasion.",
+          "note": ""
+        },
+        {
+          "word": "keep my hands free",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "giữ hai tay rảnh",
+          "example": "Large pockets help me keep my hands free.",
+          "note": ""
+        },
+        {
+          "word": "sew on a button",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "khâu cúc áo",
+          "example": "I learned to sew on a button.",
+          "note": ""
+        },
+        {
+          "word": "wear it regularly",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "mặc thường xuyên",
+          "example": "I still wear it regularly.",
+          "note": ""
+        },
+        {
+          "word": "replace a worn item",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "thay món đã cũ mòn",
+          "example": "I replace a worn item when repair is impractical.",
+          "note": ""
+        },
+        {
+          "word": "a practical choice",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "lựa chọn thực tế",
+          "example": "The jacket was a practical choice.",
+          "note": ""
+        },
+        {
+          "word": "fit like a glove",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "vừa khít, rất vừa",
+          "example": "The jacket fits like a glove.",
+          "note": "Dùng cho đồ rất vừa; với đồ rộng thoải mái có thể không phù hợp."
+        },
+        {
+          "word": "dress to the nines",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "ăn mặc rất diện",
+          "example": "Some guests were dressed to the nines.",
+          "note": "Nói về ăn mặc cầu kỳ/lộng lẫy, không phải mọi trang phục lịch sự."
+        }
+      ]
+    },
+    {
+      "id": "theme-19",
+      "title": "Gifts & celebrations",
+      "items": [
+        {
+          "word": "a thoughtful gift",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "món quà được chọn chu đáo",
+          "example": "A thoughtful gift reflects the receiver’s interests.",
+          "note": ""
+        },
+        {
+          "word": "a personal message",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "lời nhắn riêng",
+          "example": "I included a personal message.",
+          "note": ""
+        },
+        {
+          "word": "pay attention to someone’s interests",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "chú ý sở thích của ai",
+          "example": "I pay attention to my friend’s interests.",
+          "note": ""
+        },
+        {
+          "word": "a modest budget",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "ngân sách vừa phải",
+          "example": "I chose the gift on a modest budget.",
+          "note": ""
+        },
+        {
+          "word": "mark an occasion",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "đánh dấu một dịp",
+          "example": "A card can mark an occasion.",
+          "note": ""
+        },
+        {
+          "word": "choose with care",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "chọn cẩn thận",
+          "example": "The present was chosen with care.",
+          "note": ""
+        },
+        {
+          "word": "appreciate the thought",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "trân trọng sự quan tâm",
+          "example": "She appreciated the thought behind it.",
+          "note": ""
+        },
+        {
+          "word": "put it to use",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "đưa vào sử dụng",
+          "example": "She put the notebook to use immediately.",
+          "note": ""
+        },
+        {
+          "word": "it is the thought that counts",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "sự quan tâm mới là điều đáng quý",
+          "example": "The gift was simple, but it is the thought that counts.",
+          "note": "Hợp khi nhấn sự quan tâm; vẫn cần xét món quà có phù hợp, không dùng để gạt cảm xúc người nhận."
+        },
+        {
+          "word": "make someone’s day",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "khiến ai rất vui trong ngày",
+          "example": "Her handwritten card made my day.",
+          "note": "Dùng cho việc nhỏ mang lại niềm vui đáng kể; không có nghĩa giải quyết mọi vấn đề."
+        }
+      ]
+    },
+    {
+      "id": "theme-20",
+      "title": "Festivals & traditions",
+      "items": [
+        {
+          "word": "a family gathering",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "buổi tụ họp gia đình",
+          "example": "We organised a family gathering.",
+          "note": ""
+        },
+        {
+          "word": "take a small role",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "đảm nhận một phần nhỏ",
+          "example": "Everyone took a small role.",
+          "note": ""
+        },
+        {
+          "word": "pass on a tradition",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "truyền lại truyền thống",
+          "example": "Families pass on a tradition by taking part together.",
+          "note": ""
+        },
+        {
+          "word": "bring people together",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "kết nối mọi người",
+          "example": "A shared meal brings people together.",
+          "note": ""
+        },
+        {
+          "word": "make arrangements",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "sắp xếp",
+          "example": "We made arrangements for the visitors.",
+          "note": ""
+        },
+        {
+          "word": "adapt to changing circumstances",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "thích nghi hoàn cảnh thay đổi",
+          "example": "Traditions can adapt to changing circumstances.",
+          "note": ""
+        },
+        {
+          "word": "a sense of belonging",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "cảm giác thuộc về",
+          "example": "The gathering gave me a sense of belonging.",
+          "note": ""
+        },
+        {
+          "word": "keep something meaningful",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "giữ điều gì có ý nghĩa",
+          "example": "Participation helps keep a tradition meaningful.",
+          "note": ""
+        },
+        {
+          "word": "keep a tradition alive",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "duy trì sức sống truyền thống",
+          "example": "Shared activities help keep the tradition alive.",
+          "note": "Nói về tiếp tục thực hành/truyền lại, không chỉ cất giữ đồ vật liên quan."
+        },
+        {
+          "word": "the more, the merrier",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "càng đông càng vui",
+          "example": "For our informal picnic, the more, the merrier.",
+          "note": "Chỉ dùng khi thực sự hoan nghênh thêm người; không hợp nơi giới hạn chỗ hoặc cần riêng tư."
+        }
+      ]
+    },
+    {
+      "id": "theme-21",
+      "title": "News & media",
+      "items": [
+        {
+          "word": "check the source",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "kiểm tra nguồn",
+          "example": "I check the source before sharing.",
+          "note": ""
+        },
+        {
+          "word": "a recent announcement",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "thông báo gần đây",
+          "example": "I looked for a recent announcement.",
+          "note": ""
+        },
+        {
+          "word": "out-of-date information",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "thông tin đã cũ",
+          "example": "The post contained out-of-date information.",
+          "note": ""
+        },
+        {
+          "word": "the original context",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "ngữ cảnh ban đầu",
+          "example": "The picture had lost its original context.",
+          "note": ""
+        },
+        {
+          "word": "forward a message",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "chuyển tiếp tin nhắn",
+          "example": "I paused before forwarding the message.",
+          "note": ""
+        },
+        {
+          "word": "verify the details",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "xác minh chi tiết",
+          "example": "We verified the details with the organiser.",
+          "note": ""
+        },
+        {
+          "word": "a misleading headline",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "tiêu đề gây hiểu sai",
+          "example": "A misleading headline can hide important qualifications.",
+          "note": ""
+        },
+        {
+          "word": "a reliable source",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "nguồn đáng tin",
+          "example": "I compared the claim with a reliable source.",
+          "note": ""
+        },
+        {
+          "word": "take something with a pinch of salt",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "chưa tin hoàn toàn, cần xem xét",
+          "example": "I took the anonymous claim with a pinch of salt.",
+          "note": "Chỉ thái độ thận trọng; sau đó vẫn cần kiểm tra chứ không bác bỏ mọi thông tin."
+        },
+        {
+          "word": "spread like wildfire",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "lan truyền rất nhanh",
+          "example": "The rumour spread like wildfire.",
+          "note": "Nhấn tốc độ lan truyền, không chứng minh tin đó đúng hoặc sai."
+        }
+      ]
+    },
+    {
+      "id": "theme-22",
+      "title": "Animals & care",
+      "items": [
+        {
+          "word": "look after a pet",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "chăm sóc thú nuôi",
+          "example": "I helped look after a pet.",
+          "note": ""
+        },
+        {
+          "word": "a regular commitment",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "trách nhiệm cần duy trì đều",
+          "example": "Pet care is a regular commitment.",
+          "note": ""
+        },
+        {
+          "word": "follow clear instructions",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "làm theo hướng dẫn rõ",
+          "example": "I followed clear instructions from the owner.",
+          "note": ""
+        },
+        {
+          "word": "build trust gradually",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "tạo lòng tin dần dần",
+          "example": "We built trust gradually.",
+          "note": ""
+        },
+        {
+          "word": "suitable living space",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "không gian sống phù hợp",
+          "example": "People should consider suitable living space.",
+          "note": ""
+        },
+        {
+          "word": "consistent care",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "chăm sóc nhất quán",
+          "example": "Animals need consistent care.",
+          "note": ""
+        },
+        {
+          "word": "make a realistic plan",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "lập kế hoạch thực tế",
+          "example": "Make a realistic plan before getting a pet.",
+          "note": ""
+        },
+        {
+          "word": "respect an animal’s space",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "tôn trọng không gian của con vật",
+          "example": "I tried to respect the animal’s space.",
+          "note": ""
+        },
+        {
+          "word": "a soft spot for",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "có cảm tình đặc biệt với",
+          "example": "I have a soft spot for older cats.",
+          "note": "Có thể dùng với người/động vật/đồ vật mình đặc biệt yêu mến, không đồng nghĩa chuyên môn chăm sóc."
+        },
+        {
+          "word": "a busy bee",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "người rất bận rộn, năng nổ",
+          "example": "My aunt is a busy bee at the community centre.",
+          "note": "Thường chỉ người năng nổ; không dùng như thuật ngữ mô tả loài ong."
+        }
+      ]
+    },
+    {
+      "id": "theme-23",
+      "title": "Environment & recycling",
+      "items": [
+        {
+          "word": "reduce waste",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "giảm rác thải",
+          "example": "Repairing useful objects can reduce waste.",
+          "note": ""
+        },
+        {
+          "word": "reuse an item",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "dùng lại một món đồ",
+          "example": "I reused an item I already owned.",
+          "note": ""
+        },
+        {
+          "word": "repair rather than replace",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "sửa thay vì thay mới",
+          "example": "I try to repair rather than replace useful things.",
+          "note": ""
+        },
+        {
+          "word": "make it convenient",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "làm cho thuận tiện",
+          "example": "Keeping a bag near the door makes it convenient.",
+          "note": ""
+        },
+        {
+          "word": "local facilities",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "cơ sở/dịch vụ địa phương",
+          "example": "The scheme should match local facilities.",
+          "note": ""
+        },
+        {
+          "word": "a practical alternative",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "phương án thay thế thực tế",
+          "example": "A repair service can offer a practical alternative.",
+          "note": ""
+        },
+        {
+          "word": "keep things in use",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "tiếp tục sử dụng đồ vật",
+          "example": "Exchanges help keep things in use.",
+          "note": ""
+        },
+        {
+          "word": "clear instructions",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "hướng dẫn rõ ràng",
+          "example": "Residents need clear instructions.",
+          "note": ""
+        },
+        {
+          "word": "do my bit",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "góp phần nhỏ của mình",
+          "example": "I try to do my bit by reusing useful items.",
+          "note": "Nhấn đóng góp nhỏ, không khẳng định cá nhân tự giải quyết được vấn đề chung."
+        },
+        {
+          "word": "a drop in the ocean",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "phần rất nhỏ so với nhu cầu",
+          "example": "One collection event may be a drop in the ocean without wider support.",
+          "note": "Dùng để so quy mô nhỏ với vấn đề lớn; không nhất thiết phủ nhận mọi giá trị của hành động."
+        }
+      ]
+    },
+    {
+      "id": "theme-24",
+      "title": "Schools & education",
+      "items": [
+        {
+          "word": "explain in my own words",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "giải thích bằng lời của tôi",
+          "example": "I explained the idea in my own words.",
+          "note": ""
+        },
+        {
+          "word": "constructive feedback",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "phản hồi giúp cải thiện",
+          "example": "Constructive feedback gives me a next step.",
+          "note": ""
+        },
+        {
+          "word": "revise an explanation",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "sửa lại lời giải thích",
+          "example": "I revised my explanation after a question.",
+          "note": ""
+        },
+        {
+          "word": "apply an idea independently",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "tự áp dụng một ý",
+          "example": "A new task helps me apply the idea independently.",
+          "note": ""
+        },
+        {
+          "word": "a clear main point",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "ý chính rõ ràng",
+          "example": "The explanation needs a clear main point.",
+          "note": ""
+        },
+        {
+          "word": "supporting details",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "chi tiết hỗ trợ",
+          "example": "I chose supporting details carefully.",
+          "note": ""
+        },
+        {
+          "word": "compare two approaches",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "so sánh hai cách làm",
+          "example": "We compared two approaches in pairs.",
+          "note": ""
+        },
+        {
+          "word": "reflect on an attempt",
+          "type": "phrase",
+          "ipa": "Cụm từ theo chủ đề",
+          "vi": "nhìn lại một lần thực hiện",
+          "example": "I reflected on my first attempt.",
+          "note": ""
+        },
+        {
+          "word": "a light-bulb moment",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "khoảnh khắc chợt hiểu ra",
+          "example": "Comparing the two answers gave me a light-bulb moment.",
+          "note": "Dùng cho lúc ý trở nên rõ đột ngột; cần kể điều gì đã được hiểu, không chỉ gắn vào mọi bài học."
+        },
+        {
+          "word": "learn by trial and error",
+          "type": "idiom",
+          "ipa": "Idiomatic expression",
+          "vi": "học bằng thử và điều chỉnh qua lỗi",
+          "example": "We learned by trial and error while revising the explanation.",
+          "note": "Chỉ quá trình thử, nhận lỗi và chỉnh; không có nghĩa làm ngẫu nhiên mà không phản hồi."
+        }
+      ]
+    }
+  ]
+}

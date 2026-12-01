@@ -1,5 +1,5 @@
 import {COURSES} from './courses.js';
-const PORTAL_LINKS=[{url:'/#podcast-lab',short:'30 bài nghe'},{url:'/#grammar',short:'Grammar'},{url:'/#ideas',short:'Ý & dàn ý'},{url:'/#translation',short:'Dịch Anh–Việt'},{url:'/#sentence-clinic',short:'Chữa câu'},{url:'/#plan',short:'Kế hoạch'},{url:'/#mindset',short:'Mindset'},{url:'/#vocabulary',short:'Ôn từ'},{url:'/#typing',short:'Gõ Writing'},{url:'/#exam',short:'Phòng thi'}];
+const PORTAL_LINKS=[{url:'/#podcast-lab/videos/all',short:'90 video'},{url:'/#speaking-vocabulary',short:'Từ Speaking'},{url:'/#grammar',short:'Grammar'},{url:'/#ideas',short:'Ý & dàn ý'},{url:'/#translation',short:'Dịch Anh–Việt'},{url:'/#sentence-clinic',short:'Chữa câu'},{url:'/#plan',short:'Kế hoạch'},{url:'/#mindset',short:'Mindset'},{url:'/#vocabulary',short:'Ôn từ'},{url:'/#typing',short:'Gõ Writing'},{url:'/#exam',short:'Phòng thi'}];
 export function currentRoom(path,hash){if(path.startsWith('/speaking/'))return hash==='#podcasts'?'podcast':hash==='#sources'?'sources':'speaking';return COURSES.find(c=>new URL(c.url,'https://learning.example').pathname===path)?.id||null;}
 class Campus extends HTMLElement{
  connectedCallback(){

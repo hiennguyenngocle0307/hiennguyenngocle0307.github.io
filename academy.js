@@ -22,7 +22,7 @@ function init(){
   ['writing','Writing','Viết từng ý & hiểu cách sửa','/writing/','pen'],
   ['speaking','Speaking','Nghĩ rõ, nói bằng ý của em','/speaking/#topics','mic'],
   ['vocabulary','Từ vựng & trí nhớ','Đoán nghĩa, chơi và nhớ lại','/#vocabulary','spark'],
-  ['podcast','Podcast B2–C2','30 bài · script, shadowing & nói','/#podcast-lab','wave']
+  ['podcast','Podcast B2–C2','90 video · nghe chậm, shadowing & nói','/#podcast-lab/videos/all','wave'],['speakwords','Từ vựng Speaking','Idioms, phrasal verbs & tình huống','/#speaking-vocabulary/idioms','spark']
  ];
  const glyphs={book:'▤',headphones:'♫',pen:'✎',mic:'◉',spark:'Aa',wave:'≋'};
  function openWelcome(){
