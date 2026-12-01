@@ -1,0 +1,22 @@
+{
+  "book": 18,
+  "source": "ZIM Cambridge 18 writing solution guide in the local study folder. Task 1 visual extracts are cropped to exclude the guide's private footer. Prompt transcription normalizes obvious source typos.",
+  "tests": [
+    {"test":1,"writing":[
+      {"task":1,"title":"Urban population in four Asian countries","prompt":"The graph gives information about the percentage of the population in four Asian countries living in cities from 1970 to 2020, with predictions for 2030 and 2040. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.","image":"/exam-media/cam18-writing-task1-page-146.png","minutes":20,"minWords":150,"sourcePage":146},
+      {"task":2,"title":"The purpose of science","prompt":"The most important aim of science should be to improve people's lives. To what extent do you agree or disagree with this statement? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.","minutes":40,"minWords":250,"sourcePage":152}],
+     "speaking":null},
+    {"test":2,"writing":[
+      {"task":1,"title":"US households by annual income","prompt":"The chart shows the number of households in the US by their annual income in 2007, 2011 and 2015. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.","image":"/exam-media/cam18-writing-task1-page-162.png","minutes":20,"minWords":150,"sourcePage":162},
+      {"task":2,"title":"University students and additional subjects","prompt":"Some university students want to learn about other subjects in addition to their main subjects. Others believe it is more important to give all their time and attention to studying for a qualification. Discuss both these views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.","minutes":40,"minWords":250,"sourcePage":168}],
+     "speaking":null},
+    {"test":3,"writing":[
+      {"task":1,"title":"A public library then and now","prompt":"The diagram shows the floor plan of a public library 20 years ago and how it looks now. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.","image":"/exam-media/cam18-writing-task1-page-177.png","minutes":20,"minWords":150,"sourcePage":177},
+      {"task":2,"title":"Rural population moving to cities","prompt":"In many countries around the world, rural people are moving to cities, so the population in the countryside is decreasing. Do you think this is a positive or a negative development? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.","minutes":40,"minWords":250,"sourcePage":184}],
+     "speaking":null},
+    {"test":4,"writing":[
+      {"task":1,"title":"Monthly changes in metal prices in 2014","prompt":"The graph shows the average monthly change in the prices of three metals during 2014. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.","image":"/exam-media/cam18-writing-task1-page-193.png","minutes":20,"minWords":150,"sourcePage":193},
+      {"task":2,"title":"An ageing population","prompt":"In many countries, people are now living longer than ever before. Some people say an ageing population creates problems for governments. Other people think there are benefits if society has more elderly people. To what extent do the advantages of having an ageing population outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.","minutes":40,"minWords":250,"sourcePage":198}],
+     "speaking":null}
+  ]
+}
