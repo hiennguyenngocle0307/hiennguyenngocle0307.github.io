@@ -4,8 +4,12 @@ A self-contained, mobile-friendly IELTS role-play game built for GitHub Pages.
 
 ## Included in this first playable version
 
+- Start without an account; enter a character name and play immediately.
+- Walk around each city with WASD, arrow keys, or on-screen controls; approach and talk to NPCs.
 - Six city locations with Reading, Listening (script-based), Speaking, and vocabulary missions.
 - Four role-play choices: first-year student, café worker, fashion stylist, and city guide.
+- A 31-task fashion founder story, from idea and budgeting through opening, customer service, staffing, and work-life decisions.
+- Harbor City unlocks after the fashion story, with 20 new everyday and community situations; roles can be changed at any time.
 - Unlimited retries with a hint/explanation after incorrect answers.
 - In-game coins and XP, a clothing/accessory shop, a personal home, and a boutique goal.
 - Local progress saving in the browser.
