@@ -4,6 +4,10 @@
 
 Listening, Reading, Writing, Speaking, Podcast, lịch học, Mindset và trò ôn từ đều mở từ một trang chủ. Không cần đăng nhập.
 
-Đây là bản website đã dựng để GitHub Pages phục vụ từ nhánh `main`, thư mục `/ (root)`. File `.nojekyll` giữ nguyên các tài nguyên tĩnh. Mã nguồn chỉnh sửa đầy đủ được cô Hiền quản lý trong kho riêng `ms-hien-learning`; bản phát hành được chuẩn bị bằng `scripts/prepare_pages.py` trong kho đó.
+## Phòng Thi Ảo · Cambridge 18–21
 
-Audio được phát qua dịch vụ audio công khai hiện có; học liệu và các công cụ có ghi nguồn trong từng bài. Dữ liệu cá nhân và bài làm lưu trên trình duyệt người học, không lưu trong kho này.
+Chọn Cambridge 18–21 và Test 1–4 từ màn hình Phòng Thi Ảo. Cambridge 19–21 có 12 bộ Reading full test; Cambridge 18 hiện là học trích đoạn có hướng dẫn. Cambridge 20 Test 1 có câu hỏi Listening đầy đủ trong phòng thi; thư viện audio/dictation có đủ Cambridge 18–21. Cambridge 21 Writing và Speaking đã tích hợp đủ bốn Tests, gồm hình Task 1, đề Writing Task 2, câu hỏi Speaking ba phần, đồng hồ và lưu nháp. Writing/Speaking Cambridge 18–20 và các bài Listening khác chưa được nhập thành đề thi đầy đủ.
+
+Phản hồi tự động trong phòng thi là công cụ tự luyện, không phải điểm IELTS chính thức. Bài làm và tiến độ lưu trong trình duyệt của sinh viên.
+
+Đây là bản website được phục vụ từ nhánh `main`, thư mục gốc. Audio phát qua dịch vụ công khai hiện có; nguồn học liệu được ghi ở từng bài.
