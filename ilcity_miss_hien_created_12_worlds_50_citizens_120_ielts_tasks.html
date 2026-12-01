@@ -1,0 +1,2190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>ILCity · Miss Hien Created — 12 Worlds · 50 Citizens · 120 IELTS Tasks</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; user-select: none; -webkit-user-select: none; }
+    input, textarea { user-select: text; -webkit-user-select: text; }
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; font-family: 'Inter', system-ui, sans-serif; background: #87d8ff; }
+    .font-game { font-family: 'Fredoka', 'Inter', sans-serif; }
+    #game-canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+    .glass {
+      background: rgba(255, 255, 255, 0.90);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border: 1.5px solid rgba(255, 255, 255, 0.96);
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.13);
+    }
+    .btn-pop { transition: transform 0.12s ease, background-color 0.15s ease; }
+    .btn-pop:active { transform: scale(0.95); }
+    .npc-bubble {
+      position: fixed; pointer-events: auto; cursor: pointer;
+      transform: translate(-50%, -100%);
+      background: rgba(255,255,255,0.97); color: #1e293b;
+      border: 2px solid #38bdf8; border-radius: 14px;
+      padding: 6px 11px; font-size: 11px; font-weight: 700;
+      box-shadow: 0 6px 18px rgba(15,23,42,0.16);
+      max-width: 230px; text-align: center; z-index: 15;
+    }
+    .npc-bubble.citizen { border-color: #f472b6; background: rgba(255,246,251,0.97); }
+    .npc-bubble::after {
+      content: ''; position: absolute; bottom: -7px; left: 50%; transform: translateX(-50%);
+      border-width: 7px 6px 0 6px; border-style: solid;
+      border-color: #38bdf8 transparent transparent transparent;
+    }
+    .npc-bubble.citizen::after { border-color: #f472b6 transparent transparent transparent; }
+    .place-pin {
+      position: fixed; pointer-events: auto; cursor: pointer;
+      transform: translate(-50%, -100%);
+      background: rgba(15,23,42,0.82); color: #fff;
+      border: 1.5px solid rgba(255,255,255,0.55); border-radius: 999px;
+      padding: 3px 10px; font-size: 11px; font-weight: 700;
+      white-space: nowrap; z-index: 11;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .place-pin.main-pin { background: linear-gradient(135deg,#f59e0b,#ea580c); border-color: #fef08a; }
+    .custom-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+    .custom-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; }
+    @keyframes pulseRing { 0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.5); } 70% { box-shadow: 0 0 0 12px rgba(245, 158, 11, 0); } 100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); } }
+    .pulse-ring { animation: pulseRing 1.8s infinite; }
+    @keyframes recPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .rec-dot { animation: recPulse 0.9s infinite; }
+  </style>
+</head>
+<body class="overflow-hidden">
+  <!-- 3D World Canvas -->
+  <canvas id="game-canvas"></canvas>
+
+  <!-- Minimal Clean 3D Overlays -->
+  <div id="world-overlays" class="fixed inset-0 pointer-events-none z-10 overflow-hidden"></div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="fixed top-20 right-4 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- SLIM TOP HUD BAR -->
+  <header class="fixed top-3 left-3 right-3 z-30 flex items-center justify-between gap-2 pointer-events-none">
+    <!-- Left: ILCity Brand + Player Pill -->
+    <div class="flex items-center gap-2 pointer-events-auto min-w-0">
+      <div class="glass rounded-2xl px-2.5 py-1.5 flex items-center gap-2 shrink-0">
+        <svg width="28" height="28" viewBox="0 0 40 40" class="shrink-0" aria-label="ILCity Logo">
+          <defs>
+            <linearGradient id="ilcGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0ea5e9"/>
+              <stop offset="55%" stop-color="#6366f1"/>
+              <stop offset="100%" stop-color="#ec4899"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="36" height="36" rx="11" fill="url(#ilcGrad)"/>
+          <rect x="9" y="19" width="6" height="12" rx="1.5" fill="#fff"/>
+          <rect x="17" y="12" width="6" height="19" rx="1.5" fill="#fef08a"/>
+          <rect x="25" y="16" width="6" height="15" rx="1.5" fill="#fff"/>
+          <polygon points="20,5 22,9 26,9.5 23,12 23.8,15.5 20,13.5 16.2,15.5 17,12 14,9.5 18,9" fill="#fde047"/>
+        </svg>
+        <div class="leading-none hidden sm:block">
+          <div class="font-game font-bold text-slate-800 text-xs">ILCity</div>
+          <div class="text-[9px] font-extrabold text-indigo-600 uppercase tracking-wider mt-0.5">Miss Hien Created</div>
+        </div>
+      </div>
+
+      <button id="btn-open-profile" type="button" class="glass btn-pop rounded-2xl px-2.5 py-1.5 flex items-center gap-2 min-w-0">
+        <span id="hud-avatar-dot" class="w-7 h-7 rounded-xl flex items-center justify-center text-sm text-white shrink-0" style="background:#38bdf8;">🎨</span>
+        <div class="leading-tight text-left min-w-0">
+          <div class="flex items-center gap-1.5">
+            <span id="hud-player-name" class="font-game font-bold text-slate-800 text-xs truncate max-w-[80px]">Alex</span>
+            <span id="hud-band" class="text-[10px] font-extrabold text-emerald-600">Band 4.5</span>
+          </div>
+          <div class="text-[10px] font-bold text-amber-600">🪙 <span id="hud-coins">150</span> • <span id="hud-total-done" class="text-slate-500">0/120</span></div>
+        </div>
+      </button>
+    </div>
+
+    <!-- Center: Active Realm & Mission Pill -->
+    <div class="hidden md:flex pointer-events-auto glass rounded-full px-3.5 py-1.5 items-center gap-2.5 border-amber-300">
+      <span id="hud-world-icon" class="text-sm">🏙️</span>
+      <span id="hud-world-name" class="text-xs font-bold text-slate-700 truncate max-w-[260px]">World 1/12: Modern Metropolis (0/10)</span>
+      <button id="btn-open-current-mission" type="button" class="btn-pop bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">10 Tasks →</button>
+    </div>
+
+    <!-- Right: Compact Action Pills + Music Jukebox -->
+    <div class="flex items-center gap-1.5 pointer-events-auto">
+      <button id="btn-open-worlds" type="button" class="glass btn-pop rounded-xl px-2.5 py-2 text-xs font-bold text-indigo-700 hover:bg-indigo-50 flex items-center gap-1">
+        <span>🌍</span><span class="hidden sm:inline">12 Worlds</span>
+      </button>
+      <button id="btn-open-music" type="button" class="glass btn-pop rounded-xl px-2.5 py-2 text-xs font-bold text-pink-600 hover:bg-pink-50 flex items-center gap-1" title="Background Music Jukebox">
+        <span id="music-btn-icon">🎵</span><span class="hidden lg:inline">Music</span>
+      </button>
+      <button id="btn-open-shop" type="button" class="glass btn-pop rounded-xl px-2.5 py-2 text-xs font-bold text-slate-700 hover:bg-amber-50 flex items-center gap-1">
+        <span>🛍️</span><span class="hidden sm:inline">Shop</span>
+      </button>
+      <button id="btn-open-settings" type="button" class="glass btn-pop rounded-xl px-2.5 py-2 text-xs font-bold text-slate-700 hover:bg-slate-100" title="Settings &amp; GitHub.io">⚙️</button>
+    </div>
+  </header>
+
+  <!-- MUSIC JUKEBOX POPOVER -->
+  <div id="music-popover" class="hidden fixed top-16 right-3 z-40 glass rounded-2xl p-3.5 w-64 shadow-2xl border-2 border-pink-200">
+    <div class="flex items-center justify-between mb-2">
+      <span class="font-game font-bold text-slate-800 text-xs">🎵 Study Jukebox (Nhạc nền nhẹ)</span>
+      <button id="btn-close-music" type="button" class="text-slate-400 hover:text-slate-700 text-xs font-bold">✕</button>
+    </div>
+    <div id="music-tracks" class="space-y-1.5"></div>
+    <div class="mt-3 pt-2 border-t border-slate-200 flex items-center justify-between gap-2">
+      <button id="btn-music-playpause" type="button" class="btn-pop bg-pink-500 hover:bg-pink-600 text-white text-[11px] font-bold px-3 py-1 rounded-lg">▶ Play</button>
+      <div class="flex items-center gap-1.5 flex-1">
+        <span class="text-[10px] font-bold text-slate-500">Vol</span>
+        <input id="music-volume" type="range" min="0" max="100" value="28" class="w-full accent-pink-500" />
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACT PROMPT (When standing near Mentor or Landmark) -->
+  <div id="interact-prompt" class="hidden fixed bottom-24 left-1/2 -translate-x-1/2 z-30">
+    <button id="btn-interact-now" type="button" class="pulse-ring btn-pop bg-gradient-to-r from-amber-400 to-orange-500 text-white font-game font-bold px-5 py-2.5 rounded-full shadow-xl border-2 border-white flex items-center gap-2 text-sm">
+      <span id="interact-icon">💬</span>
+      <span id="interact-text">Talk to Mentor (Press E)</span>
+    </button>
+  </div>
+
+  <!-- MINIMAL BOTTOM CONTROLS -->
+  <div class="fixed bottom-3 left-3 right-3 z-20 flex items-end justify-between pointer-events-none">
+    <div class="pointer-events-auto glass rounded-2xl p-1.5 grid grid-cols-3 gap-1 w-[104px] h-[104px]">
+      <div></div>
+      <button data-dir="up" type="button" class="dpad-btn btn-pop bg-sky-100 hover:bg-sky-200 rounded-lg flex items-center justify-center text-sky-800 font-bold text-xs">▲</button>
+      <div></div>
+      <button data-dir="left" type="button" class="dpad-btn btn-pop bg-sky-100 hover:bg-sky-200 rounded-lg flex items-center justify-center text-sky-800 font-bold text-xs">◀</button>
+      <button id="btn-jump-pad" type="button" class="btn-pop bg-amber-400 hover:bg-amber-500 rounded-lg flex items-center justify-center text-white font-bold text-[10px]">JUMP</button>
+      <button data-dir="right" type="button" class="dpad-btn btn-pop bg-sky-100 hover:bg-sky-200 rounded-lg flex items-center justify-center text-sky-800 font-bold text-xs">▶</button>
+      <div></div>
+      <button data-dir="down" type="button" class="dpad-btn btn-pop bg-sky-100 hover:bg-sky-200 rounded-lg flex items-center justify-center text-sky-800 font-bold text-xs">▼</button>
+      <div></div>
+    </div>
+
+    <div class="pointer-events-auto flex items-center gap-2">
+      <button id="btn-sprint-toggle" type="button" class="glass btn-pop rounded-2xl px-3 py-2 text-xs font-bold text-slate-700">🏃 Sprint</button>
+      <button id="btn-quick-mission" type="button" class="btn-pop bg-gradient-to-r from-indigo-600 to-sky-500 text-white font-game font-bold px-4 py-2.5 rounded-2xl shadow-lg border-2 border-white text-xs sm:text-sm flex items-center gap-1.5">
+        <span>🎯</span><span>Mission (10 Tasks)</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- MODAL 1: AVATAR CREATOR -->
+  <div id="modal-avatar" class="fixed inset-0 z-50 bg-slate-900/55 backdrop-blur-sm flex items-center justify-center p-3">
+    <div class="bg-white rounded-3xl shadow-2xl max-w-xl w-full max-h-[92vh] overflow-y-auto custom-scroll border-4 border-sky-200 p-5 sm:p-6">
+      <div class="flex items-center justify-between gap-2 mb-3">
+        <div class="flex items-center gap-3">
+          <svg width="46" height="46" viewBox="0 0 40 40" class="shrink-0 drop-shadow">
+            <rect x="2" y="2" width="36" height="36" rx="11" fill="url(#ilcGrad)"/>
+            <rect x="9" y="19" width="6" height="12" rx="1.5" fill="#fff"/>
+            <rect x="17" y="12" width="6" height="19" rx="1.5" fill="#fef08a"/>
+            <rect x="25" y="16" width="6" height="15" rx="1.5" fill="#fff"/>
+            <polygon points="20,5 22,9 26,9.5 23,12 23.8,15.5 20,13.5 16.2,15.5 17,12 14,9.5 18,9" fill="#fde047"/>
+          </svg>
+          <div>
+            <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-700">ILCity · Miss Hien Created (2027–2032)</span>
+            <h1 class="font-game text-2xl font-bold text-slate-800 leading-tight mt-0.5">12 Worlds · 50 Citizens · 120 Tasks</h1>
+            <p class="text-xs text-slate-500">Travel across 12 diverse landscapes, meet 50 diverse citizens, record Speaking &amp; brainstorm IELTS Writing Task 1 &amp; 2!</p>
+          </div>
+        </div>
+        <button id="btn-close-avatar" type="button" class="hidden text-slate-400 hover:text-slate-700 text-xl font-bold px-2">✕</button>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-3">
+        <div>
+          <label for="input-player-name" class="block text-xs font-bold text-slate-600 mb-1">Character Name</label>
+          <input id="input-player-name" type="text" maxlength="18" value="Alex" class="w-full rounded-xl border-2 border-slate-200 px-3 py-2 text-sm font-semibold focus:border-sky-400 focus:outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-600 mb-1">Gender</label>
+          <div class="grid grid-cols-3 gap-1.5">
+            <button type="button" data-gender="Female" class="gender-btn rounded-xl border-2 py-2 text-xs font-bold">👧 Female</button>
+            <button type="button" data-gender="Male" class="gender-btn rounded-xl border-2 py-2 text-xs font-bold">👦 Male</button>
+            <button type="button" data-gender="Non-binary" class="gender-btn rounded-xl border-2 py-2 text-xs font-bold">🌟 NB</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-3">
+        <label class="block text-xs font-bold text-slate-600 mb-1.5">Personality Trait</label>
+        <div id="personality-options" class="grid grid-cols-2 sm:grid-cols-3 gap-2"></div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-3 bg-slate-50 p-3 rounded-2xl border border-slate-100">
+        <div><label class="block text-[11px] font-bold text-slate-500 mb-1">Skin Tone</label><div id="skin-options" class="flex items-center gap-1.5 flex-wrap"></div></div>
+        <div><label class="block text-[11px] font-bold text-slate-500 mb-1">Hair Color</label><div id="hair-options" class="flex items-center gap-1.5 flex-wrap"></div></div>
+        <div><label class="block text-[11px] font-bold text-slate-500 mb-1">Starter Outfit</label><div id="shirt-options" class="flex items-center gap-1.5 flex-wrap"></div></div>
+      </div>
+
+      <div class="mt-4 flex items-center justify-between gap-3">
+        <div class="text-[11px] text-slate-500 leading-snug">
+          <b>12 Landscapes × 10 Quick Tasks = 120 Tasks</b><br />
+          City • Homestay/Nursery • Countryside • Desert • Bhutan/Thailand • Alien 2032 + Study Music!
+        </div>
+        <button id="btn-start-game" type="button" class="btn-pop shrink-0 bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-600 hover:to-indigo-700 text-white font-game font-bold px-6 py-3 rounded-2xl shadow-lg text-sm">
+          🚀 Enter ILCity
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: 12 WORLDS & LANDSCAPE SWITCHER -->
+  <div id="modal-worlds" class="hidden fixed inset-0 z-40 bg-slate-900/55 backdrop-blur-sm flex items-center justify-center p-3">
+    <div class="bg-white rounded-3xl shadow-2xl max-w-3xl w-full max-h-[90vh] flex flex-col border-4 border-indigo-200 overflow-hidden">
+      <div class="px-5 py-3.5 bg-gradient-to-r from-sky-500 via-indigo-600 to-purple-600 text-white flex items-center justify-between">
+        <div>
+          <h2 class="font-game text-xl font-bold">🌍 Travel Across 12 Diverse Landscapes (120 Tasks)</h2>
+          <p class="text-xs text-sky-100">Every world transforms the 3D terrain, architecture &amp; 50 citizens around you!</p>
+        </div>
+        <button id="btn-close-worlds" type="button" class="btn-pop w-8 h-8 rounded-xl bg-white/20 hover:bg-white/30 font-bold">✕</button>
+      </div>
+      <div id="worlds-grid" class="p-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 overflow-y-auto custom-scroll bg-slate-50"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: WORLD MISSION & 10-TASK HUB -->
+  <div id="modal-zone" class="hidden fixed inset-0 z-40 bg-slate-900/55 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4">
+    <div class="bg-white rounded-3xl shadow-2xl max-w-3xl w-full max-h-[92vh] flex flex-col border-4 border-indigo-200 overflow-hidden">
+      <div class="px-5 py-3.5 bg-gradient-to-r from-sky-500 to-indigo-600 text-white flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <div id="zm-icon" class="w-11 h-11 rounded-2xl bg-white/20 flex items-center justify-center text-2xl shrink-0">🏙️</div>
+          <div class="min-w-0">
+            <div class="flex items-center gap-2 flex-wrap">
+              <h2 id="zm-title" class="font-game text-lg sm:text-xl font-bold truncate">Modern Metropolis</h2>
+              <span id="zm-badge" class="text-[11px] font-bold bg-white/25 px-2 py-0.5 rounded-full">World 1/12</span>
+            </div>
+            <p id="zm-subtitle" class="text-xs text-sky-100 truncate">ILCity · Miss Hien Created</p>
+          </div>
+        </div>
+        <button id="btn-close-zone" type="button" class="btn-pop w-9 h-9 rounded-xl bg-white/20 hover:bg-white/30 flex items-center justify-center font-bold text-lg shrink-0">✕</button>
+      </div>
+
+      <div class="px-5 py-2 bg-slate-50 border-b border-slate-200 flex items-center justify-between gap-3 flex-wrap">
+        <div class="flex items-center gap-2 flex-1 min-w-[180px]">
+          <span class="text-xs font-bold text-slate-600">World Progress:</span>
+          <div class="flex-1 h-2.5 bg-slate-200 rounded-full overflow-hidden">
+            <div id="zm-progress-bar" class="h-full bg-gradient-to-r from-emerald-400 to-teal-500 transition-all duration-300" style="width: 0%"></div>
+          </div>
+          <span id="zm-progress-text" class="text-xs font-extrabold text-emerald-700">0/10</span>
+        </div>
+        <span id="zm-status-pill" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">10 quick tasks in this landscape!</span>
+      </div>
+
+      <div class="px-5 pt-2 bg-white border-b border-slate-200 flex items-center gap-1.5 overflow-x-auto">
+        <button data-ztab="scenario" type="button" class="ztab-btn px-3 py-2 text-xs sm:text-sm font-bold rounded-t-xl border-b-2 whitespace-nowrap">1. 🎬 Situation</button>
+        <button data-ztab="lesson" type="button" class="ztab-btn px-3 py-2 text-xs sm:text-sm font-bold rounded-t-xl border-b-2 whitespace-nowrap">2. 📖 Quick Lesson</button>
+        <button data-ztab="tasks" type="button" class="ztab-btn px-3 py-2 text-xs sm:text-sm font-bold rounded-t-xl border-b-2 whitespace-nowrap">3. 🎯 10 Tasks</button>
+      </div>
+
+      <div id="zone-modal-body" class="p-4 sm:p-5 overflow-y-auto custom-scroll flex-1 bg-slate-50/50"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 4: FASHION & JEWELRY SHOP -->
+  <div id="modal-shop" class="hidden fixed inset-0 z-40 bg-slate-900/55 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4">
+    <div class="bg-white rounded-3xl shadow-2xl max-w-2xl w-full max-h-[90vh] flex flex-col border-4 border-amber-200 overflow-hidden">
+      <div class="px-5 py-3.5 bg-gradient-to-r from-amber-400 to-pink-500 text-white flex items-center justify-between">
+        <div>
+          <h2 class="font-game text-xl font-bold">🛍️ Style &amp; Jewelry Boutique</h2>
+          <p class="text-xs text-amber-50">Dress up your 3D avatar with BloxCoins earned from 120 tasks!</p>
+        </div>
+        <div class="flex items-center gap-3">
+          <div class="bg-white/25 px-3 py-1 rounded-full font-game font-bold text-sm">🪙 <span id="shop-coins">150</span></div>
+          <button id="btn-close-shop" type="button" class="btn-pop w-8 h-8 rounded-xl bg-white/20 hover:bg-white/30 font-bold">✕</button>
+        </div>
+      </div>
+      <div class="px-5 pt-3 flex items-center gap-2 border-b border-slate-200 pb-2">
+        <button data-scat="hat" type="button" class="scat-btn px-3.5 py-1.5 rounded-xl text-xs font-bold">🎩 Hats</button>
+        <button data-scat="outfit" type="button" class="scat-btn px-3.5 py-1.5 rounded-xl text-xs font-bold">👕 Outfits</button>
+        <button data-scat="jewelry" type="button" class="scat-btn px-3.5 py-1.5 rounded-xl text-xs font-bold">💎 Jewelry &amp; Pets</button>
+      </div>
+      <div id="shop-grid" class="p-4 grid grid-cols-2 sm:grid-cols-3 gap-3 overflow-y-auto custom-scroll flex-1 bg-slate-50"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 5: SETTINGS & GITHUB.IO -->
+  <div id="modal-settings" class="hidden fixed inset-0 z-40 bg-slate-900/55 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4">
+    <div class="bg-white rounded-3xl shadow-2xl max-w-xl w-full max-h-[90vh] flex flex-col border-4 border-slate-200 overflow-hidden">
+      <div class="px-5 py-3.5 bg-slate-800 text-white flex items-center justify-between">
+        <div>
+          <h2 class="font-game text-xl font-bold">⚙️ ILCity · Save &amp; GitHub.io</h2>
+          <p class="text-xs text-slate-300">Miss Hien Created • Ready for GitHub Pages</p>
+        </div>
+        <button id="btn-close-settings" type="button" class="btn-pop w-8 h-8 rounded-xl bg-white/15 hover:bg-white/25 font-bold">✕</button>
+      </div>
+      <div class="p-5 overflow-y-auto custom-scroll space-y-4 text-sm text-slate-700">
+        <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-3.5">
+          <div class="font-bold text-emerald-800 mb-1">🚀 Publish on github.io (Full Mic Support!)</div>
+          <ol class="list-decimal pl-5 space-y-1 text-xs text-emerald-900">
+            <li>Rename this file to <code class="bg-white px-1.5 py-0.5 rounded font-bold">index.html</code>.</li>
+            <li>Upload it to a public GitHub repo (e.g. <code class="bg-white px-1.5 py-0.5 rounded font-bold">ilcity-ielts</code>).</li>
+            <li>Enable <b>Settings → Pages → Branch: main → Save</b>. On HTTPS <code class="bg-white px-1 rounded">github.io</code>, both Microphone Recording and Speech-to-Text work smoothly for all students!</li>
+          </ol>
+        </div>
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-2.5">
+          <div class="font-bold text-slate-800">💾 Progress Backup</div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button id="btn-export-save" type="button" class="btn-pop bg-sky-500 hover:bg-sky-600 text-white text-xs font-bold px-3.5 py-2 rounded-xl">⬇️ Export JSON</button>
+            <label class="btn-pop bg-indigo-500 hover:bg-indigo-600 text-white text-xs font-bold px-3.5 py-2 rounded-xl cursor-pointer">
+              ⬆️ Import JSON
+              <input id="input-import-save" type="file" accept=".json" class="hidden" />
+            </label>
+            <button id="btn-bonus-coins" type="button" class="btn-pop bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold px-3.5 py-2 rounded-xl">🎁 Teacher +300 🪙</button>
+          </div>
+          <div class="pt-2 border-t border-slate-200 flex items-center justify-between">
+            <span class="text-xs text-slate-500">Reset character &amp; all 120 tasks?</span>
+            <button id="btn-reset-save" type="button" class="btn-pop bg-rose-100 hover:bg-rose-200 text-rose-700 text-xs font-bold px-3 py-1.5 rounded-xl">🗑️ Reset</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script>
+/* ==========================================================================
+   1. 12 DIVERSE LANDSCAPES × 10 CONCISE TASKS = 120 TASKS
+   Grounded in Cambridge Mindset & Ms. Hien's Google Drive IELTS Materials
+   (Mixed Charts, Fast Food & Caffeine, Vocational Training, Community Projects,
+   Robots & Engineering, News & Media, Space & Extraterrestrial Life, Energy)
+   ========================================================================== */
+
+const PERSONALITIES = [
+  { id: 'Creative', emoji: '🎨', desc: 'Imaginative & expressive' },
+  { id: 'Extrovert', emoji: '⚡', desc: 'Lively & social' },
+  { id: 'Analytical', emoji: '🧠', desc: 'Logical & structured' },
+  { id: 'Adventurous', emoji: '🧭', desc: 'World explorer' },
+  { id: 'Ambitious', emoji: '🏆', desc: 'Target Band 7.5+' },
+  { id: 'Chill', emoji: '🌿', desc: 'Calm & steady' }
+];
+const SKIN_TONES = ['#FFE0BD', '#F5CBA7', '#E0AC69', '#C68642', '#8D5524'];
+const HAIR_COLORS = ['#1E293B', '#5C3A21', '#D97706', '#EC4899', '#6366F1', '#0D9488'];
+const SHIRT_COLORS = ['#38BDF8', '#F472B6', '#34D399', '#A78BFA', '#FB923C', '#FACC15'];
+
+const SHOP_ITEMS = [
+  { id: 'hat_grad', cat: 'hat', name: 'Graduation Cap', icon: '🎓', price: 80, desc: 'Ready for University 2032!', color: 0x1e293b },
+  { id: 'hat_crown', cat: 'hat', name: 'Band 8.5 Crown', icon: '👑', price: 220, desc: 'Golden royal scholar crown.', color: 0xfacc15 },
+  { id: 'hat_bunny', cat: 'hat', name: 'Pastel Bunny Ears', icon: '🐰', price: 100, desc: 'Super cute kawaii ears.', color: 0xf9a8d4 },
+  { id: 'hat_halo', cat: 'hat', name: 'Study Angel Halo', icon: '😇', price: 150, desc: 'Glowing floating halo.', color: 0xfde047 },
+  { id: 'hat_visor', cat: 'hat', name: 'Alien 2032 Visor', icon: '🕶️', price: 140, desc: 'Futuristic neon visor.', color: 0x06b6d4 },
+  { id: 'hat_beret', cat: 'hat', name: 'Parisian Beret', icon: '🎨', price: 90, desc: 'Chic red artist beret.', color: 0xe11d48 },
+  { id: 'out_hoodie', cat: 'outfit', name: 'Campus Hoodie', icon: '🧥', price: 90, desc: 'Cozy sky-blue hoodie.', color: 0x0ea5e9, accent: 0xffffff },
+  { id: 'out_mint', cat: 'outfit', name: 'Mint Streetwear', icon: '👕', price: 110, desc: 'Pastel mint skater look.', color: 0x10b981, accent: 0xfef08a },
+  { id: 'out_blazer', cat: 'outfit', name: 'Cambridge Blazer', icon: '🎓', price: 160, desc: 'Navy academic blazer.', color: 0x1e3a8a, accent: 0xfacc15 },
+  { id: 'out_sakura', cat: 'outfit', name: 'Sakura Star Dress', icon: '🌸', price: 140, desc: 'Pastel pink blossom look.', color: 0xf472b6, accent: 0xfce7f3 },
+  { id: 'out_cyber', cat: 'outfit', name: 'Space Techwear', icon: '🚀', price: 200, desc: 'Violet-cyan cosmic suit.', color: 0x4f46e5, accent: 0x22d3ee },
+  { id: 'out_royal', cat: 'outfit', name: 'Bhutan Silk Robe', icon: '✨', price: 240, desc: 'Regal temple gold robe.', color: 0x6b21a8, accent: 0xfde047 },
+  { id: 'jew_necklace', cat: 'jewelry', name: 'Diamond Necklace', icon: '💎', price: 120, desc: 'Sparkling crystal gem.', color: 0x38bdf8 },
+  { id: 'jew_wings', cat: 'jewelry', name: 'Golden Wings', icon: '🪽', price: 220, desc: 'Adorable angel wings.', color: 0xfde047 },
+  { id: 'jew_pack', cat: 'jewelry', name: 'Star Backpack', icon: '🎒', price: 100, desc: 'Pastel student backpack.', color: 0xfb7185 },
+  { id: 'jew_pearls', cat: 'jewelry', name: 'Pearl Earrings', icon: '🤍', price: 90, desc: 'Glowing pearl studs.', color: 0xf8fafc },
+  { id: 'jew_corgi', cat: 'jewelry', name: 'Pet Shop Corgi', icon: '🐶', price: 250, desc: 'Floating puppy companion!', color: 0xf59e0b },
+  { id: 'jew_aura', cat: 'jewelry', name: 'Neon Aura Ring', icon: '🌈', price: 200, desc: 'Glowing energy ring.', color: 0x22d3ee }
+];
+
+const WORLDS_DATA = [
+  {
+    id: 0, key: 'metro', name: 'Modern Metropolis', vn: 'Đô Thị, Bệnh Viện & Pet Shop', icon: '🏙️',
+    biome: { sky: 0x87d8ff, ground: 0x7ae582, accent: 0x0ea5e9, style: 'city' },
+    mentor: 'Mrs. Hoa & Maya', role: 'Expectant Mom & Planner',
+    mission: 'Help a pregnant neighbor reach City Hospital through crossroad gridlock & adopt a puppy at the Pet Shop!',
+    idioms: ['lend a hand (giúp một tay)', 'hustle and bustle (sự nhộn nhịp)', 'pull over (tấp xe vào lề)'],
+    scenarios: [
+      { q: '🚑 Crossroad Emergency: Mrs. Hoa is in labor and downtown is in gridlock. What do you tell the emergency operator?', opts: ['A pregnant neighbor needs urgent transport to City Hospital—we are at Central Crossroads!', 'Fast car baby hospital now!', 'I enjoy living in the city.'], ans: 0, exp: 'Give exact location + urgent need calmly!' },
+      { q: '🐾 Pet Shop Visit: You visit the local Pet Shop to adopt a rescue puppy. What is the most responsible question?', opts: ['What vaccinations, daily exercise, and diet does this puppy need to stay healthy?', 'Can I return it if I get bored?', 'Do you sell hamburgers?'], ans: 0, exp: 'Responsible pet care vocabulary shines in IELTS Speaking!' }
+    ],
+    dictation: [
+      { full: 'Drivers pulled over immediately so the ambulance could beat the gridlock.', blank: 'gridlock', hint: '8 letters (tắc nghẽn cứng đờ)' },
+      { full: 'Friendly inhabitants make a crowded metropolis feel warm and safe.', blank: 'inhabitants', hint: '11 letters (cư dân)' }
+    ],
+    vocabError: [
+      { type: 'vocab', q: 'Which Academic Reading word paraphrases "a massive modern city"?', opts: ['metropolis', 'hamlet', 'oasis', 'nursery'], ans: 0, exp: '"Metropolis" is a high-frequency Reading synonym.' },
+      { type: 'error', wrong: 'There are many heavy gridlocks at the city crossroads.', opts: ['Change to "There is heavy gridlock"', 'Change "city" → "cities"', 'Remove "the"'], ans: 0, exp: '"Gridlock" is uncountable.' }
+    ],
+    speaking: [
+      { part: 'Part 1', q: 'Do people in your city usually lend a hand to neighbors or strangers?', kws: ['lend a hand', 'inhabitants', 'hustle and bustle', 'helpful', 'community'], ipa: 'Voice final /d/ in "lend" & "hand".', model: 'Yes! Even amid the hustle and bustle, local inhabitants are warm and quick to lend a hand during emergencies.' },
+      { part: 'Part 2', q: 'Describe a time you helped someone in your city (such as a pregnant neighbor or an elderly person crossing the street).', kws: ['calm', 'pull over', 'hospital', 'relieved', 'grateful'], ipa: 'Clear past -ed endings: "helped" /helpt/, "relieved" /rɪˈliːvd/.', model: 'Last month I helped a pregnant neighbor reach City Hospital during rush-hour gridlock. I asked drivers to pull over and called reception ahead—seeing her arrive safely made me deeply relieved.' }
+    ],
+    writingT1: {
+      title: 'Writing Task 1 (Mixed Charts — Ms. Hien Guide)',
+      data: 'Chart A (Line): Urban bus riders rose from 20M (2015) to 38M (2025). Chart B (Pie): 52% commute for work, 30% for university, 18% for healthcare/shopping.',
+      prompt: 'Type OR speak your 1–2 sentence OVERVIEW covering BOTH charts (Remember Ms. Hien\'s Rule #3: NO exact numbers in Overview!).',
+      kws: ['overall', 'increased', 'while', 'whereas', 'majority', 'rose', 'work'],
+      model: 'Overall, urban bus ridership rose markedly over the decade, while commuting for work accounted for the largest share of journeys.'
+    },
+    writingT2: {
+      title: 'Writing Task 2 Idea Studio (Urban Healthcare & Pets)',
+      prompt: 'Topic: "Big cities should invest more in public hospitals and accessible footpaths than luxury malls." Type OR speak your PEEL idea (Point + Reason + Example)!',
+      kws: ['standard of living', 'accessible', 'priority', 'because', 'for example', 'inhabitants'],
+      model: 'Point: Essential healthcare and safe walkways directly raise the standard of living. Explanation: Unlike luxury malls, accessible clinics serve elderly, disabled, and pregnant inhabitants alike. Example: Cities with dedicated ambulance lanes save lives daily.'
+    }
+  },
+  {
+    id: 1, key: 'homestay', name: 'Home, Homestay & Nursery', vn: 'Nhà Ở, Homestay & Nhà Trẻ', icon: '🏡',
+    biome: { sky: 0xa5f3fc, ground: 0x86efac, accent: 0xf97316, style: 'homestay' },
+    mentor: 'Aunt Linh & Teacher Mai', role: 'Homestay Host & Nursery Teacher',
+    mission: 'Host an international guest at your cozy Homestay, help your aunt unpack, and read picture books to toddlers at the Nursery!',
+    idioms: ['make yourself at home (cứ tự nhiên như ở nhà)', 'settle in (ổn định chỗ ở)', 'catch up over a meal (trò chuyện bên bữa ăn)'],
+    scenarios: [
+      { q: '🏠 Homestay Check-In: An Australian student arrives tired at your family Homestay. Greet them warmly:', opts: ['Welcome! Please make yourself at home—your cozy room overlooks the garden, and dinner is at seven!', 'Pay now and don\'t touch anything.', 'I have a welcome living room.'], ans: 0, exp: '"Make yourself at home" + "overlooks the garden" = natural hospitality!' },
+      { q: '🧸 Nursery Volunteer: A shy 3-year-old toddler misses their mom at the Nursery. How do you comfort them gently?', opts: ['Hi little friend! Would you like to read this colorful animal storybook together while we wait for Mom?', 'Stop crying right now!', 'Children must study IELTS grammar.'], ans: 0, exp: 'Warm, gentle everyday English for childcare contexts!' }
+    ],
+    dictation: [
+      { full: 'Our family homestay boasts a spacious open-plan kitchen for guests.', blank: 'spacious', hint: '8 letters (rộng rãi)' },
+      { full: 'Every morning at the nursery, children listen to soothing birdsong.', blank: 'birdsong', hint: '8 letters (tiếng chim hót)' }
+    ],
+    vocabError: [
+      { type: 'vocab', q: 'Which phrase from Ms. Hien\'s Accommodation Guide means "central family gathering space"?', opts: ['communal hub', 'gridlock', 'saturated market', 'fossil fuel'], ans: 0, exp: '"Communal hub" is a Band 8.0 upgrade for "where everyone gathers".' },
+      { type: 'error', wrong: 'Our homestay has a very welcome living room and a nice yard.', opts: ['Change "welcome" → "welcoming"', 'Change "yard" → "yards"', 'Remove "very"'], ans: 0, exp: 'Use adjective "welcoming" to describe an inviting room.' }
+    ],
+    speaking: [
+      { part: 'Part 1', q: 'Would you enjoy staying at a local homestay when traveling?', kws: ['homestay', 'make yourself at home', 'catch up', 'culture', 'cozy', 'hospitable'], ipa: 'Clear /h/ in "homestay" & "hospitable".', model: 'Definitely! Staying at a homestay lets travelers feel at home, catch up with hospitable local hosts over dinner, and experience authentic daily life.' },
+      { part: 'Part 3', q: 'Why is early childhood care at a good nursery so important for working parents?', kws: ['nursery', 'social', 'working parents', 'safe', 'development', 'confidence'], ipa: 'Stress first syllable: NUR-se-ry /ˈnɜː.sər.i/.', model: 'A nurturing nursery gives working parents peace of mind while helping toddlers develop early social skills, curiosity, and emotional confidence.' }
+    ],
+    writingT1: {
+      title: 'Writing Task 1 (Accommodation Trends — Ms. Hien Band 5–7)',
+      data: 'Between 2015 and 2025, young adults choosing homestays/co-living rose sharply from 12% to 34%, while traditional detached house ownership fell slightly.',
+      prompt: 'Type OR speak 1 trend sentence using Verb + Adverb OR There was a + Adj + Noun!',
+      kws: ['sharply', 'rose', 'increased', 'significant', 'while', 'fell', 'slightly'],
+      model: 'Between 2015 and 2025, there was a sharp increase in young adults choosing co-living homestays, whereas detached home ownership declined slightly.'
+    },
+    writingT2: {
+      title: 'Writing Task 2 Idea Studio (Working Parents & Nurseries)',
+      prompt: 'Topic: "Should governments subsidize nurseries so parents can balance career and family?" Type OR speak your main PEEL idea!',
+      kws: ['affordable', 'working parents', 'because', 'for instance', 'nursery', 'balance'],
+      model: 'Point: Subsidizing quality nurseries empowers parents to stay in the workforce. Explanation: Without affordable childcare, many young mothers must pause their careers. Example: Countries funding public nurseries report higher household stability.'
+    }
+  },
+  {
+    id: 2, key: 'rural', name: 'Rural Countryside Village', vn: 'Làng Quê & Nông Thôn Yên Bình', icon: '🌾',
+    biome: { sky: 0xbaf2e9, ground: 0xa3e635, accent: 0x65a30d, style: 'rural' },
+    mentor: 'Grandpa Minh', role: 'Organic Rice Farmer',
+    mission: 'Help elderly Grandpa Minh harvest organic rice, fix a village footbridge, and welcome eco-tourists to the countryside!',
+    idioms: ['off the beaten track (nơi yên bình ít người biết)', 'get away from it all (rời xa ồn ào)', 'down-to-earth (chân chất, giản dị)'],
+    scenarios: [
+      { q: '🌾 Helping an Elder: Grandpa Minh is carrying heavy rice baskets down a muddy path. Offer help politely:', opts: ['Grandpa, let me carry that basket for you—take your time and hold onto the handrail!', 'You are too old to farm.', 'Give me rice quickly.'], ans: 0, exp: 'Respectful, warm everyday English when assisting elderly citizens!' },
+      { q: '🚲 Eco-Tourism Guide: City visitors ask what makes village life special. Share a vivid Band 7.5 answer:', opts: ['Being off the beaten track lets you breathe fresh air, enjoy homegrown produce, and meet down-to-earth locals!', 'There is nothing to do here.', 'Countryside is more quieter than city.'], ans: 0, exp: 'Uses two Band 8 idioms naturally ("off the beaten track", "down-to-earth")!' }
+    ],
+    dictation: [
+      { full: 'Visiting a tranquil village helps students get away from their mundane routine.', blank: 'tranquil', hint: '8 letters (yên tĩnh, thanh bình)' },
+      { full: 'Organic farming preserves fertile soil and protects local rivers.', blank: 'fertile', hint: '7 letters (màu mỡ)' }
+    ],
+    vocabError: [
+      { type: 'vocab', q: 'In IELTS Reading, "rural-to-urban migration" means:', opts: ['people moving from countryside villages into big cities', 'birds flying south in winter', 'tourists visiting beaches', 'farmers planting new crops'], ans: 0, exp: 'Core Geography & Sociology Reading term!' },
+      { type: 'error', wrong: 'Life in the countryside is much more quieter than downtown.', opts: ['Remove "more" → "much quieter"', 'Change "than" → "then"', 'Change "Life" → "Lives"'], ans: 0, exp: 'Never use double comparatives.' }
+    ],
+    speaking: [
+      { part: 'Part 1', q: 'Do you prefer visiting the countryside or big cities during holidays?', kws: ['get away', 'tranquil', 'off the beaten track', 'fresh air', 'routine', 'unwind'], ipa: 'Clear /tr/ cluster in "tranquil" /ˈtræŋ.kwɪl/.', model: 'During holidays I love heading off the beaten track to the countryside. It helps me get away from my mundane routine and unwind in tranquil nature.' },
+      { part: 'Part 3', q: 'Why are young people leaving rural villages, and how can villages attract them back?', kws: ['migration', 'opportunities', 'remote work', 'internet', 'affordable', 'agriculture'], ipa: 'Pronounce "rural" /ˈrʊə.rəl/ smoothly.', model: 'Most leave for university and jobs, yet fast internet, modern eco-agriculture, and remote work can encourage young graduates to return to affordable rural life.' }
+    ],
+    writingT1: {
+      title: 'Writing Task 1 (Rural vs. Urban Population Table)',
+      data: 'In 1990, 75% of residents lived in rural areas and 25% in cities. By 2030 (projected), rural share drops to 42% while urban share climbs to 58%.',
+      prompt: 'Type OR speak 1 accurate comparison sentence using "whereas" or "in contrast"!',
+      kws: ['whereas', 'contrast', 'declined', 'projected', 'rural', 'urban', 'climbed'],
+      model: 'Rural population share is projected to decline from 75% to 42% by 2030, whereas the urban proportion climbs steadily to 58%.'
+    },
+    writingT2: {
+      title: 'Writing Task 2 Idea Studio (Supporting Rural Farmers)',
+      prompt: 'Topic: "Should governments invest in rural broadband and eco-tourism to revitalize villages?" Type OR speak your PEEL idea!',
+      kws: ['rural', 'opportunities', 'because', 'for example', 'income', 'sustainable'],
+      model: 'Point: Upgrading rural internet and eco-tourism revives local economies. Explanation: Farmers can sell organic produce online and host homestays. Example: Villages in Da Lat and Ninh Binh created thousands of youth jobs this way.'
+    }
+  },
+  {
+    id: 3, key: 'desert', name: 'Golden Desert Oasis', vn: 'Sa Mạc & Năng Lượng Mặt Trời', icon: '🏜️',
+    biome: { sky: 0xfde68a, ground: 0xfbbf24, accent: 0xd97706, style: 'desert' },
+    mentor: 'Engineer Tariq', role: 'Solar Desert Architect',
+    mission: 'Build a massive Desert Solar Farm, solve water scarcity at the Oasis, and master Ms. Hien\'s Energy & Environment vocabulary!',
+    idioms: ['weather the storm (vượt qua khó khăn)', 'a race against time (chạy đua với thời gian)', 'convert sunlight into electricity (chuyển hóa ánh nắng thành điện)'],
+    scenarios: [
+      { q: '☀️ Solar Farm Crisis: A sandstorm dims the panels and residents worry solar energy is intermittent. Explain the solution:', opts: ['We pair solar farms with giant thermal batteries so clean electricity flows smoothly even at night!', 'Let\'s burn more coal instead.', 'Solar panels happen very gradual.'], ans: 0, exp: 'Directly applies Ms. Hien\'s Energy Quiz concept of "intermittent" energy + storage!' },
+      { q: '💧 Oasis Water Conservation: Tourists are wasting fresh oasis water. Give a polite, persuasive reminder:', opts: ['Fresh water is scarce in desert ecosystems—reusing towels and short showers helps protect our oasis!', 'Stop drinking water!', 'Water is catastrophic here.'], ans: 0, exp: 'Polite persuasive tone + academic word "scarce"!' }
+    ],
+    dictation: [
+      { full: 'Desert solar farms convert intense sunlight into clean electricity.', blank: 'convert', hint: '7 letters (chuyển hóa)' },
+      { full: 'Because solar power is intermittent, engineers install backup batteries.', blank: 'intermittent', hint: '12 letters (gián đoạn)' }
+    ],
+    vocabError: [
+      { type: 'vocab', q: 'From Ms. Hien\'s Energy Quiz: What describes a sudden event causing massive damage?', opts: ['catastrophic', 'gradual', 'efficient', 'conflicted'], ans: 0, exp: 'Question 1 from Ms. Hien\'s Google Drive Energy & Environment Quiz!' },
+      { type: 'error', wrong: 'The shift to solar energy happened very gradual.', opts: ['Change "gradual" → "gradually"', 'Change "happened" → "happen"', 'Remove "very"'], ans: 0, exp: 'Use adverb "gradually" to modify verb "happened".' }
+    ],
+    speaking: [
+      { part: 'Part 2', q: 'Describe an unusual natural landscape (like a desert oasis) you would love to visit.', kws: ['desert', 'oasis', 'breathtaking', 'solar', 'arid', 'unforgettable'], ipa: 'Pronounce "desert" /ˈdez.ət/ (NOT "dessert" /dɪˈzɜːt/!).', model: 'I would love to visit a desert oasis powered by solar panels. Seeing shimmering golden dunes beside palm trees and a starry night sky would be truly unforgettable.' },
+      { part: 'Part 3', q: 'Can arid desert regions become the world\'s clean energy leaders by 2032?', kws: ['convert', 'renewable', 'intermittent', 'fossil fuels', 'priority', 'efficient'], ipa: 'Clear /t/ in "convert" and /ʃ/ in "efficient".', model: 'Absolutely! With abundant sunshine, desert solar plants can convert sunlight into electricity efficiently and help nations phase out fossil fuels.' }
+    ],
+    writingT1: {
+      title: 'Writing Task 1 (US Fuel Consumption 1980–2030 — Ms. Hien Drive Set 5)',
+      data: 'Petrol/oil leads (35 → 50 quadrillion), Coal rises (16 → 30), while Nuclear and Solar/Wind stay below 10 units throughout 1980–2030.',
+      prompt: 'Type OR speak 1 sharp Overview sentence summarizing this 50-year energy graph!',
+      kws: ['overall', 'petrol', 'dominant', 'whereas', 'clean', 'low', 'fossil'],
+      model: 'Overall, fossil fuels—especially petrol and oil—remain the dominant energy sources throughout the period, whereas clean energy stays comparatively low.'
+    },
+    writingT2: {
+      title: 'Writing Task 2 Idea Studio (Mining vs. Environment — Ms. Hien Topic #34)',
+      prompt: 'Topic #34 (Ms. Hien Drive): "Should nations prioritize mineral mining for growth or strictly protect fragile environments?" Type OR speak your balanced idea!',
+      kws: ['priority', 'catastrophic', 'sustainable', 'whereas', 'regulations', 'environment'],
+      model: 'While mining generates jobs and revenue, unchecked extraction causes catastrophic ecological damage; therefore, governments must enforce strict green regulations and invest in renewable alternatives.'
+    }
+  },
+  {
+    id: 4, key: 'temple', name: 'Temple Kingdom (Bhutan & Thailand)', vn: 'Vương Quốc Chùa Tháp (Bhutan & Thái Lan)', icon: '🛕',
+    biome: { sky: 0xfecdd3, ground: 0x6ee7b7, accent: 0xeab308, style: 'temple' },
+    mentor: 'Monk Tashi & Guide Nida', role: 'Cultural Heritage Guides',
+    mission: 'Explore golden pagodas in Bhutan & Thailand, practice respectful temple etiquette, and discuss Gross National Happiness!',
+    idioms: ['peace of mind (sự bình an trong tâm trí)', 'stand the test of time (trường tồn với thời gian)', 'steeped in history (đậm dấu ấn lịch sử)'],
+    scenarios: [
+      { q: '🛕 Temple Etiquette: A fellow tourist wears noisy headphones and takes flash photos inside a quiet golden pagoda. Advise them kindly:', opts: ['Excuse me, this is a sacred space—lowering our voices and turning off flash shows respect for local traditions.', 'You are so rude, leave now!', 'This temple is very expensive.'], ans: 0, exp: 'Polite intercultural diplomacy in English!' },
+      { q: '😊 Bhutan Happiness Forum: A Bhutanese student asks if money alone makes a country successful. Share a thoughtful view:', opts: ['Economic stability matters, yet Bhutan\'s Gross National Happiness shows mental peace and preserved nature matter just as much!', 'Only rich countries are happy.', 'I like shopping malls better.'], ans: 0, exp: 'Balanced Part 3 cultural insight!' }
+    ],
+    dictation: [
+      { full: 'Ancient golden temples in Bhutan and Thailand are steeped in history.', blank: 'history', hint: '7 letters (lịch sử)' },
+      { full: 'Respecting local customs helps preserve priceless cultural heritage.', blank: 'heritage', hint: '8 letters (di sản)' }
+    ],
+    vocabError: [
+      { type: 'vocab', q: 'Which IELTS phrase means "ancient buildings that survive beautifully for centuries"?', opts: ['stand the test of time', 'go viral', 'impulse buying', 'cut corners'], ans: 0, exp: 'Band 8.0 idiom for History & Architecture!' },
+      { type: 'error', wrong: 'Tourists should respecting local traditions when visiting temples.', opts: ['Change "respecting" → "respect"', 'Change "visiting" → "visit"', 'Remove "local"'], ans: 0, exp: 'After modal "should", use base verb "respect".' }
+    ],
+    speaking: [
+      { part: 'Part 2', q: 'Describe a historic temple or cultural landmark (like in Bhutan, Thailand, or Vietnam) you admire.', kws: ['steeped in history', 'peace of mind', 'heritage', 'tranquil', 'architecture'], ipa: 'Clear /h/ in "heritage" /ˈher.ɪ.tɪdʒ/.', model: 'I deeply admire the hilltop monasteries of Bhutan. Steeped in history and surrounded by pine forests, their golden roofs stand the test of time and give visitors instant peace of mind.' },
+      { part: 'Part 3', q: 'How can countries like Thailand and Bhutan balance booming tourism with preserving sacred heritage?', kws: ['sustainable', 'heritage', 'respect', 'limit', 'revenue', 'tradition'], ipa: 'Pronounce "tourism" /ˈtʊə.rɪ.zəm/ smoothly.', model: 'Charging sustainable visitor fees—like Bhutan does—funds temple restoration while preventing overcrowding from harming sacred local traditions.' }
+    ],
+    writingT1: {
+      title: 'Writing Task 1 (Cultural Tourism Pie + Bar)',
+      data: 'Visitors to Thailand & Bhutan: 45% cite cultural temples, 35% nature/mountains, 20% cuisine. Average stay grew from 5 days (2018) to 8 days (2026).',
+      prompt: 'Type OR speak 1 crisp Overview covering both motivation and length of stay!',
+      kws: ['overall', 'cultural', 'temples', 'longest', 'increased', 'while'],
+      model: 'Overall, cultural temples represent the primary draw for travelers, while the average length of stay increased noticeably over the period.'
+    },
+    writingT2: {
+      title: 'Writing Task 2 Idea Studio (Preserving Heritage vs. Modern Growth)',
+      prompt: 'Topic: "Should governments spend funds preserving ancient temples or only on modern infrastructure?" Type OR speak your PEEL idea!',
+      kws: ['heritage', 'identity', 'tourism', 'because', 'for example', 'balance'],
+      model: 'Point: Preserving ancient temples protects national identity and fuels sustainable tourism. Explanation: Once historic landmarks are lost, they cannot be rebuilt. Example: Thailand\'s restored pagodas attract millions of respectful visitors yearly.'
+    }
+  },
+  {
+    id: 5, key: 'affluent', name: 'Affluent Tech Nation', vn: 'Quốc Gia Giàu & Công Nghệ AI', icon: '💎',
+    biome: { sky: 0xbae6fd, ground: 0xcbd5e1, accent: 0x2563eb, style: 'tech' },
+    mentor: 'CEO Elena & Engineer Nam', role: 'Robotics & Wealth Mentors',
+    mission: 'Tour an affluent smart-tech nation, debate Robots & Engineering Jobs (Ms. Hien Topic #37), and bridge the wealth gap!',
+    idioms: ['cutting-edge (tối tân, tiên tiến nhất)', 'a double-edged sword (con dao hai lưỡi)', 'keep up with the times (bắt kịp thời đại)'],
+    scenarios: [
+      { q: '🤖 Automation Debate (Ms. Hien Topic #37): A factory worker fears robots will take his job. Respond with empathy & a solution:', opts: ['Automation is a double-edged sword, so companies must fund free reskilling programs to help workers manage new tech!', 'Robots are better than humans anyway.', 'Nobody needs jobs anymore.'], ans: 0, exp: 'Empathetic, practical Band 8.0 reasoning!' },
+      { q: '💼 Wealth & Responsibility: A billionaire investor asks how an affluent nation can stay socially fair. Advise them:', opts: ['Investing in public scholarships and affordable housing ensures prosperity lifts average and modest families too!', 'Build taller private skyscrapers.', 'Money is the only thing that matters.'], ans: 0, exp: 'Thoughtful social-equity perspective!' }
+    ],
+    dictation: [
+      { full: 'Artificial intelligence is a double-edged sword for modern engineering jobs.', blank: 'engineering', hint: '11 letters (kỹ thuật)' },
+      { full: 'Affluent nations invest heavily in cutting-edge medical research.', blank: 'research', hint: '8 letters (nghiên cứu)' }
+    ],
+    vocabError: [
+      { type: 'vocab', q: 'In Academic Reading, "affluent" is a direct synonym for:', opts: ['wealthy and prosperous', 'extremely poor', 'rural and remote', 'ancient and fragile'], ans: 0, exp: 'Affluent = rich/prosperous.' },
+      { type: 'error', wrong: 'Robots can performing repetitive tasks faster than humans.', opts: ['Change "performing" → "perform"', 'Change "faster" → "fast"', 'Change "tasks" → "task"'], ans: 0, exp: 'After modal "can", use base verb "perform".' }
+    ],
+    speaking: [
+      { part: 'Part 1', q: 'Do you think new technology makes daily life easier or more stressful?', kws: ['double-edged sword', 'cutting-edge', 'convenient', 'balance', 'screen'], ipa: 'Clear /dʒ/ in "edge" /edʒ/.', model: 'It is a double-edged sword. Cutting-edge apps save hours on banking and study, yet constant notifications can make it hard to switch off.' },
+      { part: 'Part 3', q: 'Will robots replace human engineers or create new types of careers?', kws: ['automation', 'reskilling', 'creativity', 'empathy', 'cutting-edge', 'adapt'], ipa: 'Stress third syllable: au-to-MA-tion.', model: 'While automation handles repetitive assembly, human engineers will still be needed for creative design, ethical safety, and complex problem-solving.' }
+    ],
+    writingT1: {
+      title: 'Writing Task 1 (Mixed Charts — Tech Exports & % Change)',
+      data: 'Bar: Electronics exports = \$80B, Software = \$50B. Table: Software grew +45% YoY while Electronics grew +8%. (Ms. Hien Mixed Charts Trap!)',
+      prompt: 'Type OR speak 1 sentence avoiding Ms. Hien\'s Trap (distinguish total value vs. growth rate)!',
+      kws: ['value', 'highest', 'whereas', 'fastest', 'growth', 'rate', 'software'],
+      model: 'Although electronics generated the highest total export value, software experienced the fastest percentage growth rate.'
+    },
+    writingT2: {
+      title: 'Writing Task 2 Idea Studio (Robots & Jobs — Ms. Hien Topic #37)',
+      prompt: 'Topic #37 (Ms. Hien Drive): "Automation changes engineering employment—is this mainly positive or negative?" Type OR speak your PEEL idea!',
+      kws: ['automation', 'safety', 'reskilling', 'because', 'for instance', 'double-edged sword'],
+      model: 'Point: Automation improves workplace safety and efficiency. Explanation: Robots perform hazardous heavy lifting while engineers focus on innovation. Example: Automated inspection drones inspect high bridges without risking human lives.'
+    }
+  },
+  {
+    id: 6, key: 'developing', name: 'Developing Community & Vocational Hub', vn: 'Vùng Khó Khăn & Đào Tạo Nghề', icon: '🛠️',
+    biome: { sky: 0xfef3c7, ground: 0xd9f999, accent: 0xea580c, style: 'developing' },
+    mentor: 'Teacher Kien & Artisan Lan', role: 'Vocational Trainers',
+    mission: 'Support a modest developing town with clean water, break prejudice against Vocational Training (Ms. Hien Topic #13), and raise scholarships!',
+    idioms: ['make ends meet (trang trải cuộc sống)', 'learn the ropes (học nghề từ cơ bản)', 'give someone a leg up (nâng đỡ ai đó tiến lên)'],
+    scenarios: [
+      { q: '🔧 Vocational Pride (Ms. Hien Topic #13): A teenager feels embarrassed choosing culinary & electrical vocational school instead of university. Encourage them:', opts: ['Skilled trades are in huge demand—learning hands-on ropes builds a proud, well-paid career with zero debt!', 'Only university degrees matter.', 'You should quit studying.'], ans: 0, exp: 'Directly tackles Ms. Hien\'s Writing Topic #13 (Vocational Training Prejudice)!' },
+      { q: '💧 Clean Water Initiative: Volunteers install water filters for low-income families. Explain the benefit clearly:', opts: ['Clean drinking water cuts illness immediately, letting children attend school regularly instead of missing class!', 'Water is wet.', 'Poor towns have no buildings.'], ans: 0, exp: 'Clear cause-and-effect humanitarian reasoning!' }
+    ],
+    dictation: [
+      { full: 'Vocational training helps young adults master practical skills quickly.', blank: 'vocational', hint: '10 letters (đào tạo nghề)' },
+      { full: 'Micro-scholarships help modest families make ends meet.', blank: 'modest', hint: '6 letters (khiêm tốn / thu nhập thấp)' }
+    ],
+    vocabError: [
+      { type: 'vocab', q: 'In Academic Reading, "socioeconomic disparity" refers to:', opts: ['the gap in income and opportunities between rich and poor', 'a type of tropical fruit', 'a fast highway bridge', 'a music concert'], ans: 0, exp: 'High-band Sociology Reading collocation!' },
+      { type: 'error', wrong: 'Many families struggles to make ends meet during inflation.', opts: ['Change "struggles" → "struggle"', 'Change "ends" → "end"', 'Remove "Many"'], ans: 0, exp: 'Plural subject "Many families" takes "struggle".' }
+    ],
+    speaking: [
+      { part: 'Part 1', q: 'What practical hands-on skill would you like to learn?', kws: ['hands-on', 'learn the ropes', 'practical', 'useful', 'independent', 'craft'], ipa: 'Clear /r/ in "ropes" & "practical".', model: 'I would love to learn the ropes of basic electrical repair and baking—both are super practical hands-on skills that make daily life more independent.' },
+      { part: 'Part 3', q: 'How can wealthier nations genuinely help developing communities become self-reliant?', kws: ['vocational', 'education', 'clean water', 'infrastructure', 'sustainable', 'leg up'], ipa: 'Stress third syllable: in-fra-STRUC-ture.', model: 'Rather than short-term handouts, funding clean water infrastructure and vocational schools gives local youth a lasting leg up to build thriving businesses.' }
+    ],
+    writingT1: {
+      title: 'Writing Task 1 (Literacy & Vocational Enrollment)',
+      data: 'In Developing Region X, youth literacy climbed from 64% (2010) to 91% (2025), while vocational school enrollment doubled from 15% to 30%.',
+      prompt: 'Type OR speak 1 concise sentence summarizing both upward trends!',
+      kws: ['climbed', 'doubled', 'while', 'literacy', 'vocational', 'upward'],
+      model: 'Between 2010 and 2025, youth literacy climbed markedly to 91%, while vocational enrollment doubled over the same period.'
+    },
+    writingT2: {
+      title: 'Writing Task 2 Idea Studio (Vocational Prejudice — Ms. Hien Topic #13)',
+      prompt: 'Topic #13 (Ms. Hien Drive): "Why is there prejudice against vocational training, and how does it affect career choices?" Type OR speak your PEEL idea!',
+      kws: ['prejudice', 'vocational', 'employability', 'because', 'for example', 'skilled'],
+      model: 'Point: Social bias pushes students toward degrees even when vocational paths suit them better. Explanation: Families often equate prestige only with universities. Example: Skilled technicians and chefs frequently achieve faster employability than oversupplied desk majors.'
+    }
+  },
+  {
+    id: 7, key: 'peace', name: 'Peace & Humanitarian Relief Zone', vn: 'Vùng Khắc Phục Chiến Tranh & Nhân Đạo', icon: '🕊️',
+    biome: { sky: 0xdbeafe, ground: 0xe2e8f0, accent: 0xef4444, style: 'relief' },
+    mentor: 'Dr. Nadia & Volunteer Bao', role: 'Red Cross Relief Coordinator',
+    mission: 'Coordinate peaceful humanitarian aid: distribute medicine, rebuild safe classrooms for displaced children, and support wheelchair users!',
+    idioms: ['silver lining (tia hy vọng trong khó khăn)', 'stand in solidarity (đoàn kết sát cánh)', 'rebuild from scratch (xây dựng lại từ đầu)'],
+    scenarios: [
+      { q: '♿ Accessibility First: A wheelchair user arrives at the temporary medical clinic, which has a steep step. Act immediately:', opts: ['Let\'s place our portable ramp right away and widen the aisle so wheelchair users can enter safely and independently!', 'Wait outside until we finish.', 'We only help runners today.'], ans: 0, exp: 'Inclusive, dignified support for people with disabilities!' },
+      { q: '📚 Safe Classroom Tent: Displaced children arrive at the relief camp scared. Welcome them warmly:', opts: ['You are safe here! Come draw, play, and learn with our friendly teachers—every child deserves a bright future.', 'Sit quietly and do 50 exams.', 'Go back home right now.'], ans: 0, exp: 'Compassionate humanitarian communication!' }
+    ],
+    dictation: [
+      { full: 'International volunteers stand in solidarity to rebuild safe schools.', blank: 'solidarity', hint: '10 letters (tình đoàn kết)' },
+      { full: 'Accessible ramps ensure disabled citizens receive equal medical care.', blank: 'accessible', hint: '10 letters (dễ tiếp cận)' }
+    ],
+    vocabError: [
+      { type: 'vocab', q: 'In Academic Reading, "humanitarian aid" specifically refers to:', opts: ['emergency food, shelter, and medical help to save lives peacefully', 'selling luxury watches', 'building amusement parks', 'advertising fast food'], ans: 0, exp: 'Essential Global Issues Reading term!' },
+      { type: 'error', wrong: 'Volunteers works tirelessly to provide shelter for displaced families.', opts: ['Change "works" → "work"', 'Change "families" → "family"', 'Remove "to"'], ans: 0, exp: 'Plural "Volunteers" takes "work".' }
+    ],
+    speaking: [
+      { part: 'Part 2', q: 'Describe an inspiring humanitarian organization or volunteer effort you know about.', kws: ['solidarity', 'humanitarian', 'rebuild', 'accessible', 'empathy', 'hope'], ipa: 'Clear /t/ in "humanitarian" & "solidarity".', model: 'I deeply admire Red Cross medical volunteers. They stand in solidarity with families affected by disasters or conflict, providing accessible clinics and helping communities rebuild schools with hope.' },
+      { part: 'Part 3', q: 'Why is continuing education vital for children in post-conflict recovery zones?', kws: ['silver lining', 'stability', 'rebuild', 'hope', 'future', 'safe'], ipa: 'Pronounce "stability" /stəˈbɪl.ə.ti/.', model: 'Safe classrooms restore daily routine and emotional stability—acting as a true silver lining that equips young people to rebuild peaceful, prosperous societies.' }
+    ],
+    writingT1: {
+      title: 'Writing Task 1 (Humanitarian Aid Allocation Pie Chart)',
+      data: 'Global relief budget: 40% Food & Clean Water, 28% Emergency Healthcare, 20% Shelter, 12% Temporary Schools.',
+      prompt: 'Type OR speak 1 Overview highlighting the largest and smallest aid categories!',
+      kws: ['overall', 'largest', 'food', 'water', 'while', 'smallest', 'schools'],
+      model: 'Overall, food and clean water receive the largest share of relief funding, whereas temporary schooling accounts for the smallest proportion.'
+    },
+    writingT2: {
+      title: 'Writing Task 2 Idea Studio (International Cooperation & Peace)',
+      prompt: 'Topic: "Global challenges like disasters and refugee crises can only be solved through international cooperation." Type OR speak your PEEL idea!',
+      kws: ['cooperation', 'solidarity', 'resources', 'because', 'for example', 'peace'],
+      model: 'Point: Cross-border cooperation speeds up life-saving recovery. Explanation: No single affected nation has enough medical supplies and engineers alone. Example: Joint international relief teams rapidly deploy mobile hospitals and safe classrooms.'
+    }
+  },
+  {
+    id: 8, key: 'university', name: 'Future University & School', vn: 'Trường Học & Đại Học 2030', icon: '🎓',
+    biome: { sky: 0xc7d2fe, ground: 0x86efac, accent: 0x6366f1, style: 'school' },
+    mentor: 'Prof. Oliver', role: 'University Dean',
+    mission: 'Ace your 2030 Scholarship Panel, lead a University Community Project (Ms. Hien Topic #30), and mentor freshmen!',
+    idioms: ['hit the books (học hành chăm chỉ)', 'pass with flying colours (đỗ xuất sắc)', 'broaden one\'s horizons (mở rộng tầm nhìn)'],
+    scenarios: [
+      { q: '🎓 Scholarship Panel: The Dean asks why universities should include community projects (Ms. Hien Topic #30). Reply smartly:', opts: ['Community projects connect classroom theory to real civic needs, building both empathy and employability!', 'Students just want extra holidays.', 'I applied for scholarship yesterday.'], ans: 0, exp: 'Directly grounded in Ms. Hien\'s Writing Topic #30!' },
+      { q: '📖 Helping a Struggling Classmate: A freshman feels overwhelmed by IELTS Academic Reading. Give encouraging advice:', opts: ['Don\'t panic! Let\'s focus on understanding why wrong answers happened—one skill a day builds real progress!', 'Reading is impossible, give up.', 'Just memorize 10,000 random words.'], ans: 0, exp: 'Reflects Ms. Hien\'s 20-Day Reading Journey philosophy!' }
+    ],
+    dictation: [
+      { full: 'University community projects broaden students\' horizons beyond textbooks.', blank: 'horizons', hint: '8 letters (tầm nhìn)' },
+      { full: 'Hands-on internships significantly enhance graduate employability.', blank: 'employability', hint: '13 letters (khả năng tuyển dụng)' }
+    ],
+    vocabError: [
+      { type: 'vocab', q: 'In Academic Reading, "pedagogy" refers to:', opts: ['the science and method of effective teaching', 'a school cafeteria', 'a bus schedule', 'a sports trophy'], ans: 0, exp: 'Core Education Academic term!' },
+      { type: 'error', wrong: 'Universities should provide students practical work skills.', opts: ['Add "with" after "students"', 'Change "should" → "must to"', 'Remove "practical"'], ans: 0, exp: 'Provide someone WITH something.' }
+    ],
+    speaking: [
+      { part: 'Part 1', q: 'How do you usually organize your study schedule to meet deadlines?', kws: ['hit the books', 'deadline', 'planner', 'priority', 'focus', 'calm'], ipa: 'Clear /d/ in "deadline" /ˈded.laɪn/.', model: 'I break big tasks into short daily blocks and hit the books early in the morning so I meet every deadline calmly.' },
+      { part: 'Part 3', q: 'Should all high school graduates go straight to university (Ms. Hien Topic #14)?', kws: ['university', 'vocational', 'gap year', 'employability', 'suit', 'balance'], ipa: 'Stress third syllable: u-ni-VER-si-ty.', model: 'Not necessarily! While university suits academic careers, vocational training or a structured gap year can give many young people stronger practical skills.' }
+    ],
+    writingT1: {
+      title: 'Writing Task 1 (Mixed Charts — Dance Classes, Ms. Hien Drive Set 2)',
+      data: 'Pie: Private studios 48%, School halls 24%, Community halls 18%, College 10%. Bar: Ballet popular <11 yrs (600), Modern dance popular 11–16 yrs (520).',
+      prompt: 'Type OR speak 1 crisp Overview covering BOTH charts!',
+      kws: ['overall', 'private', 'studios', 'whereas', 'ballet', 'modern', 'older'],
+      model: 'Overall, private studios are the most popular venue for youth dance classes, whereas younger children favor ballet and older teens prefer modern dance.'
+    },
+    writingT2: {
+      title: 'Writing Task 2 Idea Studio (Community Projects — Ms. Hien Topic #30)',
+      prompt: 'Topic #30 (Ms. Hien Drive): "Universities should include community projects in their curriculum. Why, and what are two impacts on students?" Type OR speak your idea!',
+      kws: ['community', 'empathy', 'teamwork', 'because', 'for instance', 'broaden'],
+      model: 'Point: Campus community projects cultivate empathy and real-world teamwork. Explanation: Collaborating with diverse citizens teaches students to solve authentic problems. Example: Students tutoring underprivileged kids strengthen both communication and civic responsibility.'
+    }
+  },
+  {
+    id: 9, key: 'park', name: 'Eco Park & Marathon Boulevard', vn: 'Công Viên Xanh & Đường Chạy Marathon', icon: '🏃',
+    biome: { sky: 0xa7f3d0, ground: 0x4ade80, accent: 0x16a34a, style: 'park' },
+    mentor: 'Coach Kenji & Eco-Linh', role: 'Marathon Coach & Botanist',
+    mission: 'Run the 5K Charity Marathon, plant urban trees, and tackle Fast Food & Caffeine habits (Ms. Hien Topic #01)!',
+    idioms: ['count me in (cho tôi tham gia với)', 'keep up the pace (giữ vững nhịp độ)', 'do one\'s bit (đóng góp phần nhỏ)'],
+    scenarios: [
+      { q: '🏃 5K Marathon Teamwork: A classmate gets tired halfway across the park trail. Cheer them on:', opts: ['Hang in there! Let\'s slow down, catch our breath, and cross the finish line together!', 'You are too slow, quit now!', 'Running is more faster than walking.'], ans: 0, exp: 'Warm teamwork + phrasal verb "hang in there"!' },
+      { q: '🥗 Healthy Routine (Ms. Hien Topic #01): Your friend drinks 3 energy drinks a night and eats fast food daily. Advise them kindly:', opts: ['Daily fast food and late caffeine can disrupt your sleep cycle—let\'s swap one energy drink for water and a park walk!', 'Energy drinks are great for sleep!', 'Fast food is very biodiversity.'], ans: 0, exp: 'Directly grounded in Ms. Hien\'s Writing Task 2 Sample #01!' }
+    ],
+    dictation: [
+      { full: 'Regular jogging in green parks builds endurance and lowers stress.', blank: 'endurance', hint: '9 letters (sức bền)' },
+      { full: 'Urban eco parks safeguard bird biodiversity and cool busy streets.', blank: 'biodiversity', hint: '12 letters (đa dạng sinh học)' }
+    ],
+    vocabError: [
+      { type: 'vocab', q: 'In Academic Reading, "mitigate urban heat" means:', opts: ['make extreme city heat less severe', 'increase traffic smoke', 'cut down park trees', 'build taller highways'], ans: 0, exp: '"Mitigate" = reduce severity.' },
+      { type: 'error', wrong: 'Many students spend two hours to jog every Sunday.', opts: ['Change "to jog" → "jogging"', 'Change "hours" → "hour"', 'Change "spend" → "spends"'], ans: 0, exp: 'Spend + time + V-ing.' }
+    ],
+    speaking: [
+      { part: 'Part 1', q: 'Do you do your bit to stay healthy and protect local green parks?', kws: ['do my bit', 'jogging', 'cut down on', 'fresh air', 'unwind', 'sleep'], ipa: 'Clear /dʒ/ in "jogging" /ˈdʒɒɡ.ɪŋ/.', model: 'Yes! I do my bit by carrying a reusable bottle, cutting down on sugary caffeine drinks, and jogging in our eco park to unwind.' },
+      { part: 'Part 2', q: 'Describe a fun marathon or outdoor community event you joined or would love to join.', kws: ['count me in', 'endurance', 'keep up the pace', 'cheered', 'thrilled'], ipa: 'Voice /d/ in "cheered" and "thrilled".', model: 'When my club announced a 5K Eco Marathon, I immediately said "count me in!" Cheering crowds helped everyone keep up the pace, and crossing the finish line felt unforgettable.' }
+    ],
+    writingT1: {
+      title: 'Writing Task 1 (Park Visitors & Tree Canopy)',
+      data: 'After adding cycling paths in 2022, weekend park visitors surged from 1,200 to 3,400, while local summer temperatures dropped slightly by 1.8°C.',
+      prompt: 'Type OR speak 1 sentence connecting both changes using "while" or "meanwhile"!',
+      kws: ['surged', 'increased', 'while', 'dropped', 'visitors', 'temperatures'],
+      model: 'Following the 2022 upgrade, weekend park attendance surged nearly threefold, while summer street temperatures dropped slightly.'
+    },
+    writingT2: {
+      title: 'Writing Task 2 Idea Studio (Fast Food & Caffeine — Ms. Hien Topic #01)',
+      prompt: 'Topic #01 (Ms. Hien Drive): "Relying on fast food and caffeine makes a healthy routine hard to maintain. Do you agree?" Type OR speak your PEEL idea!',
+      kws: ['varied diet', 'sleep', 'caffeine', 'because', 'for example', 'cycle'],
+      model: 'Point: Regular caffeine use disrupts consistent sleep schedules. Explanation: Late energy drinks delay bedtime and cause morning fatigue. Example: A student using energy drinks to finish assignments often falls into a tired cycle the next day.'
+    }
+  },
+  {
+    id: 10, key: 'media', name: 'Fashion, News & Media Square', vn: 'Thời Trang, Tin Tức & Truyền Thông', icon: '👗',
+    biome: { sky: 0xf5d0fe, ground: 0xfce7f3, accent: 0xa855f7, style: 'media' },
+    mentor: 'Sofia & Journalist Minh', role: 'Eco-Designer & News Editor',
+    mission: 'Host an ethical recycled-fashion show & master Ms. Hien\'s News & Media Rebuttal Method!',
+    idioms: ['keep abreast of current affairs (cập nhật thời sự)', 'go viral (lan truyền chóng mặt)', 'word-of-mouth (truyền miệng)'],
+    scenarios: [
+      { q: '📰 News & Media Debate (Ms. Hien Drive): A friend says reading newspapers is a waste of time. Refute politely:', opts: ['Reputable journalism helps us keep abreast of current affairs and formulate well-informed opinions on policies that affect our lives!', 'Yes, only watch clickbait videos.', 'News has no bearing on anyone.'], ans: 0, exp: 'Uses exact Band 8 collocations from Ms. Hien\'s News & Media Lesson Plan!' },
+      { q: '👗 Ethical Fashion Pitch: A teammate suggests exaggerating fabric claims to sell more hoodies. Advise them:', opts: ['Deceptive ads hurt long-term trust—authentic storytelling and quality fabrics spark real word-of-mouth!', 'Let\'s lie so it goes viral.', 'Last month I have bought a hoodie.'], ans: 0, exp: 'Applies Ms. Hien\'s Marketing Speaking Guide!' }
+    ],
+    dictation: [
+      { full: 'Reading reputable news helps citizens keep abreast of current affairs.', blank: 'reputable', hint: '9 letters (uy tín, đáng tin cậy)' },
+      { full: 'Flash sales on apps often encourage unnecessary impulse buying.', blank: 'impulse', hint: '7 letters (bốc đồng)' }
+    ],
+    vocabError: [
+      { type: 'vocab', q: 'From Ms. Hien\'s Media Guide: "sensationalized news" means:', opts: ['exaggerated clickbait stories designed to shock viewers', 'factual scientific textbooks', 'quiet local libraries', 'weather forecasts'], ans: 0, exp: 'Exact vocabulary from Ms. Hien\'s News & Media Guide!' },
+      { type: 'error', wrong: 'Last month, I have bought a minimalist jacket because of an ad.', opts: ['Change "have bought" → "bought"', 'Change "minimalist" → "minimal"', 'Remove "an"'], ans: 0, exp: 'Finished past time ("Last month") requires Past Simple.' }
+    ],
+    speaking: [
+      { part: 'Part 1', q: 'How do you keep abreast of current affairs every day?', kws: ['keep abreast of', 'reputable', 'news', 'podcast', 'well-informed', 'avoid'], ipa: 'Smooth linking: "keep abreast of".', model: 'I listen to reputable morning news podcasts so I can keep abreast of current affairs without getting distracted by sensationalized clickbait.' },
+      { part: 'Part 2', q: 'Describe an advertisement or fashion brand that stood out and went viral.', kws: ['go viral', 'target audience', 'brand awareness', 'word-of-mouth', 'creative'], ipa: 'Clear /v/ in "viral" /ˈvaɪə.rəl/.', model: 'An eco-fashion brand using recycled denim went viral on YouTube. Its honest, humorous video spoke directly to its young target audience and spread fast via word-of-mouth.' }
+    ],
+    writingT1: {
+      title: 'Writing Task 1 (Media Consumption by Age)',
+      data: 'Under-25s: 68% social video, 22% online news portals, 10% print. Over-55s: 54% TV news, 31% print newspapers, 15% social video.',
+      prompt: 'Type OR speak 1 contrasting sentence comparing younger vs. older news habits!',
+      kws: ['whereas', 'contrast', 'majority', 'social', 'traditional', 'print', 'older'],
+      model: 'While the majority of under-25s rely on short social videos for news, over-55s predominantly favor traditional television and print newspapers.'
+    },
+    writingT2: {
+      title: 'Writing Task 2 Idea Studio (News & Media — Ms. Hien Rebuttal Guide)',
+      prompt: 'Topic (Ms. Hien Drive): "Some say reading news is a waste of time with no connection to daily life. To what extent do you agree?" Type OR speak your Rebuttal idea!',
+      kws: ['bearing', 'well-informed', 'although', 'policies', 'because', 'for instance'],
+      model: 'Although sensationalized clickbait can waste time, reputable journalism has a direct bearing on daily life. For instance, economic and education updates help families budget wisely and formulate well-informed opinions.'
+    }
+  },
+  {
+    id: 11, key: 'space', name: '2032 Space & Alien City', vn: 'Thành Phố Tương Lai & Người Ngoài Hành Tinh', icon: '🛸',
+    biome: { sky: 0x312e81, ground: 0x4338ca, accent: 0x22d3ee, style: 'space' },
+    mentor: 'Commander Zara & Alien Pip', role: 'Cosmic Diplomat & Friendly Alien',
+    mission: 'Welcome to 2032 Cosmic City! Meet friendly Alien Pip, debate Interstellar Contact (Ms. Hien Space Exploration Guide), and graduate Band 8.5!',
+    idioms: ['expand the frontiers of human knowledge (mở rộng ranh giới tri thức)', 'out of this world (tuyệt vời ngoài sức tưởng tượng)', 'think outside the box (tư duy đột phá)'],
+    scenarios: [
+      { q: '🛸 First Contact Protocol (Ms. Hien Space Guide): Friendly Alien Pip lands at the 2032 Plaza! Scientists debate sending deep-space beacons. State a thoughtful view:', opts: ['While interstellar contact could expand the frontiers of human knowledge, we should listen carefully first to avoid any existential threat!', 'Broadcast our passwords to every galaxy!', 'Aliens don\'t like grammar.'], ans: 0, exp: 'Directly uses Band 8.0 vocabulary from Ms. Hien\'s Space Exploration Lesson Plan!' },
+      { q: '🌟 Alien Cultural Exchange: Pip asks what makes Earth worth visiting. Share a glowing Band 8.5 answer:', opts: ['Earth\'s biodiversity, warm human solidarity, vibrant food, and creative music are truly out of this world!', 'Earth only has gridlock.', 'Nothing is interesting here.'], ans: 0, exp: 'Joyful, fluent finale uniting all 12 worlds!' }
+    ],
+    dictation: [
+      { full: 'Space research helps expand the frontiers of human knowledge.', blank: 'frontiers', hint: '9 letters (ranh giới tri thức)' },
+      { full: 'Physicists debate whether alien signals pose an existential threat.', blank: 'existential', hint: '11 letters (mang tính sinh tồn)' }
+    ],
+    vocabError: [
+      { type: 'vocab', q: 'From Ms. Hien\'s Space Guide: "extraterrestrial intelligence" means:', opts: ['intelligent civilizations originating beyond Earth', 'underground subway trains', 'desert solar panels', 'traditional rural farming'], ans: 0, exp: 'Exact term #1 from Ms. Hien\'s Space Exploration Guide!' },
+      { type: 'error', wrong: 'Scientists wants to pioneer interstellar communication by 2032.', opts: ['Change "wants" → "want"', 'Change "pioneer" → "pioneering"', 'Remove "to"'], ans: 0, exp: 'Plural "Scientists" takes "want".' }
+    ],
+    speaking: [
+      { part: 'Part 2', q: 'Describe a futuristic city or space adventure in 2032 you would love to experience.', kws: ['out of this world', 'cutting-edge', 'sustainable', 'frontiers', 'think outside the box'], ipa: 'Clear /fr/ in "frontiers" /frʌnˈtɪəz/.', model: 'Living in a 2032 Eco-Space City would be out of this world! Floating solar gardens, zero-emission sky shuttles, and international labs would expand the frontiers of human knowledge.' },
+      { part: 'Part 3', q: 'Should humanity actively send messages to contact extraterrestrial life (Ms. Hien Space Guide)?', kws: ['extraterrestrial', 'existential threat', 'frontiers', 'cautious', 'technological superiority'], ipa: 'Clear syllable stress: ex-tra-ter-RES-tri-al.', model: 'While pioneering interstellar communication could unlock immense scientific breakthroughs, I favor caution because contacting a civilization with far greater technological superiority could pose an existential threat.' }
+    ],
+    writingT1: {
+      title: 'Writing Task 1 (Global Space Budget 2020–2032)',
+      data: 'Satellite Climate Monitoring rose from 25% to 48% of space budgets, Deep Space Probes stayed steady around 22%, while Commercial Launches climbed from 15% to 30%.',
+      prompt: 'Type OR speak 1 sharp Overview sentence summarizing how space spending shifted!',
+      kws: ['overall', 'climate', 'monitoring', 'climbed', 'steady', 'while'],
+      model: 'Overall, climate-monitoring satellites and commercial launches grew substantially in budget share, while deep-space exploration remained relatively steady.'
+    },
+    writingT2: {
+      title: 'Writing Task 2 Idea Studio (Space Contact — Ms. Hien Drive Lesson)',
+      prompt: 'Topic (Ms. Hien Drive): "Some want to send messages to alien life; others warn it is too dangerous. Discuss both views & give your opinion." Type OR speak your stance!',
+      kws: ['frontiers', 'existential threat', 'technological superiority', 'while', 'caution', 'opinion'],
+      model: 'While proponents argue interstellar contact could expand the frontiers of human knowledge, I side with cautious scientists: broadcasting our location to civilizations with technological superiority could pose an irreversible existential threat.'
+    }
+  }
+];
+
+/* Build exactly 10 crisp tasks per world (12 × 10 = 120 Tasks Total!) */
+function buildWorldTasks(w) {
+  const tasks = [];
+  // 2 Real-Life Scenarios
+  w.scenarios.forEach((s, i) => {
+    const opts = s.opts.map((t, idx) => ({ t, ok: idx === s.ans }));
+    const rot = opts.map((_, idx) => opts[(idx + w.id + i) % opts.length]);
+    tasks.push({ id: `${w.key}_sc_${i}`, type: 'scenario', label: 'Real-Life Scenario', coins: 35, prompt: s.q, options: rot.map(o => o.t), answer: rot.find(o => o.ok).t, explain: s.exp });
+  });
+  // 2 Listening Dictation
+  w.dictation.forEach((d, i) => {
+    const blanked = d.full.replace(new RegExp(d.blank.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), '________');
+    tasks.push({ id: `${w.key}_ld_${i}`, type: 'dictation', label: 'Listening Dictation', coins: 35, full: d.full, blanked, target: d.blank, hint: d.hint });
+  });
+  // 2 Vocab & Error Fix
+  w.vocabError.forEach((ve, i) => {
+    const opts = ve.opts.map((t, idx) => ({ t, ok: idx === ve.ans }));
+    const rot = opts.map((_, idx) => opts[(idx + w.id + i + 1) % opts.length]);
+    tasks.push({ id: `${w.key}_ve_${i}`, type: ve.type === 'error' ? 'error_fix' : 'vocab_quiz', label: ve.type === 'error' ? 'Error Fix' : 'Academic Vocab', coins: 30, wrong: ve.wrong || '', prompt: ve.q || '', options: rot.map(o => o.t), answer: rot.find(o => o.ok).t, explain: ve.exp });
+  });
+  // 2 IELTS Speaking Mic Interviews
+  w.speaking.forEach((sp, i) => {
+    tasks.push({ id: `${w.key}_sp_${i}`, type: 'speaking', label: `Speaking ${sp.part}`, coins: 50, part: sp.part, question: sp.q, keywords: sp.kws, ipaFocus: sp.ipa, model: sp.model });
+  });
+  // 1 Writing Task 1 (Type OR Speak Overview/Trend Idea!)
+  tasks.push({ id: `${w.key}_wt1`, type: 'writing', label: 'Writing Task 1', coins: 45, wt: 1, title: w.writingT1.title, data: w.writingT1.data, prompt: w.writingT1.prompt, keywords: w.writingT1.kws, model: w.writingT1.model });
+  // 1 Writing Task 2 (Type OR Speak PEEL Idea!)
+  tasks.push({ id: `${w.key}_wt2`, type: 'writing', label: 'Writing Task 2', coins: 45, wt: 2, title: w.writingT2.title, data: '', prompt: w.writingT2.prompt, keywords: w.writingT2.kws, model: w.writingT2.model });
+  return tasks; // Exactly 10 tasks!
+}
+
+const ALL_WORLD_TASKS = WORLDS_DATA.map(w => buildWorldTasks(w));
+
+/* ==========================================================================
+   2. STATE & PERSISTENCE
+   ========================================================================== */
+const SAVE_KEY = 'ilcity_miss_hien_v4_12worlds';
+const DEFAULT_STATE = {
+  created: false, name: 'Alex', gender: 'Female', personality: 'Creative',
+  skin: SKIN_TONES[0], hair: HAIR_COLORS[0], shirt: SHIRT_COLORS[0],
+  coins: 150, streak: 0, activeWorld: 0,
+  completedTasks: {}, citizenTips: {}, ownedItems: [],
+  equipped: { hat: null, outfit: null, jewelry: null }
+};
+
+let state = loadState();
+function loadState() {
+  try {
+    const raw = localStorage.getItem(SAVE_KEY);
+    if (raw) {
+      const p = JSON.parse(raw);
+      return { ...DEFAULT_STATE, ...p, completedTasks: p.completedTasks || {}, citizenTips: p.citizenTips || {}, ownedItems: p.ownedItems || [], equipped: { ...DEFAULT_STATE.equipped, ...(p.equipped || {}) } };
+    }
+  } catch (e) {}
+  return JSON.parse(JSON.stringify(DEFAULT_STATE));
+}
+function saveState() { try { localStorage.setItem(SAVE_KEY, JSON.stringify(state)); } catch (e) {} }
+function getWorldDone(wIdx) { return ALL_WORLD_TASKS[wIdx].filter(t => state.completedTasks[t.id]).length; }
+function getTotalDone() { return Object.keys(state.completedTasks).length; }
+function getEstimatedBand() { return Math.min(8.5, 4.5 + Math.floor(getTotalDone() / 10) * 0.5).toFixed(1); }
+
+/* ==========================================================================
+   3. GENTLE WEB AUDIO MUSIC JUKEBOX (TACO RAIN, ALONE CHILL, LO-FI, SUNNY)
+      + SFX + TTS + DUAL-MODE REAL VOICE RECORDER!
+   ========================================================================== */
+let audioCtx = null;
+function getAudioCtx() {
+  if (!audioCtx) { const AC = window.AudioContext || window.webkitAudioContext; if (AC) audioCtx = new AC(); }
+  if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
+  return audioCtx;
+}
+function playTone(freq, dur = 0.12, type = 'sine', vol = 0.11, delay = 0) {
+  const ctx = getAudioCtx(); if (!ctx) return;
+  try {
+    const o = ctx.createOscillator(), g = ctx.createGain();
+    o.type = type; o.frequency.setValueAtTime(freq, ctx.currentTime + delay);
+    g.gain.setValueAtTime(vol, ctx.currentTime + delay);
+    g.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + delay + dur);
+    o.connect(g); g.connect(ctx.destination);
+    o.start(ctx.currentTime + delay); o.stop(ctx.currentTime + delay + dur);
+  } catch (e) {}
+}
+function sfxJump() { playTone(330, 0.09, 'triangle', 0.09); playTone(520, 0.11, 'triangle', 0.07, 0.05); }
+function sfxCorrect() { playTone(523, 0.11, 'triangle', 0.12); playTone(659, 0.11, 'triangle', 0.12, 0.08); playTone(784, 0.18, 'triangle', 0.12, 0.16); }
+function sfxWrong() { playTone(230, 0.16, 'sawtooth', 0.07); playTone(185, 0.18, 'sawtooth', 0.07, 0.1); }
+function sfxBuy() { playTone(660, 0.1, 'sine', 0.11); playTone(880, 0.13, 'sine', 0.11, 0.08); playTone(1046, 0.2, 'sine', 0.11, 0.16); }
+
+/* 4 Cozy Soft Synthesized Background Tracks (Low study-friendly volume!) */
+const MUSIC_TRACKS = [
+  { id: 'tacos', name: '🌮 Taco Rain Bounce (Roblox Style)', bpm: 132, wave: 'triangle', notes: [523, 659, 784, 659, 880, 784, 659, 587, 523, 587, 659, 784, 659, 523, 587, 493] },
+  { id: 'alone', name: '🎧 Alone Chill Synth (Soft EDM)', bpm: 112, wave: 'sine', notes: [392, 493, 587, 784, 659, 587, 493, 440, 392, 440, 493, 659, 587, 493, 440, 392] },
+  { id: 'lofi', name: '☕ Lo-Fi Study Breeze', bpm: 84, wave: 'sine', notes: [349, 440, 523, 659, 587, 493, 440, 392, 329, 392, 493, 587, 523, 440, 392, 349] },
+  { id: 'sunny', name: '🌸 Sunny Campus Walk', bpm: 108, wave: 'triangle', notes: [440, 554, 659, 880, 784, 659, 554, 493, 440, 493, 554, 659, 740, 659, 554, 440] }
+];
+let musicState = { playing: false, trackIdx: 0, step: 0, volume: 0.28, ducked: false, timer: null };
+
+function startMusicLoop() {
+  stopMusicLoop();
+  musicState.playing = true;
+  const track = MUSIC_TRACKS[musicState.trackIdx];
+  const stepMs = Math.round((60000 / track.bpm) / 2);
+  musicState.timer = setInterval(() => {
+    if (!musicState.playing) return;
+    const freq = track.notes[musicState.step % track.notes.length];
+    const v = musicState.volume * (musicState.ducked ? 0.18 : 0.14);
+    if (v > 0.004) {
+      playTone(freq, stepMs / 1000 * 1.4, track.wave, v);
+      if (musicState.step % 4 === 0) playTone(freq / 2, stepMs / 1000 * 2.5, 'sine', v * 0.7);
+    }
+    musicState.step++;
+  }, stepMs);
+  updateMusicUI();
+}
+function stopMusicLoop() {
+  if (musicState.timer) { clearInterval(musicState.timer); musicState.timer = null; }
+  musicState.playing = false;
+  updateMusicUI();
+}
+function updateMusicUI() {
+  const icon = document.getElementById('music-btn-icon');
+  const pp = document.getElementById('btn-music-playpause');
+  if (icon) icon.textContent = musicState.playing ? '🎶' : '🎵';
+  if (pp) pp.textContent = musicState.playing ? '⏸ Pause' : '▶ Play';
+  const wrap = document.getElementById('music-tracks');
+  if (wrap) {
+    wrap.innerHTML = MUSIC_TRACKS.map((tr, i) => `
+      <button data-tidx="${i}" type="button" class="m-trk btn-pop w-full text-left px-2.5 py-1.5 rounded-xl text-[11px] font-bold border ${i === musicState.trackIdx ? 'bg-pink-50 border-pink-400 text-pink-700' : 'bg-white border-slate-200 text-slate-600'}">${tr.name}</button>
+    `).join('');
+    wrap.querySelectorAll('.m-trk').forEach(b => b.addEventListener('click', () => {
+      musicState.trackIdx = Number(b.dataset.tidx); musicState.step = 0; startMusicLoop();
+    }));
+  }
+}
+
+function speakEnglish(text, rate = 0.95) {
+  if (!('speechSynthesis' in window)) return;
+  try {
+    musicState.ducked = true;
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'en-GB'; u.rate = rate; u.pitch = 1.04;
+    u.onend = () => { musicState.ducked = false; };
+    u.onerror = () => { musicState.ducked = false; };
+    window.speechSynthesis.speak(u);
+  } catch (e) { musicState.ducked = false; }
+}
+
+function copyTextSafe(text) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(() => showToast('📋 Copied sample!', 'success')).catch(() => fallbackCopy(text));
+  } else { fallbackCopy(text); }
+}
+function fallbackCopy(text) {
+  const ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); showToast('📋 Copied sample!', 'success'); } catch (e) {}
+  ta.remove();
+}
+
+function showToast(msg, tone = 'info') {
+  const c = document.getElementById('toast-container');
+  const cols = { info: 'bg-slate-800 text-white border-slate-600', success: 'bg-emerald-600 text-white border-emerald-400', coin: 'bg-amber-500 text-white border-amber-300', error: 'bg-rose-600 text-white border-rose-400' };
+  const el = document.createElement('div');
+  el.className = `${cols[tone] || cols.info} border-2 px-4 py-2 rounded-2xl shadow-xl text-xs font-bold transition-all duration-300 max-w-xs`;
+  el.textContent = msg; c.appendChild(el);
+  setTimeout(() => { el.style.opacity = '0'; el.style.transform = 'translateX(20px)'; }, 2500);
+  setTimeout(() => el.remove(), 2900);
+}
+
+/* ==========================================================================
+   4. DUAL-MODE VOICE RECORDER (MediaRecorder Audio Playback + Speech-to-Text)
+   Guarantees visible recording status, real audio playback & clear fallback!
+   ========================================================================== */
+let activeMediaRecorder = null, activeAudioChunks = [], activeRecStream = null, activeSpeechRec = null, recSeconds = 0, recInterval = null;
+
+function stopAllRecording() {
+  musicState.ducked = false;
+  if (recInterval) { clearInterval(recInterval); recInterval = null; }
+  if (activeMediaRecorder && activeMediaRecorder.state !== 'inactive') { try { activeMediaRecorder.stop(); } catch (e) {} }
+  if (activeRecStream) { activeRecStream.getTracks().forEach(tr => tr.stop()); activeRecStream = null; }
+  if (activeSpeechRec) { try { activeSpeechRec.stop(); } catch (e) {} activeSpeechRec = null; }
+}
+
+async function toggleDualRecorder(btnEl, statusEl, textAreaEl, audioWrapEl) {
+  if (activeMediaRecorder && activeMediaRecorder.state === 'recording') {
+    stopAllRecording();
+    btnEl.innerHTML = '🎙️ Record Voice (Ghi âm)';
+    btnEl.classList.remove('bg-slate-800'); btnEl.classList.add('bg-rose-500');
+    statusEl.textContent = '✅ Recording saved! Listen back below or click Check Score.';
+    return;
+  }
+
+  stopAllRecording();
+  musicState.ducked = true;
+  recSeconds = 0;
+  statusEl.classList.remove('hidden');
+  statusEl.textContent = '🎤 Requesting microphone access...';
+
+  let startedAudio = false;
+  let startedSTT = false;
+
+  // 1) Try Real Audio Recording (MediaRecorder) so students can play back their own voice!
+  if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia && typeof MediaRecorder !== 'undefined') {
+    try {
+      activeRecStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      activeAudioChunks = [];
+      activeMediaRecorder = new MediaRecorder(activeRecStream);
+      activeMediaRecorder.ondataavailable = ev => { if (ev.data.size > 0) activeAudioChunks.push(ev.data); };
+      activeMediaRecorder.onstop = () => {
+        if (activeAudioChunks.length > 0) {
+          const blob = new Blob(activeAudioChunks, { type: 'audio/webm' });
+          const url = URL.createObjectURL(blob);
+          audioWrapEl.classList.remove('hidden');
+          audioWrapEl.innerHTML = `<div class="text-[11px] font-bold text-indigo-700 mb-1">🔊 Your Recorded Voice (Listen &amp; Self-Check):</div><audio controls src="${url}" class="w-full h-8"></audio>`;
+        }
+      };
+      activeMediaRecorder.start();
+      startedAudio = true;
+    } catch (err) {
+      startedAudio = false;
+    }
+  }
+
+  // 2) Simultaneously try Web Speech Recognition for live transcript
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (SR) {
+    try {
+      activeSpeechRec = new SR();
+      activeSpeechRec.lang = 'en-US';
+      activeSpeechRec.continuous = true;
+      activeSpeechRec.interimResults = false;
+      activeSpeechRec.onresult = ev => {
+        for (let i = ev.resultIndex; i < ev.results.length; i++) {
+          if (ev.results[i].isFinal) {
+            textAreaEl.value = (textAreaEl.value ? textAreaEl.value + ' ' : '') + ev.results[i][0].transcript.trim();
+          }
+        }
+      };
+      activeSpeechRec.onerror = () => {};
+      activeSpeechRec.start();
+      startedSTT = true;
+    } catch (e) { startedSTT = false; }
+  }
+
+  if (startedAudio || startedSTT) {
+    btnEl.innerHTML = '<span class="rec-dot">⏹️ Stop Recording (00:00)</span>';
+    btnEl.classList.remove('bg-rose-500'); btnEl.classList.add('bg-slate-800');
+    statusEl.textContent = startedAudio && startedSTT
+      ? '🔴 Recording audio + live English speech-to-text! Speak clearly, then click Stop.'
+      : startedAudio
+        ? '🔴 Recording your voice! Click Stop to listen back (also type keywords below for Band scoring).'
+        : '🔴 Listening for English speech-to-text! Speak clearly, then click Stop.';
+    recInterval = setInterval(() => {
+      recSeconds++;
+      const mm = String(Math.floor(recSeconds / 60)).padStart(2, '0');
+      const ss = String(recSeconds % 60).padStart(2, '0');
+      btnEl.innerHTML = `<span class="rec-dot">⏹️ Stop (${mm}:${ss})</span>`;
+    }, 1000);
+  } else {
+    musicState.ducked = false;
+    statusEl.innerHTML = '⚠️ <b>Mic permission is restricted inside this preview frame</b> — when published on <b>github.io</b>, real voice recording + speech-to-text run natively! Right now, you can type your ideas or click <b>👁️ Show Sample</b> to shadow &amp; practice.';
+  }
+}
+
+function diagnoseResponse(text, kws, ipaFocus = '') {
+  const words = text.trim().split(/\s+/).filter(Boolean);
+  const lower = text.toLowerCase();
+  const slips = [];
+  if (/\b(\w+)\s+\1\b/i.test(text)) slips.push('Repeated word detected — pause cleanly or vary vocabulary.');
+  if (/\benjoy\s+to\s+\w+/i.test(text)) slips.push('Grammar slip: Use "enjoy + V-ing" (not "enjoy to").');
+  if (/\bmore\s+(better|faster|cheaper|quieter)\b/i.test(text)) slips.push('Double comparative — remove "more".');
+  if (/\b(gridlocks|informations|furnitures|transportations)\b/i.test(text)) slips.push('Uncountable noun — remove "-s".');
+  if (/\balthough\b.*\bbut\b/i.test(text)) slips.push('Never combine "Although" and "but" in one sentence.');
+  if (/\bwelcome living room\b/i.test(text)) slips.push('Use adjective "welcoming living room".');
+  if (words.length < 12) slips.push('Try expanding with "because..." + "for example..." for Band 7.0+.');
+  const matched = kws.filter(k => lower.includes(k.toLowerCase()));
+  let score = 5.5 + (words.length >= 12 ? 0.5 : 0) + (words.length >= 22 ? 0.5 : 0) + (matched.length >= 1 ? 0.5 : 0) + (matched.length >= 2 ? 0.5 : 0) + (slips.length === 0 ? 0.5 : 0);
+  return { wordCount: words.length, matched, slips, band: Math.min(8.5, score).toFixed(1), ipaFocus };
+}
+
+/* ==========================================================================
+   5. SPACIOUS 3D LIVING WORLD (CROSSROADS, 50 DIVERSE CITIZENS, 12 BIOMES!)
+   ========================================================================== */
+let scene, camera, renderer, biomeGroup, groundMesh, seaMesh;
+let playerRig, playerParts = {}, playerWearablesGroup, floatingPetMesh = null;
+let mentorNPC = null, citizenEntities = [], movingCars = [], clouds = [];
+let clock = new THREE.Clock(), animFrameId = null;
+
+const playerState = { x: 0, y: 0, z: 16, vy: 0, rotY: Math.PI, onGround: true, walkPhase: 0, speed: 17, sprinting: false };
+const keys = { up: false, down: false, left: false, right: false };
+let camYaw = 0, camPitch = 0.36, camDist = 16;
+let isDragging = false, lastMouse = { x: 0, y: 0 }, nearMentor = false;
+
+function makeSignTexture(title, subtitle, bg1 = '#0ea5e9', bg2 = '#6366f1') {
+  const c = document.createElement('canvas'); c.width = 512; c.height = 160;
+  const ctx = c.getContext('2d');
+  const g = ctx.createLinearGradient(0, 0, 512, 160); g.addColorStop(0, bg1); g.addColorStop(1, bg2);
+  ctx.fillStyle = g; ctx.fillRect(0, 0, 512, 160);
+  ctx.strokeStyle = '#fef08a'; ctx.lineWidth = 10; ctx.strokeRect(8, 8, 496, 144);
+  ctx.fillStyle = '#ffffff'; ctx.font = 'bold 46px Fredoka, Inter, sans-serif'; ctx.textAlign = 'center';
+  ctx.fillText(title, 256, 74);
+  ctx.fillStyle = '#fef08a'; ctx.font = 'bold 26px Inter, sans-serif';
+  ctx.fillText(subtitle, 256, 122);
+  const tex = new THREE.CanvasTexture(c); tex.needsUpdate = true; return tex;
+}
+
+/* High-Resolution 256x256 Super Cute Expressive Faces (Normal, Glasses, Baby, Alien) */
+const FACE_CACHE = {};
+function getFaceTex(kind = 'cute') {
+  if (FACE_CACHE[kind]) return FACE_CACHE[kind];
+  const c = document.createElement('canvas'); c.width = 256; c.height = 256;
+  const ctx = c.getContext('2d');
+  ctx.clearRect(0, 0, 256, 256);
+
+  if (kind === 'alien') {
+    // Adorable 3-eyed friendly alien smile!
+    ctx.fillStyle = '#0f172a';
+    [[74, 108], [182, 108], [128, 66]].forEach(([x, y]) => {
+      ctx.beginPath(); ctx.ellipse(x, y, 18, 22, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#67e8f9'; ctx.beginPath(); ctx.arc(x - 5, y - 6, 7, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#0f172a';
+    });
+    ctx.strokeStyle = '#0f172a'; ctx.lineWidth = 8; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.arc(128, 152, 26, 0.15 * Math.PI, 0.85 * Math.PI); ctx.stroke();
+  } else {
+    // Big sparkly kawaii Roblox eyes
+    ctx.fillStyle = '#1e293b';
+    ctx.beginPath(); ctx.ellipse(82, 106, 20, 26, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.ellipse(174, 106, 20, 26, 0, 0, Math.PI * 2); ctx.fill();
+    // Large double eye sparkles
+    ctx.fillStyle = '#ffffff';
+    ctx.beginPath(); ctx.arc(74, 94, 8.5, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(166, 94, 8.5, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(90, 118, 4, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(182, 118, 4, 0, Math.PI * 2); ctx.fill();
+    // Soft eyebrows
+    ctx.strokeStyle = '#334155'; ctx.lineWidth = 6; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(60, 68); ctx.quadraticCurveTo(82, 58, 104, 70); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(152, 70); ctx.quadraticCurveTo(174, 58, 196, 68); ctx.stroke();
+    // Rosy kawaii blush
+    ctx.fillStyle = '#fb7185'; ctx.globalAlpha = 0.55;
+    ctx.beginPath(); ctx.ellipse(48, 146, 22, 13, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.ellipse(208, 146, 22, 13, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.globalAlpha = 1;
+    // Cute mouth
+    ctx.strokeStyle = '#334155'; ctx.lineWidth = 8;
+    if (kind === 'baby') {
+      ctx.fillStyle = '#f472b6'; ctx.beginPath(); ctx.arc(128, 158, 14, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(128, 158, 8, 0, Math.PI * 2); ctx.stroke();
+    } else {
+      ctx.beginPath(); ctx.arc(128, 144, 24, 0.16 * Math.PI, 0.84 * Math.PI); ctx.stroke();
+    }
+    if (kind === 'glasses') {
+      ctx.strokeStyle = '#1e293b'; ctx.lineWidth = 6;
+      ctx.strokeRect(52, 78, 60, 56); ctx.strokeRect(144, 78, 60, 56);
+      ctx.beginPath(); ctx.moveTo(112, 104); ctx.lineTo(144, 104); ctx.stroke();
+    }
+  }
+  const tex = new THREE.CanvasTexture(c); tex.needsUpdate = true; FACE_CACHE[kind] = tex; return tex;
+}
+
+function createDiverseCharacter({ skinHex, hairHex, shirtHex, pantsHex = 0x334155, faceKind = 'cute', roleType = 'standard', scale = 1 }) {
+  const root = new THREE.Group();
+  const skinMat = new THREE.MeshStandardMaterial({ color: skinHex, roughness: 0.62 });
+  const hairMat = new THREE.MeshStandardMaterial({ color: hairHex, roughness: 0.55 });
+  const shirtMat = new THREE.MeshStandardMaterial({ color: shirtHex, roughness: 0.55 });
+  const pantsMat = new THREE.MeshStandardMaterial({ color: pantsHex, roughness: 0.7 });
+
+  const torso = new THREE.Mesh(new THREE.BoxGeometry(1.12, 1.2, 0.66), shirtMat);
+  torso.position.y = 1.6; torso.castShadow = true; root.add(torso);
+  const stripe = new THREE.Mesh(new THREE.BoxGeometry(0.76, 0.22, 0.69), new THREE.MeshStandardMaterial({ color: 0xffffff }));
+  stripe.position.set(0, 1.72, 0); root.add(stripe);
+
+  // Pregnant maternity silhouette
+  if (roleType === 'pregnant') {
+    const bump = new THREE.Mesh(new THREE.SphereGeometry(0.42, 10, 10), shirtMat);
+    bump.position.set(0, 1.38, 0.34); root.add(bump);
+  }
+
+  // Head with crisp 256x256 cute face
+  const headGroup = new THREE.Group(); headGroup.position.set(0, 2.75, 0);
+  const head = new THREE.Mesh(new THREE.BoxGeometry(1.08, 1.0, 1.02), skinMat); head.castShadow = true; headGroup.add(head);
+  const facePlane = new THREE.Mesh(new THREE.PlaneGeometry(0.98, 0.94), new THREE.MeshBasicMaterial({ map: getFaceTex(faceKind), transparent: true }));
+  facePlane.position.set(0, 0, 0.515); headGroup.add(facePlane);
+
+  if (faceKind === 'alien') {
+    [-0.3, 0.3].forEach(ax => {
+      const ant = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.55, 6), skinMat); ant.position.set(ax, 0.72, 0);
+      const tip = new THREE.Mesh(new THREE.SphereGeometry(0.12, 8, 8), new THREE.MeshBasicMaterial({ color: 0x22d3ee })); tip.position.set(ax, 1.0, 0);
+      headGroup.add(ant, tip);
+    });
+  } else {
+    const hTop = new THREE.Mesh(new THREE.BoxGeometry(1.16, 0.36, 1.12), hairMat); hTop.position.set(0, 0.48, -0.02); headGroup.add(hTop);
+    const hBack = new THREE.Mesh(new THREE.BoxGeometry(1.14, 0.78, 0.32), hairMat); hBack.position.set(0, 0.08, -0.45); headGroup.add(hBack);
+  }
+
+  if (roleType === 'worker') {
+    const helmet = new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.68, 0.32, 12), new THREE.MeshStandardMaterial({ color: 0xfacc15 }));
+    helmet.position.y = 0.68; headGroup.add(helmet);
+  }
+  root.add(headGroup);
+
+  const armGeo = new THREE.BoxGeometry(0.4, 1.06, 0.42); armGeo.translate(0, -0.44, 0);
+  const leftArm = new THREE.Mesh(armGeo, shirtMat); leftArm.position.set(-0.8, 2.1, 0);
+  const rightArm = new THREE.Mesh(armGeo, shirtMat); rightArm.position.set(0.8, 2.1, 0);
+
+  if (roleType === 'elder') {
+    const cane = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 1.35, 6), new THREE.MeshStandardMaterial({ color: 0x78350f }));
+    cane.position.set(0, -1.1, 0.28); rightArm.add(cane);
+  }
+
+  const legGeo = new THREE.BoxGeometry(0.46, 0.96, 0.48); legGeo.translate(0, -0.48, 0);
+  const leftLeg = new THREE.Mesh(legGeo, pantsMat); leftLeg.position.set(-0.29, 0.98, 0);
+  const rightLeg = new THREE.Mesh(legGeo, pantsMat); rightLeg.position.set(0.29, 0.98, 0);
+  root.add(leftArm, rightArm, leftLeg, rightLeg);
+
+  // Cute 3D Wheelchair for wheelchair users!
+  if (roleType === 'wheelchair') {
+    const wcMat = new THREE.MeshStandardMaterial({ color: 0x38bdf8, metalness: 0.4 });
+    const seat = new THREE.Mesh(new THREE.BoxGeometry(1.3, 0.16, 1.1), new THREE.MeshStandardMaterial({ color: 0x1e293b }));
+    seat.position.set(0, 0.9, 0.1); root.add(seat);
+    [-0.74, 0.74].forEach(wx => {
+      const wheel = new THREE.Mesh(new THREE.TorusGeometry(0.55, 0.08, 8, 18), wcMat);
+      wheel.rotation.y = Math.PI / 2; wheel.position.set(wx, 0.58, 0); root.add(wheel);
+    });
+    leftLeg.rotation.x = -1.2; rightLeg.rotation.x = -1.2;
+  }
+
+  const wearables = new THREE.Group(); root.add(wearables);
+  root.scale.setScalar(scale);
+  return { root, torso, stripe, leftArm, rightArm, leftLeg, rightLeg, wearables, skinMat, hairMat, shirtMat, roleType };
+}
+
+function updatePlayerAppearance() {
+  if (!playerParts.skinMat) return;
+  playerParts.skinMat.color.set(state.skin);
+  playerParts.hairMat.color.set(state.hair);
+  const eqOut = SHOP_ITEMS.find(i => i.id === state.equipped.outfit);
+  if (eqOut) { playerParts.shirtMat.color.setHex(eqOut.color); playerParts.stripe.material.color.setHex(eqOut.accent || 0xffffff); }
+  else { playerParts.shirtMat.color.set(state.shirt); playerParts.stripe.material.color.setHex(0xffffff); }
+  while (playerWearablesGroup.children.length > 0) playerWearablesGroup.remove(playerWearablesGroup.children[0]);
+  floatingPetMesh = null;
+
+  const eqHat = SHOP_ITEMS.find(i => i.id === state.equipped.hat);
+  if (eqHat) {
+    const hg = new THREE.Group(); hg.position.set(0, 3.38, 0);
+    if (eqHat.id === 'hat_grad') { const t = new THREE.Mesh(new THREE.BoxGeometry(1.48, 0.1, 1.48), new THREE.MeshStandardMaterial({ color: 0x0f172a })); t.position.y = 0.15; hg.add(t); }
+    else if (eqHat.id === 'hat_crown') { hg.add(new THREE.Mesh(new THREE.BoxGeometry(1.06, 0.28, 1.06), new THREE.MeshStandardMaterial({ color: 0xfacc15 }))); }
+    else if (eqHat.id === 'hat_bunny') { [-0.3, 0.3].forEach(x => { const e = new THREE.Mesh(new THREE.BoxGeometry(0.24, 0.88, 0.22), new THREE.MeshStandardMaterial({ color: 0xffffff })); e.position.set(x, 0.44, 0); hg.add(e); }); }
+    else if (eqHat.id === 'hat_halo') { const h = new THREE.Mesh(new THREE.TorusGeometry(0.56, 0.07, 10, 24), new THREE.MeshBasicMaterial({ color: 0xfde047 })); h.rotation.x = Math.PI / 2; h.position.y = 0.38; hg.add(h); }
+    else if (eqHat.id === 'hat_visor') { const v = new THREE.Mesh(new THREE.BoxGeometry(1.1, 0.28, 0.22), new THREE.MeshBasicMaterial({ color: 0x22d3ee })); v.position.set(0, -0.58, 0.5); hg.add(v); }
+    else if (eqHat.id === 'hat_beret') { const b = new THREE.Mesh(new THREE.CylinderGeometry(0.66, 0.55, 0.22, 14), new THREE.MeshStandardMaterial({ color: 0xe11d48 })); b.rotation.z = 0.16; b.position.y = 0.12; hg.add(b); }
+    playerWearablesGroup.add(hg);
+  }
+  const eqJew = SHOP_ITEMS.find(i => i.id === state.equipped.jewelry);
+  if (eqJew) {
+    if (eqJew.id === 'jew_wings') { [-1, 1].forEach(s => { const w = new THREE.Mesh(new THREE.BoxGeometry(0.98, 0.72, 0.12), new THREE.MeshStandardMaterial({ color: 0xfde047 })); w.position.set(s * 0.76, 1.9, -0.45); w.rotation.y = s * -0.35; playerWearablesGroup.add(w); }); }
+    else if (eqJew.id === 'jew_pack') { const p = new THREE.Mesh(new THREE.BoxGeometry(0.88, 0.95, 0.45), new THREE.MeshStandardMaterial({ color: 0xfb7185 })); p.position.set(0, 1.65, -0.52); playerWearablesGroup.add(p); }
+    else if (eqJew.id === 'jew_necklace') { const g = new THREE.Mesh(new THREE.OctahedronGeometry(0.22), new THREE.MeshStandardMaterial({ color: 0x38bdf8 })); g.position.set(0, 2.08, 0.42); playerWearablesGroup.add(g); }
+    else if (eqJew.id === 'jew_aura') { const a = new THREE.Mesh(new THREE.RingGeometry(0.95, 1.28, 28), new THREE.MeshBasicMaterial({ color: 0x22d3ee, side: THREE.DoubleSide })); a.rotation.x = -Math.PI / 2; a.position.y = 0.08; playerWearablesGroup.add(a); }
+    else if (eqJew.id === 'jew_corgi') {
+      const pet = new THREE.Group();
+      pet.add(new THREE.Mesh(new THREE.BoxGeometry(0.75, 0.48, 0.5), new THREE.MeshStandardMaterial({ color: 0xf59e0b })));
+      const head = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.46, 0.48), new THREE.MeshStandardMaterial({ color: 0xf59e0b })); head.position.set(0.42, 0.22, 0); pet.add(head);
+      pet.position.set(1.55, 1.35, -0.5); playerWearablesGroup.add(pet); floatingPetMesh = pet;
+    }
+  }
+}
+
+/* 50 Diverse Society Citizens Generator! */
+const CITIZEN_ROLES = [
+  { role: 'Pregnant Mom', type: 'pregnant', face: 'cute', scale: 1, shirt: 0xf9a8d4, greet: 'Hi {name}! Thanks for helping expectant moms!' },
+  { role: 'Wheelchair Athlete', type: 'wheelchair', face: 'cute', scale: 1, shirt: 0x38bdf8, greet: 'Hey {name}! Accessible ramps help everyone thrive!' },
+  { role: 'Elderly Grandpa', type: 'elder', face: 'glasses', scale: 0.96, shirt: 0x94a3b8, greet: 'Good day, {name}! Take your time and study well!' },
+  { role: 'Elderly Grandma', type: 'elder', face: 'glasses', scale: 0.94, shirt: 0xc084fc, greet: 'Hello dear {name}! Come catch up over tea!' },
+  { role: 'Nursery Toddler', type: 'standard', face: 'baby', scale: 0.56, shirt: 0xfde047, greet: 'Hewo {name}! Let\'s read a storybook!' },
+  { role: 'Little Baby', type: 'standard', face: 'baby', scale: 0.52, shirt: 0xfbcfe8, greet: 'Giggle! Hi {name}!' },
+  { role: 'Construction Worker', type: 'worker', face: 'cute', scale: 1.04, shirt: 0xf97316, greet: 'Hey {name}! Hard work builds great cities!' },
+  { role: 'Civil Servant', type: 'standard', face: 'glasses', scale: 1, shirt: 0x1e3a8a, greet: 'Welcome {name}! Public services raise living standards!' },
+  { role: 'English Teacher', type: 'standard', face: 'glasses', scale: 1, shirt: 0x6366f1, greet: 'Hi {name}! Practice shadowing Band 7.5+ samples!' },
+  { role: 'Office Commuter', type: 'standard', face: 'cute', scale: 1, shirt: 0x0ea5e9, greet: 'Hey {name}! Trying to beat rush-hour gridlock!' },
+  { role: 'Wealthy Entrepreneur', type: 'standard', face: 'glasses', scale: 1.02, shirt: 0x7c3aed, greet: 'Hello {name}! Let\'s fund scholarships together!' },
+  { role: 'Street Vendor', type: 'standard', face: 'cute', scale: 0.98, shirt: 0x10b981, greet: 'Hi {name}! Fresh fruit & honest word-of-mouth!' },
+  { role: 'Red Cross Medic', type: 'standard', face: 'cute', scale: 1, shirt: 0xef4444, greet: 'Hi {name}! Standing in solidarity saves lives!' },
+  { role: 'Pet Shop Owner', type: 'standard', face: 'cute', scale: 1, shirt: 0xf59e0b, greet: 'Hey {name}! Come meet our cute puppies at Pet Shop!' },
+  { role: 'Homestay Host', type: 'standard', face: 'cute', scale: 1, shirt: 0xec4899, greet: 'Welcome {name}! Make yourself at home!' },
+  { role: 'Student Runner', type: 'standard', face: 'cute', scale: 0.98, shirt: 0x14b8a6, greet: 'Yo {name}! Keep up the pace for IELTS!' }
+];
+
+function createBuilding(w, h, d, wallCol, roofCol, label, sub) {
+  const g = new THREE.Group();
+  const body = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), new THREE.MeshStandardMaterial({ color: wallCol, roughness: 0.55 }));
+  body.position.y = h / 2; body.castShadow = true; body.receiveShadow = true; g.add(body);
+  const roof = new THREE.Mesh(new THREE.BoxGeometry(w + 0.6, 0.55, d + 0.6), new THREE.MeshStandardMaterial({ color: roofCol, roughness: 0.4 }));
+  roof.position.y = h + 0.28; g.add(roof);
+  const glass = new THREE.MeshStandardMaterial({ color: 0x7dd3fc, metalness: 0.3, roughness: 0.15 });
+  const door = new THREE.Mesh(new THREE.BoxGeometry(1.7, 2.3, 0.2), glass); door.position.set(0, 1.15, d / 2 + 0.05); g.add(door);
+  [-w * 0.28, w * 0.28].forEach(wx => {
+    const win = new THREE.Mesh(new THREE.BoxGeometry(1.4, 1.2, 0.2), glass); win.position.set(wx, h * 0.62, d / 2 + 0.05); g.add(win);
+  });
+  if (label) {
+    const sign = new THREE.Mesh(new THREE.BoxGeometry(Math.min(w, 6.2), 1.35, 0.24), new THREE.MeshBasicMaterial({ map: makeSignTexture(label, sub || '', '#' + roofCol.toString(16).padStart(6, '0'), '#1e293b') }));
+    sign.position.set(0, h + 1.25, d / 2 - 0.1); g.add(sign);
+  }
+  return g;
+}
+
+function createTree(x, z, style = 'city') {
+  const g = new THREE.Group();
+  if (style === 'desert') {
+    // Cute Cactus / Desert Palm
+    const c = new THREE.Mesh(new THREE.BoxGeometry(0.7, 3.2, 0.7), new THREE.MeshStandardMaterial({ color: 0x16a34a })); c.position.y = 1.6;
+    const arm = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.5, 0.5), new THREE.MeshStandardMaterial({ color: 0x16a34a })); arm.position.set(0.6, 2.0, 0);
+    g.add(c, arm);
+  } else if (style === 'space') {
+    const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.18, 0.28, 3.5, 8), new THREE.MeshStandardMaterial({ color: 0x818cf8 })); pole.position.y = 1.75;
+    const orb = new THREE.Mesh(new THREE.OctahedronGeometry(1.2), new THREE.MeshBasicMaterial({ color: 0x22d3ee })); orb.position.y = 4.0;
+    g.add(pole, orb);
+  } else {
+    const trunk = new THREE.Mesh(new THREE.BoxGeometry(0.8, 2.6, 0.8), new THREE.MeshStandardMaterial({ color: 0x92400e })); trunk.position.y = 1.3;
+    const col = style === 'temple' ? 0xf9a8d4 : style === 'rural' ? 0x65a30d : 0x4ade80;
+    const l1 = new THREE.Mesh(new THREE.BoxGeometry(3.0, 1.8, 3.0), new THREE.MeshStandardMaterial({ color: col })); l1.position.y = 3.2;
+    const l2 = new THREE.Mesh(new THREE.BoxGeometry(2.0, 1.4, 2.0), new THREE.MeshStandardMaterial({ color: col })); l2.position.y = 4.6;
+    g.add(trunk, l1, l2);
+  }
+  g.position.set(x, 0, z); return g;
+}
+
+function createCuteCar(col, isBus = false) {
+  const g = new THREE.Group();
+  const body = new THREE.Mesh(new THREE.BoxGeometry(isBus ? 2.5 : 2.1, isBus ? 2.0 : 1.0, isBus ? 5.8 : 3.8), new THREE.MeshStandardMaterial({ color: col, roughness: 0.4 }));
+  body.position.y = isBus ? 1.4 : 0.95; g.add(body);
+  if (!isBus) {
+    const cab = new THREE.Mesh(new THREE.BoxGeometry(1.8, 0.85, 2.0), new THREE.MeshStandardMaterial({ color: 0xbae6fd })); cab.position.set(0, 1.75, -0.2); g.add(cab);
+  }
+  const wm = new THREE.MeshStandardMaterial({ color: 0x1e293b });
+  [-1.05, 1.05].forEach(wx => [-1.2, 1.2].forEach(wz => {
+    const w = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.42, 0.3, 10), wm); w.rotation.z = Math.PI / 2; w.position.set(wx, 0.42, wz); g.add(w);
+  }));
+  return g;
+}
+
+/* Dynamically Populate Biome Landmarks & 50 Diverse Citizens for Active World! */
+let landmarkPinsData = [];
+function loadBiomeWorld(worldIdx) {
+  state.activeWorld = worldIdx;
+  saveState();
+  const w = WORLDS_DATA[worldIdx];
+
+  scene.background = new THREE.Color(w.biome.sky);
+  scene.fog = new THREE.Fog(w.biome.sky, 90, 230);
+  groundMesh.material.color.setHex(w.biome.ground);
+
+  while (biomeGroup.children.length > 0) biomeGroup.remove(biomeGroup.children[0]);
+  citizenEntities = [];
+  landmarkPinsData = [];
+
+  // Crossroads Intersection (North-South + East-West Roads with Zebra Crossings & Traffic Lights!)
+  const roadMat = new THREE.MeshStandardMaterial({ color: w.biome.style === 'space' ? 0x312e81 : 0x64748b, roughness: 0.85 });
+  const nsRoad = new THREE.Mesh(new THREE.BoxGeometry(10, 0.14, 190), roadMat); nsRoad.position.y = 0.07; nsRoad.receiveShadow = true; biomeGroup.add(nsRoad);
+  const ewRoad = new THREE.Mesh(new THREE.BoxGeometry(190, 0.14, 10), roadMat); ewRoad.position.y = 0.07; ewRoad.receiveShadow = true; biomeGroup.add(ewRoad);
+
+  // White Zebra Crosswalk Stripes at Crossroads
+  const stripeMat = new THREE.MeshBasicMaterial({ color: 0xffffff });
+  [-8, 8].forEach(pos => {
+    for (let s = -3.6; s <= 3.6; s += 1.8) {
+      const z1 = new THREE.Mesh(new THREE.BoxGeometry(0.8, 0.16, 2.8), stripeMat); z1.position.set(s, 0.08, pos); biomeGroup.add(z1);
+      const z2 = new THREE.Mesh(new THREE.BoxGeometry(2.8, 0.16, 0.8), stripeMat); z2.position.set(pos, 0.08, s); biomeGroup.add(z2);
+    }
+  });
+
+  // 4 Traffic Lights at the Crossroads Corners
+  [[-7, -7], [7, -7], [-7, 7], [7, 7]].forEach(([tx, tz]) => {
+    const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.18, 5.2, 8), new THREE.MeshStandardMaterial({ color: 0x1e293b }));
+    pole.position.set(tx, 2.6, tz);
+    const box = new THREE.Mesh(new THREE.BoxGeometry(0.6, 1.5, 0.6), new THREE.MeshStandardMaterial({ color: 0x0f172a }));
+    box.position.set(tx, 4.8, tz);
+    const light = new THREE.Mesh(new THREE.SphereGeometry(0.22, 8, 8), new THREE.MeshBasicMaterial({ color: 0x22c55e }));
+    light.position.set(tx, 4.5, tz + (tz > 0 ? -0.32 : 0.32));
+    biomeGroup.add(pole, box, light);
+  });
+
+  // Welcome Archway: ILCity · Miss Hien Created + Current World Name!
+  const arch = new THREE.Group();
+  [-5.2, 5.2].forEach(px => {
+    const p = new THREE.Mesh(new THREE.BoxGeometry(0.7, 6.8, 0.7), new THREE.MeshStandardMaterial({ color: w.biome.accent }));
+    p.position.set(px, 3.4, 0); arch.add(p);
+  });
+  const board = new THREE.Mesh(new THREE.BoxGeometry(11.4, 2.4, 0.5), new THREE.MeshBasicMaterial({ map: makeSignTexture(w.name, 'ILCity · Miss Hien Created', '#' + w.biome.accent.toString(16).padStart(6, '0'), '#1e293b') }));
+  board.position.set(0, 7.0, 0); arch.add(board);
+  arch.position.set(0, 0, -24); biomeGroup.add(arch);
+
+  // 6 Rich Signature Landmarks around the 4 Crossroads Quadrants (School, Hospital, Homestay, Nursery, Pet Shop, Main World Landmark!)
+  const buildings = [
+    { x: -24, z: -24, w: 9, h: 7.5, d: 6, wc: 0xfffdf7, rc: w.biome.accent, lbl: w.name, sub: 'Main Mission (10 Tasks)', main: true },
+    { x: 24, z: -24, w: 8, h: 6.2, d: 6, wc: 0xfffdf7, rc: 0xef4444, lbl: 'City Hospital', sub: 'Care & Clinic' },
+    { x: -26, z: 24, w: 8, h: 5.5, d: 6, wc: 0xfef3c7, rc: 0xf97316, lbl: 'Cozy Homestay', sub: 'Home & Guests' },
+    { x: 26, z: 24, w: 8, h: 6.5, d: 6, wc: 0xeef2ff, rc: 0x6366f1, lbl: 'Future School', sub: 'IELTS Academy' },
+    { x: -50, z: -18, w: 7, h: 4.8, d: 5, wc: 0xfce7f3, rc: 0xec4899, lbl: 'Happy Nursery', sub: 'Babies & Toddlers' },
+    { x: 50, z: -18, w: 7, h: 4.8, d: 5, wc: 0xfef9c3, rc: 0xf59e0b, lbl: 'Cute Pet Shop', sub: 'Puppies & Kittens' }
+  ];
+
+  buildings.forEach(b => {
+    const mesh = createBuilding(b.w, b.h, b.d, b.wc, b.rc, b.lbl, b.sub);
+    mesh.position.set(b.x, 0, b.z);
+    biomeGroup.add(mesh);
+    landmarkPinsData.push({ x: b.x, y: b.h + 3.4, z: b.z, label: b.lbl, main: !!b.main });
+  });
+
+  // Biome-Specific Scenic Props (Pagodas in Bhutan/Thailand, Solar Pyramids in Desert, UFOs in Space City!)
+  if (w.biome.style === 'temple') {
+    [-46, 46].forEach(px => {
+      const pag = new THREE.Group();
+      for (let t = 0; t < 3; t++) {
+        const tier = new THREE.Mesh(new THREE.ConeGeometry(4.5 - t * 1.1, 2.2, 6), new THREE.MeshStandardMaterial({ color: 0xfacc15, metalness: 0.45, roughness: 0.25 }));
+        tier.position.y = 2 + t * 2.2; pag.add(tier);
+      }
+      pag.position.set(px, 0, 26); biomeGroup.add(pag);
+    });
+  } else if (w.biome.style === 'desert') {
+    [-48, 48].forEach(px => {
+      const pyr = new THREE.Mesh(new THREE.ConeGeometry(8, 10, 4), new THREE.MeshStandardMaterial({ color: 0xd97706, roughness: 0.85 }));
+      pyr.position.set(px, 5, 32); biomeGroup.add(pyr);
+    });
+  } else if (w.biome.style === 'space') {
+    [-35, 35].forEach((ux, i) => {
+      const ufo = new THREE.Group();
+      ufo.add(new THREE.Mesh(new THREE.CylinderGeometry(3.8, 4.4, 0.9, 18), new THREE.MeshStandardMaterial({ color: 0x38bdf8, metalness: 0.6 })));
+      const dome = new THREE.Mesh(new THREE.SphereGeometry(2.0, 14, 10, 0, Math.PI * 2, 0, Math.PI / 2), new THREE.MeshBasicMaterial({ color: 0x67e8f9 }));
+      dome.position.y = 0.4; ufo.add(dome);
+      ufo.position.set(ux, 14 + i * 3, -34); ufo.userData.spin = true; biomeGroup.add(ufo);
+    });
+  }
+
+  // 42 Biome Trees spaced around outer parks & boulevards
+  for (let i = 0; i < 42; i++) {
+    const ang = (i / 42) * Math.PI * 2 + 0.1;
+    const rad = i % 2 === 0 ? 78 + (i % 3) * 6 : 40 + (i % 2) * 8;
+    const tx = Math.cos(ang) * rad, tz = Math.sin(ang) * rad;
+    if (Math.abs(tx) < 9 || Math.abs(tz) < 9) continue; // Keep crossroads clear!
+    biomeGroup.add(createTree(tx, tz, w.biome.style));
+  }
+
+  // Main World Mentor standing right in front of the Welcome Archway
+  const mChar = createDiverseCharacter({
+    skinHex: w.biome.style === 'space' ? 0x67e8f9 : SKIN_TONES[worldIdx % SKIN_TONES.length],
+    hairHex: 0x1e293b, shirtHex: w.biome.accent, faceKind: w.biome.style === 'space' ? 'alien' : 'cute'
+  });
+  mChar.root.position.set(-14, 0, -16);
+  biomeGroup.add(mChar.root);
+  mentorNPC = { name: w.mentor, char: mChar };
+
+  // SPAWN 50 DIVERSE CUTE CITIZENS ACROSS THE SPACIOUS MAP!
+  for (let i = 0; i < 50; i++) {
+    const tpl = CITIZEN_ROLES[i % CITIZEN_ROLES.length];
+    const isAlienWorld = w.biome.style === 'space' && i % 4 === 0;
+    const ang = (i / 50) * Math.PI * 2;
+    const ring = 14 + (i % 5) * 13;
+    let cx = Math.cos(ang) * ring, cz = Math.sin(ang) * ring;
+    if (Math.abs(cx) < 7) cx += cx >= 0 ? 9 : -9;
+    if (Math.abs(cz) < 7) cz += cz >= 0 ? 9 : -9;
+
+    const ch = createDiverseCharacter({
+      skinHex: isAlienWorld ? 0x67e8f9 : SKIN_TONES[i % SKIN_TONES.length],
+      hairHex: tpl.type === 'elder' ? 0xe2e8f0 : HAIR_COLORS[i % HAIR_COLORS.length],
+      shirtHex: tpl.shirt,
+      faceKind: isAlienWorld ? 'alien' : tpl.face,
+      roleType: tpl.type,
+      scale: tpl.scale
+    });
+    ch.root.position.set(cx, 0, cz);
+    biomeGroup.add(ch.root);
+    citizenEntities.push({
+      id: `cit_${worldIdx}_${i}`,
+      name: isAlienWorld ? `Alien Pip #${i + 1}` : `${tpl.role}`,
+      greet: isAlienWorld ? `Beep boop {name}! Welcome to 2032 Space City!` : tpl.greet,
+      tip: w.idioms[i % w.idioms.length],
+      char: ch, homeX: cx, homeZ: cz, angle: i * 0.7, radius: 3.5 + (i % 3) * 1.5, speed: 0.25 + (i % 4) * 0.08
+    });
+  }
+
+  // Reset player nicely near central plaza looking at Welcome Archway
+  playerState.x = 0; playerState.z = 16; playerState.rotY = Math.PI;
+  buildWorldOverlays();
+  updateHUD();
+}
+
+let pinEls = [], mentorBubbleEl = null, citizenBubbleEl = null;
+function buildWorldOverlays() {
+  const layer = document.getElementById('world-overlays');
+  layer.innerHTML = ''; pinEls = [];
+  landmarkPinsData.forEach(p => {
+    const el = document.createElement('div');
+    el.className = `place-pin ${p.main ? 'main-pin' : ''}`;
+    el.textContent = p.main ? `⭐ ${p.label}` : p.label;
+    el.addEventListener('click', () => openWorldModal('scenario'));
+    layer.appendChild(el); pinEls.push({ el, ...p });
+  });
+  mentorBubbleEl = document.createElement('div');
+  mentorBubbleEl.className = 'npc-bubble';
+  mentorBubbleEl.addEventListener('click', () => openWorldModal('scenario'));
+  layer.appendChild(mentorBubbleEl);
+
+  citizenBubbleEl = document.createElement('div');
+  citizenBubbleEl.className = 'npc-bubble citizen';
+  layer.appendChild(citizenBubbleEl);
+}
+
+function initThreeWorld() {
+  const canvas = document.getElementById('game-canvas');
+  scene = new THREE.Scene();
+  camera = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.1, 300);
+  renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+  renderer.setSize(window.innerWidth, window.innerHeight);
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+  scene.add(new THREE.HemisphereLight(0xfffbeb, 0x86efac, 0.94));
+  const sun = new THREE.DirectionalLight(0xfff7ed, 0.9);
+  sun.position.set(45, 70, 35); sun.castShadow = true;
+  sun.shadow.mapSize.width = 1024; sun.shadow.mapSize.height = 1024;
+  sun.shadow.camera.left = -95; sun.shadow.camera.right = 95; sun.shadow.camera.top = 95; sun.shadow.camera.bottom = -95;
+  scene.add(sun);
+
+  groundMesh = new THREE.Mesh(new THREE.CylinderGeometry(118, 114, 2.6, 56), new THREE.MeshStandardMaterial({ color: 0x7ae582, roughness: 0.9 }));
+  groundMesh.position.y = -1.3; groundMesh.receiveShadow = true; scene.add(groundMesh);
+
+  seaMesh = new THREE.Mesh(new THREE.RingGeometry(114, 240, 48), new THREE.MeshStandardMaterial({ color: 0x38bdf8, roughness: 0.25, side: THREE.DoubleSide }));
+  seaMesh.rotation.x = -Math.PI / 2; seaMesh.position.y = -1.8; scene.add(seaMesh);
+
+  // Moving Cars & City Bus along the Crossroads!
+  const carSpecs = [
+    { col: 0xef4444, bus: false, axis: 'x', pos: -60, lane: 2.5, spd: 12 },
+    { col: 0x38bdf8, bus: true, axis: 'x', pos: 50, lane: -2.5, spd: -10 },
+    { col: 0xfacc15, bus: false, axis: 'z', pos: -55, lane: -2.5, spd: 11 },
+    { col: 0xf472b6, bus: false, axis: 'z', pos: 65, lane: 2.5, spd: -12 }
+  ];
+  carSpecs.forEach(cs => {
+    const mesh = createCuteCar(cs.col, cs.bus);
+    if (cs.axis === 'x') mesh.rotation.y = cs.spd > 0 ? Math.PI / 2 : -Math.PI / 2;
+    else mesh.rotation.y = cs.spd > 0 ? 0 : Math.PI;
+    scene.add(mesh); movingCars.push({ ...cs, mesh });
+  });
+
+  // Clouds
+  const cm = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.95 });
+  for (let i = 0; i < 12; i++) {
+    const cg = new THREE.Group();
+    cg.add(new THREE.Mesh(new THREE.BoxGeometry(8, 1.8, 3.6), cm));
+    cg.position.set(-90 + i * 16, 36 + (i % 3) * 4, -70 + (i % 4) * 42);
+    scene.add(cg); clouds.push(cg);
+  }
+
+  biomeGroup = new THREE.Group(); scene.add(biomeGroup);
+
+  // Player Avatar
+  playerParts = createDiverseCharacter({ skinHex: state.skin, hairHex: state.hair, shirtHex: state.shirt, pantsHex: 0x1e293b });
+  playerRig = playerParts.root; playerWearablesGroup = playerParts.wearables;
+  scene.add(playerRig);
+  updatePlayerAppearance();
+
+  loadBiomeWorld(state.activeWorld || 0);
+
+  window.addEventListener('resize', () => { camera.aspect = window.innerWidth / window.innerHeight; camera.updateProjectionMatrix(); renderer.setSize(window.innerWidth, window.innerHeight); });
+  canvas.addEventListener('pointerdown', e => { isDragging = true; lastMouse = { x: e.clientX, y: e.clientY }; getAudioCtx(); });
+  window.addEventListener('pointermove', e => {
+    if (!isDragging) return;
+    camYaw -= (e.clientX - lastMouse.x) * 0.0065;
+    camPitch = Math.max(0.18, Math.min(1.05, camPitch + (e.clientY - lastMouse.y) * 0.005));
+    lastMouse = { x: e.clientX, y: e.clientY };
+  });
+  window.addEventListener('pointerup', () => { isDragging = false; });
+
+  if (animFrameId) cancelAnimationFrame(animFrameId);
+  animateWorld();
+}
+
+function projectToScreen(v3) {
+  const v = v3.clone().project(camera);
+  if (v.z > 1) return null;
+  return { x: (v.x * 0.5 + 0.5) * window.innerWidth, y: (-v.y * 0.5 + 0.5) * window.innerHeight };
+}
+function isAnyModalOpen() {
+  return ['modal-avatar', 'modal-worlds', 'modal-zone', 'modal-shop', 'modal-settings']
+    .some(id => !document.getElementById(id).classList.contains('hidden'));
+}
+
+let activeCitizenTarget = null;
+function animateWorld() {
+  animFrameId = requestAnimationFrame(animateWorld);
+  const dt = Math.min(clock.getDelta(), 0.05), t = clock.elapsedTime;
+
+  clouds.forEach((c, i) => { c.position.x += dt * (0.7 + (i % 3) * 0.2); if (c.position.x > 105) c.position.x = -105; });
+  movingCars.forEach(mc => {
+    mc.pos += mc.spd * dt;
+    if (mc.pos > 90) mc.pos = -90; if (mc.pos < -90) mc.pos = 90;
+    if (mc.axis === 'x') mc.mesh.position.set(mc.pos, 0, mc.lane);
+    else mc.mesh.position.set(mc.lane, 0, mc.pos);
+  });
+  biomeGroup.traverse(o => { if (o.userData && o.userData.spin) o.rotation.y += dt * 1.4; });
+
+  // Player Movement
+  let mx = 0, mz = 0;
+  if (!isAnyModalOpen()) { if (keys.up) mz -= 1; if (keys.down) mz += 1; if (keys.left) mx -= 1; if (keys.right) mx += 1; }
+  const moving = mx !== 0 || mz !== 0;
+  if (moving) {
+    const len = Math.hypot(mx, mz); mx /= len; mz /= len;
+    const spd = playerState.sprinting ? playerState.speed * 1.5 : playerState.speed;
+    const sY = Math.sin(camYaw), cY = Math.cos(camYaw);
+    const wdx = mx * cY + mz * sY, wdz = -mx * sY + mz * cY;
+    playerState.x += wdx * spd * dt; playerState.z += wdz * spd * dt;
+    const dc = Math.hypot(playerState.x, playerState.z);
+    if (dc > 104) { playerState.x = (playerState.x / dc) * 104; playerState.z = (playerState.z / dc) * 104; }
+    const tr = Math.atan2(wdx, wdz);
+    let diff = tr - playerState.rotY; while (diff > Math.PI) diff -= Math.PI * 2; while (diff < -Math.PI) diff += Math.PI * 2;
+    playerState.rotY += diff * Math.min(1, dt * 12);
+    playerState.walkPhase += dt * (playerState.sprinting ? 14 : 11);
+    const sw = Math.sin(playerState.walkPhase) * 0.65;
+    playerParts.leftLeg.rotation.x = sw; playerParts.rightLeg.rotation.x = -sw;
+    playerParts.leftArm.rotation.x = -sw * 0.85; playerParts.rightArm.rotation.x = sw * 0.85;
+  } else {
+    playerParts.leftLeg.rotation.x *= 0.82; playerParts.rightLeg.rotation.x *= 0.82;
+    playerParts.leftArm.rotation.x *= 0.82; playerParts.rightArm.rotation.x *= 0.82;
+  }
+
+  if (!playerState.onGround) {
+    playerState.vy -= 26 * dt; playerState.y += playerState.vy * dt;
+    if (playerState.y <= 0) { playerState.y = 0; playerState.vy = 0; playerState.onGround = true; }
+  }
+  playerRig.position.set(playerState.x, playerState.y + (moving ? Math.abs(Math.sin(playerState.walkPhase)) * 0.16 : Math.sin(t * 2.5) * 0.04), playerState.z);
+  playerRig.rotation.y = playerState.rotY;
+  if (floatingPetMesh) floatingPetMesh.position.y = 1.35 + Math.sin(t * 4) * 0.22;
+
+  // Animate 50 Diverse Citizens smoothly & find nearest 1 citizen to show clean speech bubble!
+  let nearestCit = null, nearestCitDist = 11;
+  for (let i = 0; i < citizenEntities.length; i++) {
+    const c = citizenEntities[i];
+    const dp = Math.hypot(playerState.x - c.char.root.position.x, playerState.z - c.char.root.position.z);
+    if (dp < nearestCitDist) { nearestCitDist = dp; nearestCit = c; }
+    if (dp < 6) {
+      c.char.root.rotation.y = Math.atan2(playerState.x - c.char.root.position.x, playerState.z - c.char.root.position.z);
+      c.char.rightArm.rotation.x = -2.2 + Math.sin(t * 7 + i) * 0.35;
+    } else {
+      c.angle += dt * c.speed;
+      const nx = c.homeX + Math.cos(c.angle) * c.radius, nz = c.homeZ + Math.sin(c.angle) * c.radius;
+      c.char.root.rotation.y = Math.atan2(nx - c.char.root.position.x, nz - c.char.root.position.z);
+      c.char.root.position.set(nx, 0, nz);
+      if (c.char.roleType !== 'wheelchair') {
+        const sw = Math.sin(t * 4.5 + i) * 0.38;
+        c.char.leftLeg.rotation.x = sw; c.char.rightLeg.rotation.x = -sw;
+      }
+    }
+  }
+
+  // Camera
+  camera.position.lerp(new THREE.Vector3(
+    playerState.x + Math.sin(camYaw) * camDist * Math.cos(camPitch),
+    playerState.y + 3.5 + Math.sin(camPitch) * camDist,
+    playerState.z + Math.cos(camYaw) * camDist * Math.cos(camPitch)
+  ), 0.14);
+  camera.lookAt(playerState.x, playerState.y + 2.1, playerState.z);
+  renderer.render(scene, camera);
+
+  // Overlays (Clean: Landmark pins + Mentor bubble + ONLY nearest 1 citizen!)
+  const modalOpen = isAnyModalOpen();
+  pinEls.forEach(p => {
+    const sc = projectToScreen(new THREE.Vector3(p.x, p.y, p.z));
+    if (sc && !modalOpen && sc.x > 30 && sc.x < window.innerWidth - 30 && sc.y > 55 && sc.y < window.innerHeight - 60) {
+      p.el.style.display = 'block'; p.el.style.left = sc.x + 'px'; p.el.style.top = sc.y + 'px';
+    } else p.el.style.display = 'none';
+  });
+
+  const md = mentorNPC ? Math.hypot(playerState.x - mentorNPC.char.root.position.x, playerState.z - mentorNPC.char.root.position.z) : 999;
+  nearMentor = md < 12;
+  if (mentorNPC && md < 22 && !modalOpen) {
+    const sc = projectToScreen(new THREE.Vector3(mentorNPC.char.root.position.x, 4.3, mentorNPC.char.root.position.z));
+    if (sc) {
+      mentorBubbleEl.style.display = 'block'; mentorBubbleEl.style.left = sc.x + 'px'; mentorBubbleEl.style.top = sc.y + 'px';
+      mentorBubbleEl.textContent = `⭐ ${mentorNPC.name}: "Click or press E for 10 IELTS tasks!"`;
+    }
+  } else mentorBubbleEl.style.display = 'none';
+
+  if (nearestCit && !modalOpen) {
+    activeCitizenTarget = nearestCit;
+    const sc = projectToScreen(new THREE.Vector3(nearestCit.char.root.position.x, 4.0, nearestCit.char.root.position.z));
+    if (sc) {
+      citizenBubbleEl.style.display = 'block'; citizenBubbleEl.style.left = sc.x + 'px'; citizenBubbleEl.style.top = sc.y + 'px';
+      citizenBubbleEl.textContent = `${nearestCit.name}: "${nearestCit.greet.replace('{name}', state.name)}" (Click +5🪙)`;
+    }
+  } else { activeCitizenTarget = null; citizenBubbleEl.style.display = 'none'; }
+
+  const pBox = document.getElementById('interact-prompt');
+  if (nearMentor && !modalOpen) {
+    const w = WORLDS_DATA[state.activeWorld];
+    document.getElementById('interact-icon').textContent = w.icon;
+    document.getElementById('interact-text').textContent = `Talk to ${w.mentor} (Press E)`;
+    pBox.classList.remove('hidden');
+  } else pBox.classList.add('hidden');
+}
+
+/* ==========================================================================
+   6. HUD, 12-WORLD SWITCHER & 10-TASK MISSION HUB
+   ========================================================================== */
+function updateHUD() {
+  const w = WORLDS_DATA[state.activeWorld];
+  document.getElementById('hud-player-name').textContent = state.name;
+  document.getElementById('hud-band').textContent = `Band ${getEstimatedBand()}`;
+  document.getElementById('hud-coins').textContent = state.coins;
+  document.getElementById('hud-total-done').textContent = `${getTotalDone()}/120`;
+  document.getElementById('hud-world-icon').textContent = w.icon;
+  document.getElementById('hud-world-name').textContent = `World ${w.id + 1}/12: ${w.name} (${getWorldDone(w.id)}/10)`;
+  const pObj = PERSONALITIES.find(p => p.id === state.personality) || PERSONALITIES[0];
+  const dot = document.getElementById('hud-avatar-dot');
+  dot.textContent = pObj.emoji; dot.style.background = state.shirt;
+}
+
+function renderWorldsModal() {
+  const grid = document.getElementById('worlds-grid'); grid.innerHTML = '';
+  WORLDS_DATA.forEach((w, idx) => {
+    const done = getWorldDone(idx), active = idx === state.activeWorld;
+    const card = document.createElement('div');
+    card.className = `rounded-2xl border-2 p-3.5 flex flex-col justify-between ${active ? 'bg-indigo-50 border-indigo-400' : 'bg-white border-slate-200'}`;
+    card.innerHTML = `
+      <div>
+        <div class="flex items-center justify-between gap-1">
+          <span class="font-game font-bold text-slate-800 text-sm">${w.icon} ${w.name}</span>
+          <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full ${done === 10 ? 'bg-emerald-100 text-emerald-700' : 'bg-slate-100 text-slate-600'}">${done}/10</span>
+        </div>
+        <div class="text-xs font-bold text-indigo-700 mt-0.5">${w.vn}</div>
+        <p class="text-[11px] text-slate-500 mt-1 leading-snug">${w.mission}</p>
+      </div>
+      <button type="button" class="w-go btn-pop mt-3 w-full py-1.5 rounded-xl text-xs font-bold ${active ? 'bg-emerald-600 text-white' : 'bg-indigo-600 hover:bg-indigo-700 text-white'}">
+        ${active ? '📍 Here Now — Open Tasks' : '✈️ Travel to Landscape'}
+      </button>
+    `;
+    card.querySelector('.w-go').addEventListener('click', () => {
+      document.getElementById('modal-worlds').classList.add('hidden');
+      if (idx !== state.activeWorld) {
+        loadBiomeWorld(idx);
+        showToast(`✈️ Arrived at ${w.icon} ${w.name}! Meet 50 new citizens!`, 'success');
+      }
+      openWorldModal('scenario');
+    });
+    grid.appendChild(card);
+  });
+}
+
+let activeZoneTab = 'scenario', activeTaskIdx = null;
+function openWorldModal(tab = 'scenario') {
+  stopAllRecording();
+  activeZoneTab = tab; activeTaskIdx = null;
+  document.getElementById('modal-zone').classList.remove('hidden');
+  renderWorldModal();
+}
+
+function renderWorldModal() {
+  stopAllRecording();
+  const w = WORLDS_DATA[state.activeWorld], tasks = ALL_WORLD_TASKS[state.activeWorld], done = getWorldDone(state.activeWorld);
+  document.getElementById('zm-icon').textContent = w.icon;
+  document.getElementById('zm-title').textContent = `${w.name} — ${w.vn}`;
+  document.getElementById('zm-badge').textContent = `World ${w.id + 1}/12`;
+  document.getElementById('zm-subtitle').textContent = `Mentor: ${w.mentor} (${w.role}) • ILCity · Miss Hien Created`;
+  document.getElementById('zm-progress-bar').style.width = `${done * 10}%`;
+  document.getElementById('zm-progress-text').textContent = `${done}/10 Tasks`;
+  document.getElementById('zm-status-pill').textContent = done === 10 ? '🌟 Landscape Mastered!' : `${10 - done} quick task(s) left in this world!`;
+
+  document.querySelectorAll('.ztab-btn').forEach(b => {
+    const a = b.dataset.ztab === activeZoneTab;
+    b.className = `ztab-btn px-3 py-2 text-xs sm:text-sm font-bold rounded-t-xl border-b-2 whitespace-nowrap ${a ? 'border-indigo-600 text-indigo-700 bg-indigo-50/70' : 'border-transparent text-slate-500'}`;
+  });
+
+  const body = document.getElementById('zone-modal-body');
+  if (activeZoneTab === 'scenario') {
+    body.innerHTML = `
+      <div class="bg-gradient-to-r from-amber-50 to-orange-50 border-2 border-amber-200 rounded-2xl p-4 space-y-2">
+        <div class="text-xs font-extrabold uppercase text-amber-700">🎬 Landscape Mission</div>
+        <h3 class="font-game font-bold text-slate-800 text-base">${w.mission}</h3>
+        <div class="flex items-center gap-2 pt-2 flex-wrap">
+          <button id="btn-m-lesson" type="button" class="btn-pop bg-white text-indigo-700 border-2 border-indigo-200 text-xs font-bold px-4 py-2 rounded-xl">📖 Step 2: Quick Lesson</button>
+          <button id="btn-m-start" type="button" class="btn-pop bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold px-5 py-2 rounded-xl shadow">🎯 Step 3: Start 10 Quick Tasks →</button>
+        </div>
+      </div>
+      <div class="mt-3.5 bg-white rounded-2xl border border-slate-200 p-4">
+        <div class="font-bold text-slate-700 text-xs mb-2">✨ What you will practice in these 10 quick tasks:</div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs font-semibold text-slate-600">
+          <div class="bg-sky-50 text-sky-800 p-2 rounded-xl">🎬 2 Real-Life Scenarios</div>
+          <div class="bg-cyan-50 text-cyan-800 p-2 rounded-xl">🎧 2 Listening Dictations</div>
+          <div class="bg-rose-50 text-rose-800 p-2 rounded-xl">🛠️ 2 Vocab &amp; Error Fix</div>
+          <div class="bg-purple-50 text-purple-800 p-2 rounded-xl">🎤 2 Speaking Mic Tasks</div>
+          <div class="bg-amber-50 text-amber-800 p-2 rounded-xl">📊 1 Writing Task 1 Idea</div>
+          <div class="bg-emerald-50 text-emerald-800 p-2 rounded-xl">✍️ 1 Writing Task 2 PEEL</div>
+        </div>
+      </div>
+    `;
+    document.getElementById('btn-m-lesson').addEventListener('click', () => { activeZoneTab = 'lesson'; renderWorldModal(); });
+    document.getElementById('btn-m-start').addEventListener('click', () => { activeZoneTab = 'tasks'; activeTaskIdx = 0; renderWorldModal(); });
+  } else if (activeZoneTab === 'lesson') {
+    body.innerHTML = `
+      <div class="space-y-3">
+        <div class="flex items-center justify-between"><span class="text-xs font-bold text-slate-600">⚡ 1-Minute Idioms &amp; Phrasal Verbs for ${w.name}</span><button id="btn-l-go" type="button" class="btn-pop bg-emerald-600 text-white text-xs font-bold px-4 py-1.5 rounded-xl">🎯 Start Task #1 →</button></div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+          ${w.idioms.map(ip => `<div class="bg-purple-50 border border-purple-200 rounded-2xl p-3 flex items-center justify-between gap-2"><span class="text-xs font-bold text-purple-900">${ip}</span><button data-sp="${ip.split('(')[0].trim()}" type="button" class="sp-w bg-white text-purple-700 px-2 py-1 rounded-lg text-xs">🔊</button></div>`).join('')}
+        </div>
+        <div class="bg-amber-50 border border-amber-200 rounded-2xl p-3.5 text-xs text-amber-950 space-y-1.5">
+          <div><b>📊 Writing Task 1 Focus:</b> ${w.writingT1.title} — Always give a clear Overview with NO exact numbers!</div>
+          <div><b>✍️ Writing Task 2 Focus:</b> ${w.writingT2.title} — Use PEEL (Point → Explanation → Example → Link back)!</div>
+        </div>
+      </div>
+    `;
+    body.querySelectorAll('.sp-w').forEach(b => b.addEventListener('click', () => speakEnglish(b.dataset.sp)));
+    document.getElementById('btn-l-go').addEventListener('click', () => { activeZoneTab = 'tasks'; activeTaskIdx = 0; renderWorldModal(); });
+  } else {
+    if (activeTaskIdx !== null && tasks[activeTaskIdx]) { renderSingleTask(body, w, tasks, activeTaskIdx); return; }
+    const nextIdx = tasks.findIndex(t => !state.completedTasks[t.id]);
+    body.innerHTML = `
+      <div class="flex items-center justify-between mb-3">
+        <span class="text-xs font-bold text-slate-600">10 Focused Tasks in ${w.name}</span>
+        ${nextIdx >= 0 ? `<button id="btn-nu" type="button" class="btn-pop bg-emerald-600 text-white text-xs font-bold px-3.5 py-1.5 rounded-xl">▶ Next: Task #${nextIdx + 1}</button>` : '<span class="text-xs font-bold text-emerald-700">🎉 All 10 Done!</span>'}
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+        ${tasks.map((t, i) => {
+          const ok = !!state.completedTasks[t.id];
+          return `<button data-ti="${i}" type="button" class="ot-btn btn-pop rounded-2xl border-2 p-2.5 text-left ${ok ? 'bg-emerald-50 border-emerald-300' : 'bg-white border-slate-200 hover:border-indigo-400'}">
+            <div class="flex items-center justify-between"><span class="text-[10px] font-bold text-indigo-700">#${i + 1}</span><span class="text-xs">${ok ? '✅' : `🪙${t.coins}`}</span></div>
+            <div class="text-[11px] font-bold text-slate-800 mt-1 leading-tight">${t.label}</div>
+          </button>`;
+        }).join('')}
+      </div>
+    `;
+    body.querySelectorAll('.ot-btn').forEach(b => b.addEventListener('click', () => { activeTaskIdx = Number(b.dataset.ti); renderWorldModal(); }));
+    const nu = document.getElementById('btn-nu'); if (nu && nextIdx >= 0) nu.addEventListener('click', () => { activeTaskIdx = nextIdx; renderWorldModal(); });
+  }
+}
+
+function awardSuccess(task) {
+  const first = !state.completedTasks[task.id];
+  state.completedTasks[task.id] = true;
+  state.coins += first ? task.coins : 5;
+  saveState(); updateHUD(); sfxCorrect();
+  if (getWorldDone(state.activeWorld) === 10 && first && typeof confetti === 'function') {
+    confetti({ particleCount: 90, spread: 70, origin: { y: 0.6 } });
+    showToast(`🎉 World Mastered! Travel to another landscape via 🌍 12 Worlds!`, 'success');
+  } else { showToast(`Great! +${first ? task.coins : 5} 🪙`, 'coin'); }
+}
+
+function nextBtnHTML(tasks, idx) {
+  const nxt = idx + 1;
+  return nxt < tasks.length
+    ? `<div class="mt-3 pt-2 border-t border-emerald-200 flex items-center justify-between"><span class="text-[11px] font-bold text-emerald-800">Next: #${nxt + 1} (${tasks[nxt].label})</span><button id="btn-nxt-s" type="button" class="btn-pop bg-indigo-600 text-white text-xs font-bold px-4 py-1.5 rounded-xl">Continue →</button></div>`
+    : `<div class="mt-3 pt-2 border-t border-emerald-200 flex items-center justify-between"><span class="text-[11px] font-bold text-emerald-800">🌟 World Complete!</span><button id="btn-nxt-w" type="button" class="btn-pop bg-amber-500 text-white text-xs font-bold px-4 py-1.5 rounded-xl">🌍 Next Landscape →</button></div>`;
+}
+function wireNextBtns(tasks, idx) {
+  const b = document.getElementById('btn-nxt-s'); if (b) b.addEventListener('click', () => { activeTaskIdx = idx + 1; renderWorldModal(); });
+  const bw = document.getElementById('btn-nxt-w'); if (bw) bw.addEventListener('click', () => {
+    document.getElementById('modal-zone').classList.add('hidden');
+    loadBiomeWorld((state.activeWorld + 1) % WORLDS_DATA.length);
+    showToast(`✈️ Welcome to ${WORLDS_DATA[state.activeWorld].name}!`, 'success');
+  });
+}
+
+function renderSingleTask(body, w, tasks, idx) {
+  const t = tasks[idx];
+  const nav = `<div class="flex items-center justify-between gap-2 mb-3">
+    <button id="btn-bt" type="button" class="btn-pop text-xs font-bold text-slate-600 bg-white border px-3 py-1.5 rounded-xl">← All 10 Tasks</button>
+    <span class="text-xs font-bold text-indigo-700 bg-indigo-50 px-3 py-1 rounded-full">Task ${idx + 1}/10 • ${t.label}</span>
+    <button id="btn-st" type="button" class="btn-pop text-xs font-bold text-indigo-600 bg-white border border-indigo-200 px-3 py-1.5 rounded-xl">Skip →</button>
+  </div>`;
+
+  if (t.type === 'scenario' || t.type === 'vocab_quiz' || t.type === 'error_fix') {
+    const isErr = t.type === 'error_fix';
+    body.innerHTML = `${nav}<div class="bg-white rounded-2xl border-2 border-sky-100 p-4 sm:p-5">
+      <div class="text-xs font-bold uppercase text-indigo-600 mb-1.5">${t.label}</div>
+      ${isErr ? `<div class="bg-rose-50 border-2 border-rose-200 rounded-xl p-3 text-sm font-bold text-rose-900 mb-2">"${t.wrong}"</div>` : `<p class="text-sm sm:text-base font-bold text-slate-800">${t.prompt}</p>`}
+      <div class="space-y-2 mt-3.5">${t.options.map((o, i) => `<button data-o="${o.replace(/"/g, '&quot;')}" type="button" class="mc-b btn-pop w-full text-left bg-slate-50 hover:bg-sky-50 border-2 border-slate-200 hover:border-sky-400 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-bold text-slate-700">${String.fromCharCode(65 + i)}. ${o}</button>`).join('')}</div>
+      <div id="tfb" class="hidden mt-3.5 rounded-xl p-3.5 text-xs sm:text-sm font-semibold"></div>
+    </div>`;
+    let done = false;
+    body.querySelectorAll('.mc-b').forEach(b => b.addEventListener('click', () => {
+      if (done) return; done = true;
+      const fb = document.getElementById('tfb'); fb.classList.remove('hidden');
+      if (b.dataset.o === t.answer) {
+        b.classList.add('bg-emerald-100', 'border-emerald-500');
+        fb.className = 'mt-3.5 rounded-xl p-3.5 text-xs sm:text-sm font-semibold bg-emerald-50 border border-emerald-200 text-emerald-900';
+        fb.innerHTML = `✅ <b>Spot on!</b> ${t.explain}${nextBtnHTML(tasks, idx)}`;
+        awardSuccess(t);
+      } else {
+        sfxWrong(); b.classList.add('bg-rose-100', 'border-rose-400');
+        fb.className = 'mt-3.5 rounded-xl p-3.5 text-xs sm:text-sm font-semibold bg-rose-50 border border-rose-200 text-rose-900';
+        fb.innerHTML = `❌ <b>Best answer:</b> ${t.answer}. ${t.explain}${nextBtnHTML(tasks, idx)}`;
+      }
+      wireNextBtns(tasks, idx);
+    }));
+  } else if (t.type === 'dictation') {
+    body.innerHTML = `${nav}<div class="bg-white rounded-2xl border-2 border-cyan-200 p-4 sm:p-5">
+      <div class="flex items-center justify-between flex-wrap gap-2">
+        <span class="text-xs font-bold uppercase text-cyan-700">🎧 Listening Dictation</span>
+        <div class="flex gap-1.5"><button id="bd-p" type="button" class="btn-pop bg-sky-500 text-white text-xs font-bold px-3 py-1 rounded-lg">🔊 Play</button><button id="bd-s" type="button" class="btn-pop bg-cyan-100 text-cyan-800 text-xs font-bold px-2.5 py-1 rounded-lg">🐢 Slow</button></div>
+      </div>
+      <div class="mt-3 bg-cyan-50 border border-cyan-200 rounded-xl p-3.5"><div class="text-sm font-bold text-slate-800">"${t.blanked}"</div><div class="text-xs text-cyan-800 mt-1">Hint: ${t.hint}</div></div>
+      <form id="df" class="mt-3 flex gap-2"><input id="di" type="text" autocomplete="off" placeholder="Type missing word..." class="flex-1 rounded-xl border-2 border-slate-300 px-3 py-2 text-sm font-bold" /><button type="submit" class="btn-pop bg-indigo-600 text-white font-bold px-4 py-2 rounded-xl text-sm">Check</button></form>
+      <div id="tfb" class="hidden mt-3.5 rounded-xl p-3.5 text-xs font-semibold"></div>
+    </div>`;
+    document.getElementById('bd-p').addEventListener('click', () => speakEnglish(t.full, 0.95));
+    document.getElementById('bd-s').addEventListener('click', () => speakEnglish(t.full, 0.74));
+    setTimeout(() => { speakEnglish(t.full, 0.92); document.getElementById('di').focus(); }, 100);
+    document.getElementById('df').addEventListener('submit', e => {
+      e.preventDefault(); const fb = document.getElementById('tfb'); fb.classList.remove('hidden');
+      if (document.getElementById('di').value.trim().toLowerCase() === t.target.toLowerCase()) {
+        fb.className = 'mt-3.5 rounded-xl p-3.5 text-xs font-semibold bg-emerald-50 border border-emerald-200 text-emerald-900';
+        fb.innerHTML = `✅ <b>Perfect!</b> "${t.full}"${nextBtnHTML(tasks, idx)}`; awardSuccess(t); wireNextBtns(tasks, idx);
+      } else {
+        sfxWrong(); fb.className = 'mt-3.5 rounded-xl p-3.5 text-xs font-semibold bg-rose-50 border border-rose-200 text-rose-900';
+        fb.innerHTML = `❌ Listen again! Or <button id="brv" type="button" class="underline font-bold">Reveal</button>`;
+        document.getElementById('brv').addEventListener('click', () => { document.getElementById('di').value = t.target; });
+      }
+    });
+  } else if (t.type === 'speaking' || t.type === 'writing') {
+    const isWr = t.type === 'writing';
+    body.innerHTML = `${nav}<div class="bg-white rounded-2xl border-2 ${isWr ? 'border-amber-200' : 'border-purple-200'} p-4 sm:p-5 space-y-3">
+      <div class="flex items-center justify-between flex-wrap gap-2">
+        <span class="text-xs font-bold uppercase ${isWr ? 'text-amber-700' : 'text-purple-700'}">${isWr ? `✍️ ${t.title}` : `🎤 IELTS Speaking Studio — ${t.part}`}</span>
+        <button id="bsp-q" type="button" class="btn-pop bg-indigo-100 text-indigo-700 text-xs font-bold px-3 py-1 rounded-lg">🔊 Listen</button>
+      </div>
+      ${isWr && t.data ? `<div class="bg-sky-50 border border-sky-200 rounded-xl p-3 text-xs text-sky-950 font-semibold">📊 <b>Chart / Data:</b> ${t.data}</div>` : ''}
+      <div class="${isWr ? 'bg-amber-50 border-amber-200' : 'bg-purple-50 border-purple-200'} border rounded-2xl p-3.5">
+        <p class="text-sm font-bold text-slate-800">${isWr ? t.prompt : `"${t.question}"`}</p>
+        ${!isWr ? `<div class="text-[11px] text-purple-700 font-semibold mt-1">🎯 Pronunciation Focus: ${t.ipaFocus}</div>` : '<div class="text-[11px] text-amber-800 font-semibold mt-1">💡 You can TYPE your writing answer OR click 🎙️ Record Voice to speak &amp; brainstorm your ideas aloud!</div>'}
+      </div>
+      <div class="flex items-center gap-1.5 flex-wrap"><span class="text-[11px] font-bold text-slate-500">Keywords:</span>${t.keywords.map(k => `<span class="text-[11px] font-bold bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded-full border border-indigo-200">${k}</span>`).join('')}</div>
+
+      <!-- Sample & Shadowing Helper -->
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-2.5">
+        <div class="flex items-center justify-between gap-2 flex-wrap">
+          <span class="text-xs font-bold text-slate-700">💡 Need a Band 7.5+ Sample to Shadow or Copy?</span>
+          <button id="bt-samp" type="button" class="btn-pop bg-amber-500 text-white text-[11px] font-bold px-3 py-1 rounded-lg">👁️ Show Sample</button>
+        </div>
+        <div id="sd-box" class="hidden mt-2 pt-2 border-t border-slate-200 space-y-2">
+          <p class="text-xs text-slate-700 italic bg-white p-2.5 rounded-xl border">"${t.model}"</p>
+          <div class="flex gap-1.5 flex-wrap">
+            <button id="bs-n" type="button" class="btn-pop bg-sky-500 text-white text-[11px] font-bold px-2.5 py-1 rounded-lg">🔊 Shadow Normal</button>
+            <button id="bs-s" type="button" class="btn-pop bg-sky-100 text-sky-800 text-[11px] font-bold px-2.5 py-1 rounded-lg">🐢 Slow 0.78x</button>
+            <button id="bs-c" type="button" class="btn-pop bg-indigo-100 text-indigo-800 text-[11px] font-bold px-2.5 py-1 rounded-lg">📋 Copy</button>
+            <button id="bs-u" type="button" class="btn-pop bg-emerald-100 text-emerald-800 text-[11px] font-bold px-2.5 py-1 rounded-lg">✍️ Load to Box</button>
+          </div>
+        </div>
+      </div>
+
+      <textarea id="sp-ta" rows="3" placeholder="${isWr ? 'Type your Task 1 Overview / Task 2 PEEL ideas here, or speak them with the Mic button...' : 'Click 🎙️ Record Voice to speak aloud (real audio playback + auto-check) or type here...'}" class="w-full rounded-xl border-2 border-slate-200 p-3 text-sm focus:border-indigo-400 focus:outline-none"></textarea>
+      <div id="rec-status" class="hidden text-xs font-semibold text-indigo-800 bg-indigo-50 border border-indigo-200 rounded-xl px-3 py-2"></div>
+      <div id="rec-audio-wrap" class="hidden bg-slate-50 border border-slate-200 rounded-xl p-2.5"></div>
+
+      <div class="flex items-center justify-between gap-2 flex-wrap">
+        <button id="btn-dual-rec" type="button" class="btn-pop bg-rose-500 hover:bg-rose-600 text-white text-xs sm:text-sm font-bold px-4 py-2 rounded-xl shadow">🎙️ Record Voice (Ghi âm)</button>
+        <button id="btn-eval" type="button" class="btn-pop bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-bold px-5 py-2 rounded-xl shadow">✅ Check &amp; Score</button>
+      </div>
+      <div id="tfb" class="hidden rounded-2xl p-4 text-xs sm:text-sm space-y-2"></div>
+    </div>`;
+
+    document.getElementById('bsp-q').addEventListener('click', () => speakEnglish(isWr ? t.prompt : t.question));
+    document.getElementById('bt-samp').addEventListener('click', () => {
+      const h = document.getElementById('sd-box').classList.toggle('hidden');
+      document.getElementById('bt-samp').textContent = h ? '👁️ Show Sample' : '🙈 Hide Sample';
+    });
+    document.getElementById('bs-n').addEventListener('click', () => speakEnglish(t.model, 0.96));
+    document.getElementById('bs-s').addEventListener('click', () => speakEnglish(t.model, 0.78));
+    document.getElementById('bs-c').addEventListener('click', () => copyTextSafe(t.model));
+    document.getElementById('bs-u').addEventListener('click', () => { document.getElementById('sp-ta').value = t.model; showToast('Loaded sample — read aloud or adapt in your own words!', 'info'); });
+
+    document.getElementById('btn-dual-rec').addEventListener('click', () => {
+      toggleDualRecorder(document.getElementById('btn-dual-rec'), document.getElementById('rec-status'), document.getElementById('sp-ta'), document.getElementById('rec-audio-wrap'));
+    });
+
+    document.getElementById('btn-eval').addEventListener('click', () => {
+      stopAllRecording();
+      const txt = document.getElementById('sp-ta').value.trim();
+      const fb = document.getElementById('tfb'); fb.classList.remove('hidden');
+      if (txt.split(/\s+/).filter(Boolean).length < 6) {
+        sfxWrong(); fb.className = 'rounded-2xl p-3 text-xs bg-amber-50 border border-amber-200 text-amber-900 font-semibold';
+        fb.innerHTML = '⚠️ Please say or type at least 6 words! Click <b>👁️ Show Sample</b> above if you need help.'; return;
+      }
+      const d = diagnoseResponse(txt, t.keywords, t.ipaFocus || '');
+      fb.className = 'rounded-2xl p-4 text-xs bg-emerald-50 border-2 border-emerald-200 text-emerald-950 space-y-2';
+      fb.innerHTML = `
+        <div class="flex items-center justify-between"><b>📊 Diagnostic Report</b><span class="font-game font-bold bg-emerald-600 text-white px-3 py-0.5 rounded-full">Band ${d.band}</span></div>
+        <div><b>Words:</b> ${d.wordCount} • <b>Keywords Hit:</b> ${d.matched.length ? d.matched.join(', ') : 'Try adding 1–2 next time!'}</div>
+        ${d.slips.length ? `<div class="bg-white rounded-xl p-2.5 border border-rose-200 text-rose-800"><b>🛠️ Slips to Fix:</b> ${d.slips.join(' ')}</div>` : '<div class="text-emerald-700 font-bold">✅ Clean grammar &amp; clear structure!</div>'}
+        ${d.ipaFocus ? `<div class="bg-white rounded-xl p-2.5 border border-indigo-200 text-indigo-800"><b>🔊 Pronunciation Tip:</b> ${d.ipaFocus}</div>` : ''}
+        ${nextBtnHTML(tasks, idx)}
+      `;
+      awardSuccess(t); wireNextBtns(tasks, idx);
+    });
+  }
+
+  document.getElementById('btn-bt').addEventListener('click', () => { activeTaskIdx = null; renderWorldModal(); });
+  document.getElementById('btn-st').addEventListener('click', () => { activeTaskIdx = (idx + 1) % tasks.length; renderWorldModal(); });
+}
+
+/* ==========================================================================
+   7. AVATAR CREATOR, SHOP & WIRING
+   ========================================================================== */
+function initAvatarModal() {
+  const ni = document.getElementById('input-player-name'); ni.value = state.name;
+  function renderSel() {
+    document.querySelectorAll('.gender-btn').forEach(b => {
+      const a = b.dataset.gender === state.gender;
+      b.className = `gender-btn btn-pop rounded-xl border-2 py-2 text-xs font-bold ${a ? 'bg-sky-500 text-white border-sky-600' : 'bg-slate-50 text-slate-600 border-slate-200'}`;
+    });
+    const pw = document.getElementById('personality-options'); pw.innerHTML = '';
+    PERSONALITIES.forEach(p => {
+      const a = p.id === state.personality;
+      const b = document.createElement('button'); b.type = 'button';
+      b.className = `btn-pop rounded-xl border-2 p-2 text-left ${a ? 'bg-indigo-50 border-indigo-500' : 'bg-white border-slate-200'}`;
+      b.innerHTML = `<div class="text-xs font-bold text-slate-800">${p.emoji} ${p.id}</div><div class="text-[10px] text-slate-500">${p.desc}</div>`;
+      b.addEventListener('click', () => { state.personality = p.id; renderSel(); }); pw.appendChild(b);
+    });
+    const swFn = (id, cols, cur, cb) => {
+      const c = document.getElementById(id); c.innerHTML = '';
+      cols.forEach(col => {
+        const s = document.createElement('button'); s.type = 'button';
+        s.className = `w-7 h-7 rounded-full border-2 btn-pop ${cur === col ? 'border-slate-900 scale-110' : 'border-white shadow'}`;
+        s.style.background = col; s.addEventListener('click', () => { cb(col); updatePlayerAppearance(); renderSel(); }); c.appendChild(s);
+      });
+    };
+    swFn('skin-options', SKIN_TONES, state.skin, c => { state.skin = c; });
+    swFn('hair-options', HAIR_COLORS, state.hair, c => { state.hair = c; });
+    swFn('shirt-options', SHIRT_COLORS, state.shirt, c => { state.shirt = c; });
+  }
+  document.querySelectorAll('.gender-btn').forEach(b => b.addEventListener('click', () => { state.gender = b.dataset.gender; renderSel(); }));
+  document.getElementById('btn-start-game').addEventListener('click', () => {
+    state.name = ni.value.trim() || 'Alex'; state.created = true;
+    saveState(); updatePlayerAppearance(); updateHUD();
+    document.getElementById('modal-avatar').classList.add('hidden');
+    document.getElementById('btn-close-avatar').classList.remove('hidden');
+    sfxCorrect(); startMusicLoop();
+    showToast(`Welcome to ILCity, ${state.name}! 🎵 Gentle Taco Rain Bounce is playing!`, 'success');
+  });
+  document.getElementById('btn-close-avatar').addEventListener('click', () => document.getElementById('modal-avatar').classList.add('hidden'));
+  renderSel();
+  if (state.created) { document.getElementById('modal-avatar').classList.add('hidden'); document.getElementById('btn-close-avatar').classList.remove('hidden'); }
+}
+
+let activeShopCat = 'hat';
+function renderShopModal() {
+  document.getElementById('shop-coins').textContent = state.coins;
+  document.querySelectorAll('.scat-btn').forEach(b => {
+    const a = b.dataset.scat === activeShopCat;
+    b.className = `scat-btn btn-pop px-3.5 py-1.5 rounded-xl text-xs font-bold ${a ? 'bg-amber-500 text-white' : 'bg-slate-100 text-slate-600'}`;
+  });
+  const g = document.getElementById('shop-grid'); g.innerHTML = '';
+  SHOP_ITEMS.filter(i => i.cat === activeShopCat).forEach(item => {
+    const owned = state.ownedItems.includes(item.id), eq = state.equipped[item.cat] === item.id;
+    const c = document.createElement('div');
+    c.className = `bg-white rounded-2xl border-2 p-3.5 flex flex-col justify-between ${eq ? 'border-emerald-400' : 'border-slate-200'}`;
+    c.innerHTML = `<div><div class="flex justify-between"><span class="text-3xl">${item.icon}</span>${eq ? '<span class="text-[10px] font-bold bg-emerald-100 text-emerald-700 px-2 py-0.5 rounded-full">Equipped</span>' : ''}</div><div class="font-bold text-sm mt-1.5">${item.name}</div><div class="text-[11px] text-slate-500">${item.desc}</div></div>
+      <button type="button" class="sa btn-pop mt-3 w-full py-2 rounded-xl text-xs font-bold ${eq ? 'bg-slate-200 text-slate-700' : owned ? 'bg-indigo-600 text-white' : state.coins >= item.price ? 'bg-amber-500 text-white' : 'bg-slate-100 text-slate-400'}">${eq ? 'Unequip' : owned ? 'Equip' : `Buy • 🪙 ${item.price}`}</button>`;
+    c.querySelector('.sa').addEventListener('click', () => {
+      if (eq) state.equipped[item.cat] = null;
+      else if (owned) { state.equipped[item.cat] = item.id; sfxBuy(); }
+      else if (state.coins >= item.price) { state.coins -= item.price; state.ownedItems.push(item.id); state.equipped[item.cat] = item.id; sfxBuy(); }
+      else { sfxWrong(); showToast(`Need ${item.price - state.coins} more coins!`, 'error'); return; }
+      saveState(); updatePlayerAppearance(); updateHUD(); renderShopModal();
+    });
+    g.appendChild(c);
+  });
+}
+
+function wireControls() {
+  window.addEventListener('keydown', e => {
+    if (isAnyModalOpen()) { if (e.key === 'Escape') { stopAllRecording(); ['modal-worlds', 'modal-zone', 'modal-shop', 'modal-settings'].forEach(id => document.getElementById(id).classList.add('hidden')); } return; }
+    const k = e.key.toLowerCase();
+    if (k === 'w' || e.key === 'ArrowUp') keys.up = true;
+    if (k === 's' || e.key === 'ArrowDown') keys.down = true;
+    if (k === 'a' || e.key === 'ArrowLeft') keys.left = true;
+    if (k === 'd' || e.key === 'ArrowRight') keys.right = true;
+    if (e.key === 'Shift') playerState.sprinting = true;
+    if (e.code === 'Space' && playerState.onGround) { e.preventDefault(); playerState.vy = 11.6; playerState.onGround = false; sfxJump(); }
+    if (k === 'e' && nearMentor) openWorldModal('scenario');
+  });
+  window.addEventListener('keyup', e => {
+    const k = e.key.toLowerCase();
+    if (k === 'w' || e.key === 'ArrowUp') keys.up = false;
+    if (k === 's' || e.key === 'ArrowDown') keys.down = false;
+    if (k === 'a' || e.key === 'ArrowLeft') keys.left = false;
+    if (k === 'd' || e.key === 'ArrowRight') keys.right = false;
+    if (e.key === 'Shift') playerState.sprinting = false;
+  });
+
+  document.querySelectorAll('.dpad-btn').forEach(b => {
+    const d = b.dataset.dir;
+    b.addEventListener('pointerdown', e => { e.preventDefault(); keys[d] = true; getAudioCtx(); });
+    ['pointerup', 'pointerleave', 'pointercancel'].forEach(ev => b.addEventListener(ev, () => { keys[d] = false; }));
+  });
+  document.getElementById('btn-jump-pad').addEventListener('click', () => { if (playerState.onGround) { playerState.vy = 11.6; playerState.onGround = false; sfxJump(); } });
+  document.getElementById('btn-sprint-toggle').addEventListener('click', () => {
+    playerState.sprinting = !playerState.sprinting;
+    document.getElementById('btn-sprint-toggle').classList.toggle('bg-amber-400', playerState.sprinting);
+  });
+
+  // Citizen Bubble Click (+5 Coins + Idiom Tip!)
+  document.getElementById('world-overlays').addEventListener('click', e => {
+    if (e.target === citizenBubbleEl && activeCitizenTarget) {
+      const c = activeCitizenTarget;
+      speakEnglish(c.greet.replace('{name}', state.name));
+      if (!state.citizenTips[c.id]) {
+        state.citizenTips[c.id] = true; state.coins += 5; saveState(); updateHUD(); sfxCorrect();
+        showToast(`💬 ${c.name} (+5 🪙) Tip: ${c.tip}`, 'coin');
+      } else { showToast(`💬 ${c.name}: ${c.tip}`, 'info'); }
+    }
+  });
+
+  document.getElementById('btn-open-profile').addEventListener('click', () => document.getElementById('modal-avatar').classList.remove('hidden'));
+  document.getElementById('btn-open-current-mission').addEventListener('click', () => openWorldModal('tasks'));
+  document.getElementById('btn-quick-mission').addEventListener('click', () => openWorldModal('scenario'));
+  document.getElementById('btn-interact-now').addEventListener('click', () => openWorldModal('scenario'));
+
+  document.getElementById('btn-open-worlds').addEventListener('click', () => { document.getElementById('modal-worlds').classList.remove('hidden'); renderWorldsModal(); });
+  document.getElementById('btn-close-worlds').addEventListener('click', () => document.getElementById('modal-worlds').classList.add('hidden'));
+
+  document.getElementById('btn-close-zone').addEventListener('click', () => { stopAllRecording(); document.getElementById('modal-zone').classList.add('hidden'); });
+  document.querySelectorAll('.ztab-btn').forEach(b => b.addEventListener('click', () => { activeZoneTab = b.dataset.ztab; activeTaskIdx = null; renderWorldModal(); }));
+
+  // Music Jukebox Controls
+  document.getElementById('btn-open-music').addEventListener('click', () => {
+    document.getElementById('music-popover').classList.toggle('hidden');
+    updateMusicUI();
+  });
+  document.getElementById('btn-close-music').addEventListener('click', () => document.getElementById('music-popover').classList.add('hidden'));
+  document.getElementById('btn-music-playpause').addEventListener('click', () => { musicState.playing ? stopMusicLoop() : startMusicLoop(); });
+  document.getElementById('music-volume').addEventListener('input', e => { musicState.volume = Number(e.target.value) / 100; });
+
+  document.getElementById('btn-open-shop').addEventListener('click', () => { document.getElementById('modal-shop').classList.remove('hidden'); renderShopModal(); });
+  document.getElementById('btn-close-shop').addEventListener('click', () => document.getElementById('modal-shop').classList.add('hidden'));
+  document.querySelectorAll('.scat-btn').forEach(b => b.addEventListener('click', () => { activeShopCat = b.dataset.scat; renderShopModal(); }));
+
+  document.getElementById('btn-open-settings').addEventListener('click', () => document.getElementById('modal-settings').classList.remove('hidden'));
+  document.getElementById('btn-close-settings').addEventListener('click', () => document.getElementById('modal-settings').classList.add('hidden'));
+  document.getElementById('btn-bonus-coins').addEventListener('click', () => { state.coins += 300; saveState(); updateHUD(); sfxBuy(); showToast('🎁 +300 BloxCoins added!', 'coin'); });
+  document.getElementById('btn-export-save').addEventListener('click', () => {
+    const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = url; a.download = `ilcity_12worlds_${state.name}.json`;
+    a.click(); URL.revokeObjectURL(url); showToast('Exported JSON save!', 'success');
+  });
+  document.getElementById('input-import-save').addEventListener('change', e => {
+    const f = e.target.files[0]; if (!f) return;
+    const r = new FileReader(); r.onload = ev => {
+      try { state = { ...DEFAULT_STATE, ...JSON.parse(ev.target.result) }; saveState(); updatePlayerAppearance(); loadBiomeWorld(state.activeWorld || 0); showToast('Save imported!', 'success'); }
+      catch (err) { showToast('Invalid JSON.', 'error'); }
+    }; r.readAsText(f);
+  });
+  document.getElementById('btn-reset-save').addEventListener('click', () => {
+    state = JSON.parse(JSON.stringify(DEFAULT_STATE)); saveState(); updatePlayerAppearance(); loadBiomeWorld(0);
+    document.getElementById('modal-settings').classList.add('hidden');
+    document.getElementById('modal-avatar').classList.remove('hidden');
+    document.getElementById('btn-close-avatar').classList.add('hidden');
+  });
+}
+
+window.onload = function () {
+  initThreeWorld();
+  initAvatarModal();
+  wireControls();
+  updateMusicUI();
+  updateHUD();
+};
+</script>
+</body>
+</html>
