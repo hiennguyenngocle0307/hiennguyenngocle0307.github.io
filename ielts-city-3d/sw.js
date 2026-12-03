@@ -1,8 +1,8 @@
 /* IELTS CITY service worker — offline play + fast loading.
    Bump VERSION whenever any cached file changes so players get the update. */
-const VERSION = "ielts-city-v16.1";
+const VERSION = "ielts-city-v17";
 const CORE = [
-  "./", "./index.html", "./app.css", "./manifest.webmanifest",
+  "./", "./index.html", "./city-learn.js", "./app.css", "./manifest.webmanifest",
   "./vendor/three.min.js", "./vendor/confetti.browser.js",
   "./icons/icon-192.png", "./icons/icon-512.png", "./icons/maskable-192.png", "./icons/maskable-512.png",
   "./icons/apple-touch-icon.png", "./icons/favicon-32.png"
