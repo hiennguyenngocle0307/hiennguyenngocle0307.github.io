@@ -1,0 +1,2050 @@
+{
+ "id": "mh-t5-listening",
+ "book": "mh",
+ "test": 5,
+ "series": "MS HIỀN · ĐỀ LUYỆN",
+ "title": "Ms Hiền · Listening Practice Test 5",
+ "original": true,
+ "totalMarks": 40,
+ "parts": [
+  {
+   "part": 1,
+   "title": "Function room booking",
+   "audio": "audio/mh-t5-p1.mp3",
+   "transcript": [
+    {
+     "text": "Simon: Good morning, The Grange Hotel, events team. Simon speaking.",
+     "start": 45.34,
+     "end": 50.44,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Priya: Hello. I'd like to book a room for a party, please. It's a retirement party for my manager. She's leaving after thirty years.",
+     "start": 51.01,
+     "end": 58.7,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Simon: How lovely. When were you thinking of?",
+     "start": 59.27,
+     "end": 62.29,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Priya: We were hoping for Friday the twentieth of June.",
+     "start": 62.86,
+     "end": 65.43,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Simon: Let me look. I'm afraid both our rooms are booked that evening. But the following Friday, the twenty-seventh, is free.",
+     "start": 66.0,
+     "end": 75.68,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Priya: Oh. Well, I suppose that would be OK. She doesn't actually leave until the end of the month.",
+     "start": 76.25,
+     "end": 81.61,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Simon: Good. Now, we have two rooms. The Oak Room is very nice, but it only holds about thirty people.",
+     "start": 82.18,
+     "end": 90.55,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Priya: That's probably too small.",
+     "start": 91.12,
+     "end": 92.78,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Simon: Then I'd recommend the Garden Room. It's bigger, and it has doors that open onto the terrace.",
+     "start": 93.35,
+     "end": 100.13,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Priya: That sounds perfect. We've invited about sixty people, but so far only around forty-five have said they're coming.",
+     "start": 100.7,
+     "end": 107.63,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Simon: That's no problem at all for the Garden Room. Can I take your name?",
+     "start": 108.2,
+     "end": 112.74,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Priya: Yes, it's Priya Mehta. M, E, H, T, A.",
+     "start": 113.31,
+     "end": 117.53,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Simon: Thank you, Ms Mehta.",
+     "start": 118.1,
+     "end": 119.84,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Simon: Now, what kind of food would you like? We can do a three-course sit-down meal.",
+     "start": 158.95,
+     "end": 164.41,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Priya: I think that's a bit formal. People will want to move around and chat. Could we have a buffet instead?",
+     "start": 164.98,
+     "end": 170.94,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Simon: Of course. Do any of your guests have special dietary needs?",
+     "start": 171.51,
+     "end": 176.46,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Priya: Yes, three of them are vegetarian. Nobody's mentioned gluten, so I think that's all.",
+     "start": 177.03,
+     "end": 183.16,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Simon: That's fine. Is there any equipment you'll need? The room already has a microphone and speakers.",
+     "start": 183.73,
+     "end": 190.82,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Priya: Oh, good, because there'll be a few speeches. We'd also like to show some old photos from her career. Could we hire a projector?",
+     "start": 191.39,
+     "end": 199.6,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Simon: Yes, that's twenty pounds extra.",
+     "start": 200.17,
+     "end": 203.12,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Priya: And what's the price for the food? I saw twenty-eight pounds a head on your website.",
+     "start": 203.69,
+     "end": 208.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Simon: That's the lunchtime price, I'm afraid. In the evening, the buffet is thirty-two pounds per person.",
+     "start": 209.04,
+     "end": 216.44,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Priya: OK. That's still within our budget.",
+     "start": 217.01,
+     "end": 219.52,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Simon: To hold the room, I'll need a deposit of a hundred pounds. Could you pay that by Wednesday? Otherwise I may have to offer the date to someone else.",
+     "start": 220.09,
+     "end": 230.03,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Priya: Yes, I'll do it online tomorrow. Thank you so much.",
+     "start": 230.6,
+     "end": 234.14,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t5-p1-g1",
+     "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "title": "The Grange Hotel – Function room booking",
+     "questions": [
+      {
+       "id": "mh-t5-q1",
+       "numbers": [
+        1
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Event: retirement party for the customer's {{1}}",
+       "key": [
+        "manager"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Bữa tiệc chia tay nghỉ hưu cho manager của Priya, không phải cho đồng nghiệp bình thường.",
+       "evidence": [
+        {
+         "sentenceIndex": 1,
+         "text": "Priya: Hello. I'd like to book a room for a party, please. It's a retirement party for my manager. She's leaving after thirty years.",
+         "start": 51.01,
+         "end": 58.7,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q2",
+       "numbers": [
+        2
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Date: Friday {{2}} June",
+       "key": [
+        "27",
+        "27th",
+        "twenty-seventh"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Ngày 20 phòng đã có người đặt; chuyển sang thứ Sáu ngày 27.",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "Simon: Let me look. I'm afraid both our rooms are booked that evening. But the following Friday, the twenty-seventh, is free.",
+         "start": 66.0,
+         "end": 75.68,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q3",
+       "numbers": [
+        3
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Room: the {{3}} Room",
+       "key": [
+        "Garden"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Phòng Oak quá nhỏ; phòng Garden có cửa mở ra sân hiên.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "Simon: Then I'd recommend the Garden Room. It's bigger, and it has doors that open onto the terrace.",
+         "start": 93.35,
+         "end": 100.13,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q4",
+       "numbers": [
+        4
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Number of guests: about {{4}}",
+       "key": [
+        "45",
+        "forty-five"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Mời 60 người nhưng khoảng 45 người nhận lời.",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "Priya: That sounds perfect. We've invited about sixty people, but so far only around forty-five have said they're coming.",
+         "start": 100.7,
+         "end": 107.63,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q5",
+       "numbers": [
+        5
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Contact name: Priya {{5}}",
+       "key": [
+        "Mehta"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Họ đánh vần M-E-H-T-A.",
+       "evidence": [
+        {
+         "sentenceIndex": 11,
+         "text": "Priya: Yes, it's Priya Mehta. M, E, H, T, A.",
+         "start": 113.31,
+         "end": 117.53,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t5-p1-g2",
+     "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t5-q6",
+       "numbers": [
+        6
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Food: a {{6}} (not a sit-down meal)",
+       "key": [
+        "buffet"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Bữa ăn ngồi bàn quá trang trọng; chọn buffet để khách đi lại trò chuyện.",
+       "evidence": [
+        {
+         "sentenceIndex": 14,
+         "text": "Priya: I think that's a bit formal. People will want to move around and chat. Could we have a buffet instead?",
+         "start": 164.98,
+         "end": 170.94,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q7",
+       "numbers": [
+        7
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Three guests need {{7}} food",
+       "key": [
+        "vegetarian"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Có ba khách ăn chay (vegetarian); không ai cần đồ ăn không gluten.",
+       "evidence": [
+        {
+         "sentenceIndex": 16,
+         "text": "Priya: Yes, three of them are vegetarian. Nobody's mentioned gluten, so I think that's all.",
+         "start": 177.03,
+         "end": 183.16,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q8",
+       "numbers": [
+        8
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Equipment: a {{8}} for showing photos",
+       "key": [
+        "projector"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Micro đã có sẵn trong phòng; cần thuê thêm projector để chiếu ảnh.",
+       "evidence": [
+        {
+         "sentenceIndex": 18,
+         "text": "Priya: Oh, good, because there'll be a few speeches. We'd also like to show some old photos from her career. Could we hire a projector?",
+         "start": 191.39,
+         "end": 199.6,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q9",
+       "numbers": [
+        9
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Price per person: £{{9}}",
+       "key": [
+        "32",
+        "£32"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Giá trên website là £28 nhưng đó là giá trưa; tiệc tối là £32.",
+       "evidence": [
+        {
+         "sentenceIndex": 21,
+         "text": "Simon: That's the lunchtime price, I'm afraid. In the evening, the buffet is thirty-two pounds per person.",
+         "start": 209.04,
+         "end": 216.44,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q10",
+       "numbers": [
+        10
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Deposit must be paid by {{10}}",
+       "key": [
+        "Wednesday"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Phải trả tiền cọc trước Wednesday, nếu không phòng sẽ nhường cho người khác.",
+       "evidence": [
+        {
+         "sentenceIndex": 23,
+         "text": "Simon: To hold the room, I'll need a deposit of a hundred pounds. Could you pay that by Wednesday? Otherwise I may have to offer the date to someone else.",
+         "start": 220.09,
+         "end": 230.03,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Westbrook Library",
+   "audio": "audio/mh-t5-p2.mp3",
+   "transcript": [
+    {
+     "text": "Thanks for having me on the programme. I'm Neil Carter, and I manage Westbrook Library, which reopens next Monday after some big changes.",
+     "start": 43.68,
+     "end": 52.17,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The first thing you'll notice is the new name on the front of the building. A lot of people have guessed that it's named after a local novelist.",
+     "start": 52.94,
+     "end": 60.17,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In fact, it's named after Margaret Hale, who worked here as the librarian for forty years. Everyone in the town seems to remember her.",
+     "start": 60.94,
+     "end": 68.45,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We've also changed our opening hours. We'll now open later in the morning but stay open until eight in the evening. That wasn't about saving money or staff. It's simply what our users asked for in last year's survey.",
+     "start": 69.22,
+     "end": 81.62,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "There's good news about borrowing, too. Members used to be able to take out ten items at a time. That's now gone up to fifteen. And you can download up to twenty e-books a month.",
+     "start": 82.39,
+     "end": 93.33,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "You may remember that we stopped charging children for late returns a couple of years ago. Well, now we've done away with fines for everyone. We found they were stopping people from coming back.",
+     "start": 94.1,
+     "end": 104.99,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And the café is open again. It's being run by students from the catering college, who are getting real work experience. It keeps the same hours as the library, by the way, and second-hand books are sold at the front desk, not in the café.",
+     "start": 105.76,
+     "end": 118.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Let me run through some of our other services.",
+     "start": 157.76,
+     "end": 160.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The homework club for secondary school pupils continues every weekday afternoon. It's run entirely by volunteers, mostly retired teachers, and they do a wonderful job.",
+     "start": 161.24,
+     "end": 170.94,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Our computer classes are very popular with older people, but plenty of younger people come along too. Places are limited, so you'll need to book in advance at the desk or online.",
+     "start": 171.71,
+     "end": 181.75,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Something we've introduced this year is a language café. People who want to practise a language meet native speakers over a coffee. It's been a great success.",
+     "start": 182.52,
+     "end": 191.87,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The local history room used to be on the ground floor, next to the children's library. It's now moved up to the top floor, where it's much quieter.",
+     "start": 192.64,
+     "end": 200.3,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And finally, film nights. Many of you enjoyed those, but I'm afraid they're on hold for now while our projector is being repaired. We hope to start again in the spring.",
+     "start": 201.07,
+     "end": 211.3,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So do come and see us. Membership is still completely free.",
+     "start": 212.07,
+     "end": 216.82,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t5-p2-g1",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "Westbrook Library",
+     "questions": [
+      {
+       "id": "mh-t5-q11",
+       "numbers": [
+        11
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "The library has been renamed after",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "a local writer."
+        },
+        {
+         "key": "B",
+         "text": "a former librarian."
+        },
+        {
+         "key": "C",
+         "text": "the street it stands on."
+        }
+       ],
+       "why": "Nhiều người đoán là một nhà văn địa phương, nhưng tên mới là của bà Margaret Hale, thủ thư làm việc ở đây 40 năm → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 2,
+         "text": "In fact, it's named after Margaret Hale, who worked here as the librarian for forty years. Everyone in the town seems to remember her.",
+         "start": 60.94,
+         "end": 68.45,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q12",
+       "numbers": [
+        12
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Why have the opening hours changed?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "There were not enough staff."
+        },
+        {
+         "key": "B",
+         "text": "Users asked for the change."
+        },
+        {
+         "key": "C",
+         "text": "Energy costs have risen."
+        }
+       ],
+       "why": "Giờ mở cửa thay đổi vì người dùng yêu cầu trong khảo sát; nhân sự và chi phí năng lượng không phải lý do → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "We've also changed our opening hours. We'll now open later in the morning but stay open until eight in the evening. That wasn't about saving money or staff. It's simply what our users asked for in last year's survey.",
+         "start": 69.22,
+         "end": 81.62,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q13",
+       "numbers": [
+        13
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "How many items can members now borrow at one time?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "ten"
+        },
+        {
+         "key": "B",
+         "text": "fifteen"
+        },
+        {
+         "key": "C",
+         "text": "twenty"
+        }
+       ],
+       "why": "Trước đây 10, nay tăng lên 15; con số 20 là số sách điện tử tải mỗi tháng → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "There's good news about borrowing, too. Members used to be able to take out ten items at a time. That's now gone up to fifteen. And you can download up to twenty e-books a month.",
+         "start": 82.39,
+         "end": 93.33,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q14",
+       "numbers": [
+        14
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What has happened to fines for late returns?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "They have been removed for children only."
+        },
+        {
+         "key": "B",
+         "text": "They have been removed for everyone."
+        },
+        {
+         "key": "C",
+         "text": "They have been reduced."
+        }
+       ],
+       "why": "Trước đây chỉ trẻ em được miễn; nay bỏ hẳn tiền phạt cho tất cả mọi người → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "You may remember that we stopped charging children for late returns a couple of years ago. Well, now we've done away with fines for everyone. We found they were stopping people from coming back.",
+         "start": 94.1,
+         "end": 104.99,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q15",
+       "numbers": [
+        15
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "The new café is",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "run by students from a catering college."
+        },
+        {
+         "key": "B",
+         "text": "open for longer than the library."
+        },
+        {
+         "key": "C",
+         "text": "selling second-hand books."
+        }
+       ],
+       "why": "Quán do sinh viên trường dạy nấu ăn điều hành; giờ mở cửa giống thư viện, sách cũ bán ở quầy khác → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 6,
+         "text": "And the café is open again. It's being run by students from the catering college, who are getting real work experience. It keeps the same hours as the library, by the way, and second-hand books are sold at the front desk, not in the café.",
+         "start": 105.76,
+         "end": 118.24,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t5-p2-g2",
+     "instruction": "What does the speaker say about each service? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+     "title": "Library services",
+     "questions": [
+      {
+       "id": "mh-t5-q16",
+       "numbers": [
+        16
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "homework club",
+       "key": "F",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It is new this year."
+        },
+        {
+         "key": "B",
+         "text": "It is free for members."
+        },
+        {
+         "key": "C",
+         "text": "It must be booked in advance."
+        },
+        {
+         "key": "D",
+         "text": "It is mainly used by older people."
+        },
+        {
+         "key": "E",
+         "text": "It has moved to a different floor."
+        },
+        {
+         "key": "F",
+         "text": "It is run by volunteers."
+        },
+        {
+         "key": "G",
+         "text": "It is temporarily unavailable."
+        }
+       ],
+       "why": "Câu lạc bộ làm bài tập do các giáo viên đã nghỉ hưu tình nguyện điều hành → F.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "The homework club for secondary school pupils continues every weekday afternoon. It's run entirely by volunteers, mostly retired teachers, and they do a wonderful job.",
+         "start": 161.24,
+         "end": 170.94,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q17",
+       "numbers": [
+        17
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "computer classes",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It is new this year."
+        },
+        {
+         "key": "B",
+         "text": "It is free for members."
+        },
+        {
+         "key": "C",
+         "text": "It must be booked in advance."
+        },
+        {
+         "key": "D",
+         "text": "It is mainly used by older people."
+        },
+        {
+         "key": "E",
+         "text": "It has moved to a different floor."
+        },
+        {
+         "key": "F",
+         "text": "It is run by volunteers."
+        },
+        {
+         "key": "G",
+         "text": "It is temporarily unavailable."
+        }
+       ],
+       "why": "Lớp máy tính rất đông nên phải đặt chỗ trước → C. Người lớn tuổi đến nhiều nhưng cả người trẻ cũng học (bẫy D).",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "Our computer classes are very popular with older people, but plenty of younger people come along too. Places are limited, so you'll need to book in advance at the desk or online.",
+         "start": 171.71,
+         "end": 181.75,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q18",
+       "numbers": [
+        18
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "language café",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It is new this year."
+        },
+        {
+         "key": "B",
+         "text": "It is free for members."
+        },
+        {
+         "key": "C",
+         "text": "It must be booked in advance."
+        },
+        {
+         "key": "D",
+         "text": "It is mainly used by older people."
+        },
+        {
+         "key": "E",
+         "text": "It has moved to a different floor."
+        },
+        {
+         "key": "F",
+         "text": "It is run by volunteers."
+        },
+        {
+         "key": "G",
+         "text": "It is temporarily unavailable."
+        }
+       ],
+       "why": "Quán cà phê ngoại ngữ là dịch vụ mới năm nay → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "Something we've introduced this year is a language café. People who want to practise a language meet native speakers over a coffee. It's been a great success.",
+         "start": 182.52,
+         "end": 191.87,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q19",
+       "numbers": [
+        19
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "local history room",
+       "key": "E",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It is new this year."
+        },
+        {
+         "key": "B",
+         "text": "It is free for members."
+        },
+        {
+         "key": "C",
+         "text": "It must be booked in advance."
+        },
+        {
+         "key": "D",
+         "text": "It is mainly used by older people."
+        },
+        {
+         "key": "E",
+         "text": "It has moved to a different floor."
+        },
+        {
+         "key": "F",
+         "text": "It is run by volunteers."
+        },
+        {
+         "key": "G",
+         "text": "It is temporarily unavailable."
+        }
+       ],
+       "why": "Phòng lịch sử địa phương chuyển từ tầng trệt lên tầng trên cùng → E.",
+       "evidence": [
+        {
+         "sentenceIndex": 11,
+         "text": "The local history room used to be on the ground floor, next to the children's library. It's now moved up to the top floor, where it's much quieter.",
+         "start": 192.64,
+         "end": 200.3,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q20",
+       "numbers": [
+        20
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "film nights",
+       "key": "G",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It is new this year."
+        },
+        {
+         "key": "B",
+         "text": "It is free for members."
+        },
+        {
+         "key": "C",
+         "text": "It must be booked in advance."
+        },
+        {
+         "key": "D",
+         "text": "It is mainly used by older people."
+        },
+        {
+         "key": "E",
+         "text": "It has moved to a different floor."
+        },
+        {
+         "key": "F",
+         "text": "It is run by volunteers."
+        },
+        {
+         "key": "G",
+         "text": "It is temporarily unavailable."
+        }
+       ],
+       "why": "Đêm chiếu phim tạm dừng đến khi sửa xong máy chiếu → G.",
+       "evidence": [
+        {
+         "sentenceIndex": 12,
+         "text": "And finally, film nights. Many of you enjoyed those, but I'm afraid they're on hold for now while our projector is being repaired. We hope to start again in the spring.",
+         "start": 201.07,
+         "end": 211.3,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Field trip to a wind farm",
+   "audio": "audio/mh-t5-p3.mp3",
+   "transcript": [
+    {
+     "text": "Leo: So, Hannah, what did you think of the wind farm trip?",
+     "start": 44.62,
+     "end": 48.11,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Hannah: I really enjoyed it. I knew the turbines would be huge, so that wasn't a surprise. But I found it fascinating to hear how they're maintained, with engineers climbing up inside every few months.",
+     "start": 48.68,
+     "end": 60.71,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Leo: Me too. And I hadn't realised how carefully they watch the birds and bats around the site. They've got cameras and sensors everywhere.",
+     "start": 61.28,
+     "end": 71.51,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Hannah: The control room was a bit boring, though. Just lots of screens.",
+     "start": 72.08,
+     "end": 75.61,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Leo: Agreed. It's a shame we couldn't go up one of the turbines.",
+     "start": 76.18,
+     "end": 80.78,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Hannah: Yes, it was far too windy that day for them to let us climb. Ironic, really.",
+     "start": 81.35,
+     "end": 86.37,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Leo: And we didn't have nearly enough time to ask questions at the end. I had a whole list.",
+     "start": 86.94,
+     "end": 94.12,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Hannah: Still, at least the bus was on time, and the guide was there all day.",
+     "start": 94.69,
+     "end": 99.12,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Leo: And we got all our measurements.",
+     "start": 99.69,
+     "end": 101.88,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Hannah: What did you think of the guide's talk on energy storage?",
+     "start": 142.3,
+     "end": 145.2,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Leo: I thought it was interesting.",
+     "start": 145.77,
+     "end": 147.56,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Hannah: Really? I found it really hard to follow. He used so many technical terms that I got lost.",
+     "start": 148.13,
+     "end": 154.58,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Leo: That's true, he did assume we knew a lot. What surprised me was the survey of local people.",
+     "start": 155.15,
+     "end": 162.14,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Hannah: In what way?",
+     "start": 162.71,
+     "end": 163.66,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Leo: I'd expected them to be against the turbines. But most of them were actually in favour of the wind farm.",
+     "start": 164.23,
+     "end": 172.0,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Hannah: Yes, especially since the company helped pay for the new village hall.",
+     "start": 172.57,
+     "end": 176.75,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Leo: And what about the noise? I'd read that it can be terrible.",
+     "start": 177.32,
+     "end": 181.57,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Hannah: So had I. But it was much quieter than I thought it would be. You could have a normal conversation right underneath one.",
+     "start": 182.14,
+     "end": 188.51,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Leo: Exactly. Now, for the report, we said we'd compare it with a solar farm.",
+     "start": 189.08,
+     "end": 194.83,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Hannah: I've been thinking about that. I think it'd be better to compare it with an offshore wind farm. Then we'd be comparing the same kind of data.",
+     "start": 195.4,
+     "end": 203.65,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Leo: Good idea. And I think we should include a map of the whole site. It would make the layout much easier to understand.",
+     "start": 204.22,
+     "end": 213.29,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Hannah: Fine. The deadline's in two weeks. Should we ask for an extension?",
+     "start": 213.86,
+     "end": 218.14,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Leo: I'd rather not. If we both work hard, we could finish a first draft by the weekend.",
+     "start": 218.71,
+     "end": 225.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Hannah: OK, let's aim for that.",
+     "start": 225.81,
+     "end": 227.72,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t5-p3-g1",
+     "instruction": "Choose TWO letters, A–E.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t5-q21",
+       "numbers": [
+        21,
+        22
+       ],
+       "marks": 2,
+       "type": "multiselect",
+       "text": "Which TWO aspects of the visit did the students find most interesting?",
+       "key": [
+        "B",
+        "E"
+       ],
+       "choose": 2,
+       "choices": [
+        {
+         "key": "A",
+         "text": "the size of the turbines"
+        },
+        {
+         "key": "B",
+         "text": "how the turbines are maintained"
+        },
+        {
+         "key": "C",
+         "text": "local people's opinions"
+        },
+        {
+         "key": "D",
+         "text": "the control room"
+        },
+        {
+         "key": "E",
+         "text": "the monitoring of wildlife"
+        }
+       ],
+       "why": "Hai điều thú vị nhất: cách bảo dưỡng tua-bin (B) và việc theo dõi chim, dơi (E). Kích thước tua-bin họ đã biết trước, phòng điều khiển thì nhàm.",
+       "evidence": [
+        {
+         "sentenceIndex": 1,
+         "text": "Hannah: I really enjoyed it. I knew the turbines would be huge, so that wasn't a surprise. But I found it fascinating to hear how they're maintained, with engineers climbing up inside every few months.",
+         "start": 48.68,
+         "end": 60.71,
+         "timestampStatus": "exact-from-synthesis"
+        },
+        {
+         "sentenceIndex": 2,
+         "text": "Leo: Me too. And I hadn't realised how carefully they watch the birds and bats around the site. They've got cameras and sensors everywhere.",
+         "start": 61.28,
+         "end": 71.51,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q23",
+       "numbers": [
+        23,
+        24
+       ],
+       "marks": 2,
+       "type": "multiselect",
+       "text": "Which TWO problems did they have during the trip?",
+       "key": [
+        "B",
+        "D"
+       ],
+       "choose": 2,
+       "choices": [
+        {
+         "key": "A",
+         "text": "The bus arrived late."
+        },
+        {
+         "key": "B",
+         "text": "The weather stopped them going up a turbine."
+        },
+        {
+         "key": "C",
+         "text": "The guide was not available."
+        },
+        {
+         "key": "D",
+         "text": "There was not enough time for questions."
+        },
+        {
+         "key": "E",
+         "text": "Some of their data was lost."
+        }
+       ],
+       "why": "Gió quá mạnh nên không được leo lên tua-bin (B) và không đủ thời gian đặt câu hỏi (D). Xe buýt đúng giờ, hướng dẫn viên có mặt, dữ liệu còn đủ.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "Hannah: Yes, it was far too windy that day for them to let us climb. Ironic, really.",
+         "start": 81.35,
+         "end": 86.37,
+         "timestampStatus": "exact-from-synthesis"
+        },
+        {
+         "sentenceIndex": 6,
+         "text": "Leo: And we didn't have nearly enough time to ask questions at the end. I had a whole list.",
+         "start": 86.94,
+         "end": 94.12,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t5-p3-g2",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t5-q25",
+       "numbers": [
+        25
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Hannah thought the guide's explanation of energy storage was",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "too technical."
+        },
+        {
+         "key": "B",
+         "text": "out of date."
+        },
+        {
+         "key": "C",
+         "text": "very clear."
+        }
+       ],
+       "why": "Hannah thấy phần giải thích về lưu trữ năng lượng quá nhiều thuật ngữ kỹ thuật → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 11,
+         "text": "Hannah: Really? I found it really hard to follow. He used so many technical terms that I got lost.",
+         "start": 148.13,
+         "end": 154.58,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q26",
+       "numbers": [
+        26
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What surprised Leo about local residents?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "Most of them supported the wind farm."
+        },
+        {
+         "key": "B",
+         "text": "They were paid compensation."
+        },
+        {
+         "key": "C",
+         "text": "They had not been consulted."
+        }
+       ],
+       "why": "Leo tưởng dân sẽ phản đối, nhưng khảo sát cho thấy đa số ủng hộ → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 14,
+         "text": "Leo: I'd expected them to be against the turbines. But most of them were actually in favour of the wind farm.",
+         "start": 164.23,
+         "end": 172.0,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q27",
+       "numbers": [
+        27
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "They agree that the noise from the turbines was",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "quieter than they had expected."
+        },
+        {
+         "key": "B",
+         "text": "a problem near the visitor centre."
+        },
+        {
+         "key": "C",
+         "text": "impossible to measure."
+        }
+       ],
+       "why": "Cả hai bất ngờ vì tiếng ồn nhỏ hơn họ nghĩ → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 17,
+         "text": "Hannah: So had I. But it was much quieter than I thought it would be. You could have a normal conversation right underneath one.",
+         "start": 182.14,
+         "end": 188.51,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q28",
+       "numbers": [
+        28
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "In their report, they will compare the wind farm with",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "a solar farm."
+        },
+        {
+         "key": "B",
+         "text": "a coal power station."
+        },
+        {
+         "key": "C",
+         "text": "an offshore wind farm."
+        }
+       ],
+       "why": "Họ định so với nhà máy điện mặt trời nhưng quyết định so với trang trại gió ngoài khơi vì có số liệu cùng loại → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 19,
+         "text": "Hannah: I've been thinking about that. I think it'd be better to compare it with an offshore wind farm. Then we'd be comparing the same kind of data.",
+         "start": 195.4,
+         "end": 203.65,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q29",
+       "numbers": [
+        29
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Leo suggests including",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "an interview with an engineer."
+        },
+        {
+         "key": "B",
+         "text": "a map of the site."
+        },
+        {
+         "key": "C",
+         "text": "figures on building costs."
+        }
+       ],
+       "why": "Leo đề nghị đưa bản đồ khu vực vào báo cáo → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 20,
+         "text": "Leo: Good idea. And I think we should include a map of the whole site. It would make the layout much easier to understand.",
+         "start": 204.22,
+         "end": 213.29,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q30",
+       "numbers": [
+        30
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What do they decide about the deadline?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "to ask for more time"
+        },
+        {
+         "key": "B",
+         "text": "to finish a draft by the weekend"
+        },
+        {
+         "key": "C",
+         "text": "to divide the writing between them"
+        }
+       ],
+       "why": "Không xin gia hạn; họ đặt mục tiêu xong bản nháp trước cuối tuần → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 22,
+         "text": "Leo: I'd rather not. If we both work hard, we could finish a first draft by the weekend.",
+         "start": 218.71,
+         "end": 225.24,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "title": "Mapping the ocean floor",
+   "audio": "audio/mh-t5-p4.mp3",
+   "transcript": [
+    {
+     "text": "Good afternoon. It's often said that we know more about the surface of the Moon than about the bottom of our own oceans. That may sound like an exaggeration, but it's not far from the truth.",
+     "start": 57.22,
+     "end": 68.66,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Even today, only about a quarter of the ocean floor has been mapped in any detail. The rest we know only roughly.",
+     "start": 69.43,
+     "end": 75.88,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "For centuries, the only way to measure the depth of the sea was very simple. Sailors lowered a rope with a heavy weight on the end until it touched the bottom. In deep water, this could take hours, and the results weren't very accurate.",
+     "start": 76.65,
+     "end": 90.36,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Things changed in the nineteen twenties, when ships began to use sound. A pulse is sent down from the ship, and the time it takes for the echo to return tells you how deep the water is.",
+     "start": 91.13,
+     "end": 102.54,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Modern survey ships use a more advanced version of this, which sends out many beams at once. Instead of measuring a single point, the ship maps a wide strip of the seabed as it moves along.",
+     "start": 103.31,
+     "end": 115.8,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Satellites also help. They can't see the bottom of the sea, of course. But they can measure tiny differences in the height of the sea surface, which are caused by mountains and valleys far below.",
+     "start": 116.57,
+     "end": 128.25,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The problem is that satellite maps are not very detailed, and mapping deep water from ships is slow and expensive. A single ship can take years to cover a small area.",
+     "start": 129.02,
+     "end": 139.98,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That's why there's so much interest in underwater robots, which can travel close to the seabed on their own. Their main weakness at the moment is their batteries, which only last a day or two before the robot has to return to the surface.",
+     "start": 140.75,
+     "end": 155.14,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So why do we need these maps? Well, one reason is safety. The shape of the seabed affects how waves travel, so accurate maps help scientists to predict tsunamis.",
+     "start": 155.91,
+     "end": 167.14,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "They're also essential for industry. Almost all international internet traffic travels through cables on the sea floor, and engineers need to know where it's safe to lay them.",
+     "start": 167.91,
+     "end": 178.46,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "However, not everyone welcomes this new knowledge. Some environmental groups are worried that the maps will be used by companies that want to mine the seabed for valuable metals, damaging places we've only just discovered.",
+     "start": 179.23,
+     "end": 193.52,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We'll come back to that debate next week.",
+     "start": 194.29,
+     "end": 196.48,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t5-p4-g1",
+     "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+     "title": "Mapping the ocean floor",
+     "questions": [
+      {
+       "id": "mh-t5-q31",
+       "numbers": [
+        31
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Only about a {{31}} of the ocean floor has been mapped in detail.",
+       "key": [
+        "quarter"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Chỉ khoảng một phần tư (quarter) đáy đại dương được lập bản đồ chi tiết.",
+       "evidence": [
+        {
+         "sentenceIndex": 1,
+         "text": "Even today, only about a quarter of the ocean floor has been mapped in any detail. The rest we know only roughly.",
+         "start": 69.43,
+         "end": 75.88,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q32",
+       "numbers": [
+        32
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Early sailors measured depth by lowering a weighted {{32}}.",
+       "key": [
+        "rope"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Thủy thủ xưa thả một sợi rope có buộc vật nặng để đo độ sâu.",
+       "evidence": [
+        {
+         "sentenceIndex": 2,
+         "text": "For centuries, the only way to measure the depth of the sea was very simple. Sailors lowered a rope with a heavy weight on the end until it touched the bottom. In deep water, this could take hours, and the results weren't very accurate.",
+         "start": 76.65,
+         "end": 90.36,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q33",
+       "numbers": [
+        33
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "From the 1920s, ships used {{33}} to measure depth.",
+       "key": [
+        "sound"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Từ thập niên 1920, tàu dùng sound (sóng âm dội lại) để đo.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "Things changed in the nineteen twenties, when ships began to use sound. A pulse is sent down from the ship, and the time it takes for the echo to return tells you how deep the water is.",
+         "start": 91.13,
+         "end": 102.54,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q34",
+       "numbers": [
+        34
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Modern ships map a wide {{34}} of seabed at a time.",
+       "key": [
+        "strip"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Tàu hiện đại quét một dải (strip) rộng đáy biển mỗi lần đi qua.",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "Modern survey ships use a more advanced version of this, which sends out many beams at once. Instead of measuring a single point, the ship maps a wide strip of the seabed as it moves along.",
+         "start": 103.31,
+         "end": 115.8,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q35",
+       "numbers": [
+        35
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Satellites measure tiny changes in the height of the sea {{35}}.",
+       "key": [
+        "surface"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Vệ tinh đo các thay đổi rất nhỏ về độ cao mặt biển (sea surface).",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "Satellites also help. They can't see the bottom of the sea, of course. But they can measure tiny differences in the height of the sea surface, which are caused by mountains and valleys far below.",
+         "start": 116.57,
+         "end": 128.25,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q36",
+       "numbers": [
+        36
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Detailed mapping of deep water is slow and {{36}}.",
+       "key": [
+        "expensive"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Lập bản đồ vùng nước sâu chậm và expensive.",
+       "evidence": [
+        {
+         "sentenceIndex": 6,
+         "text": "The problem is that satellite maps are not very detailed, and mapping deep water from ships is slow and expensive. A single ship can take years to cover a small area.",
+         "start": 129.02,
+         "end": 139.98,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q37",
+       "numbers": [
+        37
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Underwater robots are limited by their {{37}}.",
+       "key": [
+        "batteries"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Robot dưới nước bị giới hạn bởi batteries, phải nổi lên sạc.",
+       "evidence": [
+        {
+         "sentenceIndex": 7,
+         "text": "That's why there's so much interest in underwater robots, which can travel close to the seabed on their own. Their main weakness at the moment is their batteries, which only last a day or two before the robot has to return to the surface.",
+         "start": 140.75,
+         "end": 155.14,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q38",
+       "numbers": [
+        38
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Seabed maps help scientists predict {{38}}.",
+       "key": [
+        "tsunamis"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Bản đồ đáy biển giúp dự đoán tsunamis (sóng thần).",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "So why do we need these maps? Well, one reason is safety. The shape of the seabed affects how waves travel, so accurate maps help scientists to predict tsunamis.",
+         "start": 155.91,
+         "end": 167.14,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q39",
+       "numbers": [
+        39
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Maps are needed to find routes for internet {{39}}.",
+       "key": [
+        "cables"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Cần bản đồ để chọn tuyến đặt cáp internet (cables).",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "They're also essential for industry. Almost all international internet traffic travels through cables on the sea floor, and engineers need to know where it's safe to lay them.",
+         "start": 167.91,
+         "end": 178.46,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t5-q40",
+       "numbers": [
+        40
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Some people fear that companies will use the maps to {{40}} the seabed.",
+       "key": [
+        "mine"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Lo ngại các công ty dùng bản đồ để khai khoáng (mine) đáy biển.",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "However, not everyone welcomes this new knowledge. Some environmental groups are worried that the maps will be used by companies that want to mine the seabed for valuable metals, damaging places we've only just discovered.",
+         "start": 179.23,
+         "end": 193.52,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scoring": {
+  "oneMarkPerNumber": true,
+  "caseSensitive": false,
+  "multiselect": "Câu chọn hai: mỗi lựa chọn đúng một điểm, không phân biệt thứ tự; chọn quá số lượng thì 0 điểm.",
+  "completion": "So khớp không phân biệt hoa thường, chuẩn hoá khoảng trắng; áp giới hạn số từ/số.",
+  "bandNote": "Điểm /40 dùng để tự luyện; không phải điểm IELTS chính thức."
+ },
+ "source": {
+  "answerKey": "đáp án của đề do Ms Hiền biên soạn",
+  "authoring": "Đề, bài nghe và đáp án do Ms Hiền biên soạn theo dạng bài IELTS/Cambridge; không sao chép đề Cambridge.",
+  "audio": "Giọng đọc tổng hợp (Piper, giọng Anh-Anh). Mốc thời gian lấy trực tiếp khi dựng audio.",
+  "answerCrosschecks": [],
+  "corrections": [],
+  "reviewDate": "2026-12-03",
+  "limitations": [
+   "Giọng đọc là giọng máy; tốc độ và ngữ điệu có thể khác bài thi thật."
+  ]
+ }
+}

@@ -1,0 +1,1979 @@
+{
+ "id": "mh-t7-listening",
+ "book": "mh",
+ "test": 7,
+ "series": "MS HIỀN · ĐỀ LUYỆN",
+ "title": "Ms Hiền · Listening Practice Test 7",
+ "original": true,
+ "totalMarks": 40,
+ "parts": [
+  {
+   "part": 1,
+   "title": "Repair request",
+   "audio": "audio/mh-t7-p1.mp3",
+   "transcript": [
+    {
+     "text": "Housing officer: Parkside Housing, repairs line. How can I help?",
+     "start": 46.36,
+     "end": 50.42,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Jessica: Hello. I'd like to report a couple of problems in my flat, please.",
+     "start": 50.99,
+     "end": 55.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Housing officer: Of course. Can I have your name?",
+     "start": 55.81,
+     "end": 58.53,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Jessica: It's Jessica Whitlow. W, H, I, T, L, O, W.",
+     "start": 59.1,
+     "end": 63.99,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Housing officer: Thank you. And which flat are you in?",
+     "start": 64.56,
+     "end": 67.14,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Jessica: Number seventeen, in Elmwood House.",
+     "start": 67.71,
+     "end": 69.92,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Housing officer: Is that one seven, or seven oh?",
+     "start": 70.49,
+     "end": 72.68,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Jessica: One seven.",
+     "start": 73.25,
+     "end": 74.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Housing officer: Thanks. What's the first problem?",
+     "start": 74.61,
+     "end": 77.36,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Jessica: There's water coming through the ceiling. At first I thought it was in the kitchen, but when I looked properly, it's actually coming through the ceiling of the bathroom.",
+     "start": 77.93,
+     "end": 86.73,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Housing officer: And how long has this been happening?",
+     "start": 87.3,
+     "end": 89.42,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Jessica: I first noticed it three days ago. The people upstairs had some work done about a week ago, so I wonder if that's the cause.",
+     "start": 89.99,
+     "end": 97.95,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Housing officer: Possibly. We'll check. And what's the second problem?",
+     "start": 98.52,
+     "end": 102.98,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Jessica: The front door is fine, but the bedroom window won't lock any more. I'm on the ground floor, so I'm a bit worried about it.",
+     "start": 103.55,
+     "end": 111.37,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Housing officer: I understand. We'll treat that as urgent.",
+     "start": 111.94,
+     "end": 116.08,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Housing officer: When would be the best time for someone to visit?",
+     "start": 155.07,
+     "end": 158.12,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Jessica: I work at a school in the mornings, so the afternoon would be best.",
+     "start": 158.69,
+     "end": 162.59,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Housing officer: And if you're not in, is there a way for the repair team to get in?",
+     "start": 163.16,
+     "end": 167.1,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Jessica: Yes, my neighbour at number eighteen has a spare key. She's nearly always at home.",
+     "start": 167.67,
+     "end": 173.0,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Housing officer: That's helpful. Are there any pets in the flat? The team always like to know.",
+     "start": 173.57,
+     "end": 179.38,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Jessica: I used to have a cat, but sadly she died last year. I've got a small dog now, but he's very friendly.",
+     "start": 179.95,
+     "end": 186.62,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Housing officer: I'll make a note of it. Now, your reference number is four five eight two. Please quote that if you call again.",
+     "start": 187.19,
+     "end": 195.43,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Jessica: Four five eight two. Got it.",
+     "start": 196.0,
+     "end": 198.09,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Housing officer: Is there anything else I can help with?",
+     "start": 198.66,
+     "end": 200.92,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Jessica: Actually, yes. I've just received a letter about a new collection timetable. Could you send me some information about the recycling bins? I'm not sure which one is for glass.",
+     "start": 201.49,
+     "end": 212.22,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Housing officer: Of course. I'll email it to you today.",
+     "start": 212.79,
+     "end": 216.4,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t7-p1-g1",
+     "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "title": "Parkside Housing – Repair request",
+     "questions": [
+      {
+       "id": "mh-t7-q1",
+       "numbers": [
+        1
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Tenant's name: Jessica {{1}}",
+       "key": [
+        "Whitlow"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Họ đánh vần W-H-I-T-L-O-W.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "Jessica: It's Jessica Whitlow. W, H, I, T, L, O, W.",
+         "start": 59.1,
+         "end": 63.99,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q2",
+       "numbers": [
+        2
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Flat number: {{2}}",
+       "key": [
+        "17",
+        "seventeen"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Căn hộ số 17 (seventeen), không phải 70 – bẫy -teen / -ty.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "Jessica: Number seventeen, in Elmwood House.",
+         "start": 67.71,
+         "end": 69.92,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q3",
+       "numbers": [
+        3
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Problem 1: water leaking in the {{3}}",
+       "key": [
+        "bathroom"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Ban đầu chị tưởng nước rò ở bếp, nhưng thực ra nước chảy từ trần bathroom.",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "Jessica: There's water coming through the ceiling. At first I thought it was in the kitchen, but when I looked properly, it's actually coming through the ceiling of the bathroom.",
+         "start": 77.93,
+         "end": 86.73,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q4",
+       "numbers": [
+        4
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Leak started {{4}} days ago",
+       "key": [
+        "3",
+        "three"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Chị để ý từ ba ngày trước; một tuần là thời điểm hàng xóm tầng trên sửa nhà.",
+       "evidence": [
+        {
+         "sentenceIndex": 11,
+         "text": "Jessica: I first noticed it three days ago. The people upstairs had some work done about a week ago, so I wonder if that's the cause.",
+         "start": 89.99,
+         "end": 97.95,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q5",
+       "numbers": [
+        5
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Problem 2: the bedroom {{5}} does not lock",
+       "key": [
+        "window"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Cửa chính vẫn khoá được; window phòng ngủ thì không đóng khoá được.",
+       "evidence": [
+        {
+         "sentenceIndex": 13,
+         "text": "Jessica: The front door is fine, but the bedroom window won't lock any more. I'm on the ground floor, so I'm a bit worried about it.",
+         "start": 103.55,
+         "end": 111.37,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t7-p1-g2",
+     "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t7-q6",
+       "numbers": [
+        6
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Best time for a visit: {{6}}",
+       "key": [
+        "afternoon",
+        "afternoons"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Buổi sáng chị đi làm ở trường; buổi chiều thì ở nhà.",
+       "evidence": [
+        {
+         "sentenceIndex": 16,
+         "text": "Jessica: I work at a school in the mornings, so the afternoon would be best.",
+         "start": 158.69,
+         "end": 162.59,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q7",
+       "numbers": [
+        7
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "If she is out, a key is available from her {{7}}",
+       "key": [
+        "neighbour",
+        "neighbor"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Nếu vắng nhà, thợ có thể lấy chìa khoá ở nhà neighbour số 18.",
+       "evidence": [
+        {
+         "sentenceIndex": 18,
+         "text": "Jessica: Yes, my neighbour at number eighteen has a spare key. She's nearly always at home.",
+         "start": 167.67,
+         "end": 173.0,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q8",
+       "numbers": [
+        8
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Warning: there is a {{8}} in the flat",
+       "key": [
+        "dog"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Con mèo của chị đã chết năm ngoái; hiện có một con dog nhỏ, thân thiện.",
+       "evidence": [
+        {
+         "sentenceIndex": 20,
+         "text": "Jessica: I used to have a cat, but sadly she died last year. I've got a small dog now, but he's very friendly.",
+         "start": 179.95,
+         "end": 186.62,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q9",
+       "numbers": [
+        9
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Reference number: {{9}}",
+       "key": [
+        "4582"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Mã tham chiếu 4582 (four five eight two).",
+       "evidence": [
+        {
+         "sentenceIndex": 21,
+         "text": "Housing officer: I'll make a note of it. Now, your reference number is four five eight two. Please quote that if you call again.",
+         "start": 187.19,
+         "end": 195.43,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q10",
+       "numbers": [
+        10
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Also send information about recycling {{10}}",
+       "key": [
+        "bins"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Chị muốn biết thêm về thùng tái chế (recycling bins) vì vừa có lịch thu gom mới.",
+       "evidence": [
+        {
+         "sentenceIndex": 24,
+         "text": "Jessica: Actually, yes. I've just received a letter about a new collection timetable. Could you send me some information about the recycling bins? I'm not sure which one is for glass.",
+         "start": 201.49,
+         "end": 212.22,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "title": "University sports centre",
+   "audio": "audio/mh-t7-p2.mp3",
+   "transcript": [
+    {
+     "text": "Hello everyone, and welcome to the university. I'm Rachel, and I'm the manager of the sports centre. I'll be quick, because I know you've got a busy week.",
+     "start": 43.98,
+     "end": 53.48,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "First, some good news. Last year, first-year students paid half price for membership. This year, it's free for the whole of your first term. After that, you can pay monthly or for the rest of the year.",
+     "start": 54.25,
+     "end": 67.07,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Joining is easy. In the past, we asked for a passport photo, but now we take your picture at the desk. You'll fill in a short health form there too. All you need to bring is your student card.",
+     "start": 67.84,
+     "end": 80.19,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "People often expect the gym to be busiest in the evenings, but it's actually lunchtime when it's hardest to find a free machine. Early mornings are very quiet.",
+     "start": 80.96,
+     "end": 90.83,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "You may have heard that our swimming pool is closed for repairs. It should reopen in March. The yoga studio is still upstairs, of course, but our big new attraction this year is the climbing wall, which opened in September.",
+     "start": 91.6,
+     "end": 106.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Your membership includes a free fitness assessment with one of our trainers, and you can join any of our group exercise classes at no extra cost. Towels and lockers cost a little extra, and there's an hourly charge for booking courts.",
+     "start": 106.81,
+     "end": 121.32,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Many of the university's sports clubs use the centre. Some are full already. The hockey club, for example, has more players than it needs.",
+     "start": 160.88,
+     "end": 170.23,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But the rowing club is very keen to find new members, especially people who've never rowed before. And the fencing club is also looking for people. They provide all the equipment.",
+     "start": 171.0,
+     "end": 181.74,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sailing has stopped for the winter, and if you're interested in chess, you'll need to contact the students' union, not us.",
+     "start": 182.51,
+     "end": 189.23,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Finally, a couple of rules. For safety reasons, you must wear trainers in the gym at all times. No bare feet and no sandals, please.",
+     "start": 190.0,
+     "end": 198.69,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And at busy times, there's a limit of twenty minutes on each machine, so that everyone gets a turn.",
+     "start": 199.46,
+     "end": 205.48,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "You don't need to book a lane in the pool, and we'll give you a padlock for your locker. Right, any questions?",
+     "start": 206.25,
+     "end": 212.67,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t7-p2-g1",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "University Sports Centre",
+     "questions": [
+      {
+       "id": "mh-t7-q11",
+       "numbers": [
+        11
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What does membership cost for first-year students?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It is free for the first term."
+        },
+        {
+         "key": "B",
+         "text": "It is half the usual price."
+        },
+        {
+         "key": "C",
+         "text": "It is free for the whole year."
+        }
+       ],
+       "why": "Năm ngoái giảm nửa giá; năm nay sinh viên năm nhất miễn phí học kỳ đầu → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 1,
+         "text": "First, some good news. Last year, first-year students paid half price for membership. This year, it's free for the whole of your first term. After that, you can pay monthly or for the rest of the year.",
+         "start": 54.25,
+         "end": 67.07,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q12",
+       "numbers": [
+        12
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "To join, students need to bring",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "their student card."
+        },
+        {
+         "key": "B",
+         "text": "a passport photo."
+        },
+        {
+         "key": "C",
+         "text": "a medical form."
+        }
+       ],
+       "why": "Không còn cần ảnh như trước, và chỉ điền phiếu sức khoẻ ngắn tại chỗ; chỉ cần mang student card → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 2,
+         "text": "Joining is easy. In the past, we asked for a passport photo, but now we take your picture at the desk. You'll fill in a short health form there too. All you need to bring is your student card.",
+         "start": 67.84,
+         "end": 80.19,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q13",
+       "numbers": [
+        13
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "When is the gym busiest?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "early in the morning"
+        },
+        {
+         "key": "B",
+         "text": "at lunchtime"
+        },
+        {
+         "key": "C",
+         "text": "in the evening"
+        }
+       ],
+       "why": "Nhiều người nghĩ buổi tối đông nhất, nhưng giờ trưa mới đông nhất → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "People often expect the gym to be busiest in the evenings, but it's actually lunchtime when it's hardest to find a free machine. Early mornings are very quiet.",
+         "start": 80.96,
+         "end": 90.83,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q14",
+       "numbers": [
+        14
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What is new at the centre this year?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "a climbing wall"
+        },
+        {
+         "key": "B",
+         "text": "a swimming pool"
+        },
+        {
+         "key": "C",
+         "text": "a yoga studio"
+        }
+       ],
+       "why": "Hồ bơi đang được sửa, phòng yoga đã có từ trước; tường leo núi là mới → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "You may have heard that our swimming pool is closed for repairs. It should reopen in March. The yoga studio is still upstairs, of course, but our big new attraction this year is the climbing wall, which opened in September.",
+         "start": 91.6,
+         "end": 106.04,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t7-p2-g2",
+     "instruction": "Choose TWO letters, A–E.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t7-q15",
+       "numbers": [
+        15,
+        16
+       ],
+       "marks": 2,
+       "type": "multiselect",
+       "text": "Which TWO things are included in the membership fee?",
+       "key": [
+        "C",
+        "E"
+       ],
+       "choose": 2,
+       "choices": [
+        {
+         "key": "A",
+         "text": "towel hire"
+        },
+        {
+         "key": "B",
+         "text": "a locker"
+        },
+        {
+         "key": "C",
+         "text": "a fitness assessment"
+        },
+        {
+         "key": "D",
+         "text": "court booking"
+        },
+        {
+         "key": "E",
+         "text": "group exercise classes"
+        }
+       ],
+       "why": "Gồm đánh giá thể lực (C) và các lớp tập nhóm (E). Thuê khăn và tủ đồ phải trả thêm; đặt sân tính phí theo giờ.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "Your membership includes a free fitness assessment with one of our trainers, and you can join any of our group exercise classes at no extra cost. Towels and lockers cost a little extra, and there's an hourly charge for booking courts.",
+         "start": 106.81,
+         "end": 121.32,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q17",
+       "numbers": [
+        17,
+        18
+       ],
+       "marks": 2,
+       "type": "multiselect",
+       "text": "Which TWO clubs are looking for new members?",
+       "key": [
+        "A",
+        "B"
+       ],
+       "choose": 2,
+       "choices": [
+        {
+         "key": "A",
+         "text": "rowing"
+        },
+        {
+         "key": "B",
+         "text": "fencing"
+        },
+        {
+         "key": "C",
+         "text": "hockey"
+        },
+        {
+         "key": "D",
+         "text": "chess"
+        },
+        {
+         "key": "E",
+         "text": "sailing"
+        }
+       ],
+       "why": "Rowing (A) và fencing (B) đang tìm thành viên. Hockey đã đủ người, sailing tạm ngừng, còn chess không thuộc trung tâm thể thao.",
+       "evidence": [
+        {
+         "sentenceIndex": 7,
+         "text": "But the rowing club is very keen to find new members, especially people who've never rowed before. And the fencing club is also looking for people. They provide all the equipment.",
+         "start": 171.0,
+         "end": 181.74,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q19",
+       "numbers": [
+        19,
+        20
+       ],
+       "marks": 2,
+       "type": "multiselect",
+       "text": "Which TWO rules does the speaker mention?",
+       "key": [
+        "A",
+        "C"
+       ],
+       "choose": 2,
+       "choices": [
+        {
+         "key": "A",
+         "text": "Trainers must be worn in the gym."
+        },
+        {
+         "key": "B",
+         "text": "Food is not allowed in the changing rooms."
+        },
+        {
+         "key": "C",
+         "text": "There is a time limit on machines at busy times."
+        },
+        {
+         "key": "D",
+         "text": "Swimming lanes must be booked."
+        },
+        {
+         "key": "E",
+         "text": "Members must bring their own padlock."
+        }
+       ],
+       "why": "Phải mang giày thể thao trong phòng gym (A) và giới hạn 20 phút mỗi máy giờ cao điểm (C). Không cần đặt làn bơi, ổ khoá được phát.",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "Finally, a couple of rules. For safety reasons, you must wear trainers in the gym at all times. No bare feet and no sandals, please.",
+         "start": 190.0,
+         "end": 198.69,
+         "timestampStatus": "exact-from-synthesis"
+        },
+        {
+         "sentenceIndex": 10,
+         "text": "And at busy times, there's a limit of twenty minutes on each machine, so that everyone gets a turn.",
+         "start": 199.46,
+         "end": 205.48,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Recycling mobile phones",
+   "audio": "audio/mh-t7-p3.mp3",
+   "transcript": [
+    {
+     "text": "Ella: Sam, shall we plan the presentation on phone recycling?",
+     "start": 44.68,
+     "end": 48.05,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sam: Sure. I suppose we should start by explaining why we chose the topic.",
+     "start": 48.62,
+     "end": 54.19,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ella: There was that news report about electronic waste, and it was on the tutor's list too.",
+     "start": 54.76,
+     "end": 59.21,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sam: True, but the real reason was my summer job at the recycling centre. I couldn't believe how many phones came in every day.",
+     "start": 59.78,
+     "end": 68.73,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ella: OK, we'll say that. Then the survey results.",
+     "start": 69.3,
+     "end": 72.66,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sam: The main finding was that most people have at least one old phone they don't use sitting in a drawer at home.",
+     "start": 73.23,
+     "end": 80.2,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ella: Exactly. And when we asked why, a few people said they meant to sell them, and some said they had old photos on them.",
+     "start": 80.77,
+     "end": 88.55,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sam: But I think the biggest reason was something else.",
+     "start": 89.12,
+     "end": 92.39,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ella: Yes. Most people are worried about their personal data being stolen if they give the phone away.",
+     "start": 92.96,
+     "end": 98.69,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sam: Right. We should also mention the take-back schemes run by the manufacturers.",
+     "start": 99.26,
+     "end": 105.48,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ella: They're actually quite easy to use, and they pay a fair price.",
+     "start": 106.05,
+     "end": 109.88,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sam: The problem is that hardly anyone knows they exist. I'd never heard of them before the summer.",
+     "start": 110.45,
+     "end": 117.09,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ella: Me neither. Now, how should we start? I thought we could open with that statistic about fifty million phones.",
+     "start": 117.66,
+     "end": 124.42,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sam: Hmm. What if we asked the audience how many of them have an old phone at home? That gets everyone involved straight away.",
+     "start": 124.99,
+     "end": 133.53,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ella: Good idea. And before the day, should we ask our tutor to look at it?",
+     "start": 134.1,
+     "end": 138.69,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sam: She said she can't see presentations in advance. Why don't we do a practice run in front of the others in our seminar group?",
+     "start": 139.26,
+     "end": 147.39,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ella: Perfect.",
+     "start": 147.96,
+     "end": 148.51,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sam: For the main part, let's go through the materials inside a phone.",
+     "start": 188.89,
+     "end": 193.41,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ella: Gold first. There's only a tiny amount in each phone, but it's worth more than anything else in there.",
+     "start": 193.98,
+     "end": 199.97,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sam: Then cobalt. That's in the battery, isn't it?",
+     "start": 200.54,
+     "end": 204.59,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ella: Yes. And there are rare earth metals, which are used in very small amounts and mixed with other materials, so they're the most difficult to get back out.",
+     "start": 205.16,
+     "end": 214.34,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sam: And then there's the plastic case.",
+     "start": 214.91,
+     "end": 217.26,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ella: Sadly, most of that is just burned or buried. Very little of it is ever recovered.",
+     "start": 217.83,
+     "end": 222.8,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sam: OK, I think we've got enough for the slides.",
+     "start": 223.37,
+     "end": 226.86,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t7-p3-g1",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t7-q21",
+       "numbers": [
+        21
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Why did they choose this topic?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "Sam had a summer job at a recycling centre."
+        },
+        {
+         "key": "B",
+         "text": "They saw a news report about electronic waste."
+        },
+        {
+         "key": "C",
+         "text": "It was on their tutor's list of topics."
+        }
+       ],
+       "why": "Có bản tin và danh sách gợi ý của giảng viên, nhưng ý tưởng đến từ việc Sam làm hè ở trung tâm tái chế → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "Sam: True, but the real reason was my summer job at the recycling centre. I couldn't believe how many phones came in every day.",
+         "start": 59.78,
+         "end": 68.73,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q22",
+       "numbers": [
+        22
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What did their survey show?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "Most people have at least one unused phone at home."
+        },
+        {
+         "key": "B",
+         "text": "Most people recycle their old phones."
+        },
+        {
+         "key": "C",
+         "text": "Most people do not know phones contain metals."
+        }
+       ],
+       "why": "Khảo sát: phần lớn có ít nhất một điện thoại cũ bỏ trong ngăn kéo → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "Sam: The main finding was that most people have at least one old phone they don't use sitting in a drawer at home.",
+         "start": 73.23,
+         "end": 80.2,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q23",
+       "numbers": [
+        23
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Ella thinks the main reason people keep old phones is that",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "they are worried about their personal data."
+        },
+        {
+         "key": "B",
+         "text": "they plan to sell them."
+        },
+        {
+         "key": "C",
+         "text": "they have sentimental value."
+        }
+       ],
+       "why": "Lý do chính theo Ella là sợ lộ dữ liệu cá nhân → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "Ella: Yes. Most people are worried about their personal data being stolen if they give the phone away.",
+         "start": 92.96,
+         "end": 98.69,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q24",
+       "numbers": [
+        24
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What do they agree about manufacturers' take-back schemes?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "They are not well advertised."
+        },
+        {
+         "key": "B",
+         "text": "They pay too little money."
+        },
+        {
+         "key": "C",
+         "text": "They are difficult to use."
+        }
+       ],
+       "why": "Chương trình thu hồi khá dễ dùng và trả tiền hợp lý, nhưng hầu như không ai biết → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 11,
+         "text": "Sam: The problem is that hardly anyone knows they exist. I'd never heard of them before the summer.",
+         "start": 110.45,
+         "end": 117.09,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q25",
+       "numbers": [
+        25
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "How does Sam suggest starting the presentation?",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "with a statistic"
+        },
+        {
+         "key": "B",
+         "text": "with a short video"
+        },
+        {
+         "key": "C",
+         "text": "with a question for the audience"
+        }
+       ],
+       "why": "Ella định mở đầu bằng số liệu; Sam đề nghị hỏi khán giả ai có điện thoại cũ ở nhà → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 13,
+         "text": "Sam: Hmm. What if we asked the audience how many of them have an old phone at home? That gets everyone involved straight away.",
+         "start": 124.99,
+         "end": 133.53,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q26",
+       "numbers": [
+        26
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Who will they ask for feedback before the presentation?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "their tutor"
+        },
+        {
+         "key": "B",
+         "text": "their classmates"
+        },
+        {
+         "key": "C",
+         "text": "Sam's manager at the recycling centre"
+        }
+       ],
+       "why": "Giảng viên không xem trước được; họ sẽ diễn thử trước các bạn cùng lớp → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 15,
+         "text": "Sam: She said she can't see presentations in advance. Why don't we do a practice run in front of the others in our seminar group?",
+         "start": 139.26,
+         "end": 147.39,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t7-p3-g2",
+     "instruction": "What do the students say about each material? Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 27–30.",
+     "title": "Materials in mobile phones",
+     "questions": [
+      {
+       "id": "mh-t7-q27",
+       "numbers": [
+        27
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "gold",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It is the most valuable material in a phone."
+        },
+        {
+         "key": "B",
+         "text": "It is the hardest to recover."
+        },
+        {
+         "key": "C",
+         "text": "Most of it is never recovered."
+        },
+        {
+         "key": "D",
+         "text": "It can be dangerous if handled badly."
+        },
+        {
+         "key": "E",
+         "text": "It is found in the battery."
+        },
+        {
+         "key": "F",
+         "text": "It is reused in new phones."
+        }
+       ],
+       "why": "Lượng vàng rất nhỏ nhưng là thứ đáng giá nhất trong điện thoại → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 18,
+         "text": "Ella: Gold first. There's only a tiny amount in each phone, but it's worth more than anything else in there.",
+         "start": 193.98,
+         "end": 199.97,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q28",
+       "numbers": [
+        28
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "cobalt",
+       "key": "E",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It is the most valuable material in a phone."
+        },
+        {
+         "key": "B",
+         "text": "It is the hardest to recover."
+        },
+        {
+         "key": "C",
+         "text": "Most of it is never recovered."
+        },
+        {
+         "key": "D",
+         "text": "It can be dangerous if handled badly."
+        },
+        {
+         "key": "E",
+         "text": "It is found in the battery."
+        },
+        {
+         "key": "F",
+         "text": "It is reused in new phones."
+        }
+       ],
+       "why": "Cobalt nằm trong pin → E.",
+       "evidence": [
+        {
+         "sentenceIndex": 19,
+         "text": "Sam: Then cobalt. That's in the battery, isn't it?",
+         "start": 200.54,
+         "end": 204.59,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q29",
+       "numbers": [
+        29
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "rare earth metals",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It is the most valuable material in a phone."
+        },
+        {
+         "key": "B",
+         "text": "It is the hardest to recover."
+        },
+        {
+         "key": "C",
+         "text": "Most of it is never recovered."
+        },
+        {
+         "key": "D",
+         "text": "It can be dangerous if handled badly."
+        },
+        {
+         "key": "E",
+         "text": "It is found in the battery."
+        },
+        {
+         "key": "F",
+         "text": "It is reused in new phones."
+        }
+       ],
+       "why": "Kim loại đất hiếm dùng lượng cực nhỏ và trộn lẫn, khó tách nhất → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 20,
+         "text": "Ella: Yes. And there are rare earth metals, which are used in very small amounts and mixed with other materials, so they're the most difficult to get back out.",
+         "start": 205.16,
+         "end": 214.34,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q30",
+       "numbers": [
+        30
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "plastic",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It is the most valuable material in a phone."
+        },
+        {
+         "key": "B",
+         "text": "It is the hardest to recover."
+        },
+        {
+         "key": "C",
+         "text": "Most of it is never recovered."
+        },
+        {
+         "key": "D",
+         "text": "It can be dangerous if handled badly."
+        },
+        {
+         "key": "E",
+         "text": "It is found in the battery."
+        },
+        {
+         "key": "F",
+         "text": "It is reused in new phones."
+        }
+       ],
+       "why": "Phần lớn vỏ nhựa bị đốt hoặc chôn, gần như không thu hồi → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 22,
+         "text": "Ella: Sadly, most of that is just burned or buried. Very little of it is ever recovered.",
+         "start": 217.83,
+         "end": 222.8,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "title": "How migrating birds find their way",
+   "audio": "audio/mh-t7-p4.mp3",
+   "transcript": [
+    {
+     "text": "Good morning. Today's lecture is about one of the great puzzles of the natural world: how migrating birds find their way.",
+     "start": 58.28,
+     "end": 64.92,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Some small birds fly thousands of kilometres every year between Europe and Africa. Even more remarkably, many of them return to exactly the same nest that they used the year before.",
+     "start": 65.69,
+     "end": 76.74,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "How do they do it? Let's start with young birds. On their first journey, many of them travel alone, without any adults to follow. So they must rely on instinct. They seem to be born knowing which direction to fly and for roughly how long.",
+     "start": 77.51,
+     "end": 93.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Birds also use several kinds of compass. Birds that travel by day use the position of the sun, and they can make allowances for the way it moves across the sky.",
+     "start": 93.81,
+     "end": 102.19,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Many small birds, however, migrate at night. These birds use the stars.",
+     "start": 102.96,
+     "end": 108.27,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We know this from a famous set of experiments carried out in a planetarium. When scientists rotated the artificial night sky, the birds changed the direction they were trying to fly in.",
+     "start": 109.04,
+     "end": 118.36,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But what happens on cloudy nights? It turns out that birds can also sense the Earth's magnetic field, which gives them a sense of direction even when they can't see the sky.",
+     "start": 119.13,
+     "end": 128.23,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "There's some evidence that certain seabirds also use smell to find their way across the open ocean, although this is still being studied.",
+     "start": 129.0,
+     "end": 136.02,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Finally, experience matters. As birds get older, they learn to recognise landmarks, like coastlines, rivers and mountain ranges, and they use these to correct their course.",
+     "start": 136.79,
+     "end": 146.52,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Unfortunately, human activity is making migration harder. Many birds are confused by bright lights on tall buildings at night, which can lead to collisions that kill millions of birds each year. Some cities now ask building owners to switch off their lights during the migration season.",
+     "start": 147.29,
+     "end": 163.18,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Climate change is another problem. In some species, the timing of migration hasn't changed, but spring now comes earlier. This means the birds arrive too late to find the insects their young need.",
+     "start": 163.95,
+     "end": 175.31,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We'll look at some of these species in more detail next week.",
+     "start": 176.08,
+     "end": 179.17,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t7-p4-g1",
+     "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+     "title": "How migrating birds find their way",
+     "questions": [
+      {
+       "id": "mh-t7-q31",
+       "numbers": [
+        31
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Some birds return to exactly the same {{31}} every year.",
+       "key": [
+        "nest"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Một số loài quay về đúng cái nest cũ mỗi năm.",
+       "evidence": [
+        {
+         "sentenceIndex": 1,
+         "text": "Some small birds fly thousands of kilometres every year between Europe and Africa. Even more remarkably, many of them return to exactly the same nest that they used the year before.",
+         "start": 65.69,
+         "end": 76.74,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q32",
+       "numbers": [
+        32
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "On their first journey, young birds rely on {{32}}.",
+       "key": [
+        "instinct"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Chim non lần đầu di cư dựa vào bản năng (instinct).",
+       "evidence": [
+        {
+         "sentenceIndex": 2,
+         "text": "How do they do it? Let's start with young birds. On their first journey, many of them travel alone, without any adults to follow. So they must rely on instinct. They seem to be born knowing which direction to fly and for roughly how long.",
+         "start": 77.51,
+         "end": 93.04,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q33",
+       "numbers": [
+        33
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "During the day, birds use the position of the {{33}}.",
+       "key": [
+        "sun"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Ban ngày chim dựa vào vị trí mặt trời (sun).",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "Birds also use several kinds of compass. Birds that travel by day use the position of the sun, and they can make allowances for the way it moves across the sky.",
+         "start": 93.81,
+         "end": 102.19,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q34",
+       "numbers": [
+        34
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Birds that fly at night use the {{34}}.",
+       "key": [
+        "stars"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Chim bay đêm dựa vào các vì sao (stars).",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "Many small birds, however, migrate at night. These birds use the stars.",
+         "start": 102.96,
+         "end": 108.27,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q35",
+       "numbers": [
+        35
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "This was shown in experiments in a {{35}}.",
+       "key": [
+        "planetarium"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Thí nghiệm trong planetarium chứng minh điều đó.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "We know this from a famous set of experiments carried out in a planetarium. When scientists rotated the artificial night sky, the birds changed the direction they were trying to fly in.",
+         "start": 109.04,
+         "end": 118.36,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q36",
+       "numbers": [
+        36
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Birds can also sense the Earth's {{36}} field.",
+       "key": [
+        "magnetic"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Chim cảm nhận được từ trường (magnetic field) của Trái Đất.",
+       "evidence": [
+        {
+         "sentenceIndex": 6,
+         "text": "But what happens on cloudy nights? It turns out that birds can also sense the Earth's magnetic field, which gives them a sense of direction even when they can't see the sky.",
+         "start": 119.13,
+         "end": 128.23,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q37",
+       "numbers": [
+        37
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Some seabirds may use {{37}} to find their way.",
+       "key": [
+        "smell"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Một số loài chim biển có thể dùng khứu giác (smell).",
+       "evidence": [
+        {
+         "sentenceIndex": 7,
+         "text": "There's some evidence that certain seabirds also use smell to find their way across the open ocean, although this is still being studied.",
+         "start": 129.0,
+         "end": 136.02,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q38",
+       "numbers": [
+        38
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Older birds learn to recognise {{38}} such as coastlines.",
+       "key": [
+        "landmarks"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Chim già nhận biết landmarks như bờ biển, dãy núi.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "Finally, experience matters. As birds get older, they learn to recognise landmarks, like coastlines, rivers and mountain ranges, and they use these to correct their course.",
+         "start": 136.79,
+         "end": 146.52,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q39",
+       "numbers": [
+        39
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Bright lights on tall buildings can cause {{39}}.",
+       "key": [
+        "collisions"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Đèn sáng trên toà nhà cao gây ra va chạm (collisions).",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "Unfortunately, human activity is making migration harder. Many birds are confused by bright lights on tall buildings at night, which can lead to collisions that kill millions of birds each year. Some cities now ask building owners to switch off their lights during the migration season.",
+         "start": 147.29,
+         "end": 163.18,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t7-q40",
+       "numbers": [
+        40
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Because of climate change, some birds now arrive too {{40}}.",
+       "key": [
+        "late"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Do biến đổi khí hậu, có loài đến quá muộn (late), lỡ mùa thức ăn.",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "Climate change is another problem. In some species, the timing of migration hasn't changed, but spring now comes earlier. This means the birds arrive too late to find the insects their young need.",
+         "start": 163.95,
+         "end": 175.31,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scoring": {
+  "oneMarkPerNumber": true,
+  "caseSensitive": false,
+  "multiselect": "Câu chọn hai: mỗi lựa chọn đúng một điểm, không phân biệt thứ tự; chọn quá số lượng thì 0 điểm.",
+  "completion": "So khớp không phân biệt hoa thường, chuẩn hoá khoảng trắng; áp giới hạn số từ/số.",
+  "bandNote": "Điểm /40 dùng để tự luyện; không phải điểm IELTS chính thức."
+ },
+ "source": {
+  "answerKey": "đáp án của đề do Ms Hiền biên soạn",
+  "authoring": "Đề, bài nghe và đáp án do Ms Hiền biên soạn theo dạng bài IELTS/Cambridge; không sao chép đề Cambridge.",
+  "audio": "Giọng đọc tổng hợp (Piper, giọng Anh-Anh). Mốc thời gian lấy trực tiếp khi dựng audio.",
+  "answerCrosschecks": [],
+  "corrections": [],
+  "reviewDate": "2026-12-03",
+  "limitations": [
+   "Giọng đọc là giọng máy; tốc độ và ngữ điệu có thể khác bài thi thật."
+  ]
+ }
+}

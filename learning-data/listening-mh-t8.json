@@ -1,0 +1,2172 @@
+{
+ "id": "mh-t8-listening",
+ "book": "mh",
+ "test": 8,
+ "series": "MS HIỀN · ĐỀ LUYỆN",
+ "title": "Ms Hiền · Listening Practice Test 8",
+ "original": true,
+ "totalMarks": 40,
+ "parts": [
+  {
+   "part": 1,
+   "title": "School trip to a farm",
+   "audio": "audio/mh-t8-p1.mp3",
+   "transcript": [
+    {
+     "text": "Farm bookings: Meadowbank Farm, bookings. How can I help?",
+     "start": 45.18,
+     "end": 48.28,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Hall: Hello. My name's David Hall. I'm a teacher at Westfield Primary School, and I'd like to book a class visit.",
+     "start": 48.85,
+     "end": 57.43,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Farm bookings: Lovely. How many children would there be?",
+     "start": 58.0,
+     "end": 60.6,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Hall: There are thirty in the class, but two of them won't be able to come, so twenty-eight.",
+     "start": 61.17,
+     "end": 66.4,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Farm bookings: And how old are they?",
+     "start": 66.97,
+     "end": 68.3,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Hall: Last year I brought my Year Four class, but this time it's Year Three. So they're seven or eight.",
+     "start": 68.87,
+     "end": 75.62,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Farm bookings: That's a great age for us. Which date were you thinking of?",
+     "start": 76.19,
+     "end": 79.62,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Hall: We were hoping for the seventh of May.",
+     "start": 80.19,
+     "end": 82.57,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Farm bookings: I'm sorry, we're fully booked that day. What about the following week? The fourteenth is free.",
+     "start": 83.14,
+     "end": 88.95,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Hall: That works for us.",
+     "start": 89.52,
+     "end": 91.13,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Farm bookings: We open at ten. What time do you think you'll arrive?",
+     "start": 91.7,
+     "end": 94.9,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Hall: The bus company says we'll get there at about quarter past ten.",
+     "start": 95.47,
+     "end": 99.68,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Farm bookings: That's fine. Now, for the first activity, we usually let the children help with the animals. The lambs are a bit too young to be handled in May, but they can feed the goats instead.",
+     "start": 100.25,
+     "end": 111.41,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Hall: They'll love that.",
+     "start": 111.98,
+     "end": 113.38,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Farm bookings: After that, there's a hands-on activity. We used to make cheese, but it took far too long. So now the children make butter and take some home.",
+     "start": 152.55,
+     "end": 161.39,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Hall: Brilliant. What about lunch?",
+     "start": 161.96,
+     "end": 164.76,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Farm bookings: You'll need to bring packed lunches. We used to let groups eat in the garden, but the weather's so unpredictable that everyone now eats in the barn.",
+     "start": 165.33,
+     "end": 173.64,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Hall: Good. Is there anything they should bring?",
+     "start": 174.21,
+     "end": 176.92,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Farm bookings: We lend everyone wellington boots, so don't worry about those. But please make sure they all bring raincoats, because we're outside most of the day.",
+     "start": 177.49,
+     "end": 186.53,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Hall: Right. And the price? I think last year it was nine pounds per child.",
+     "start": 187.1,
+     "end": 193.05,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Farm bookings: It was, but this year we have a special rate for schools. It's eight pounds fifty per child.",
+     "start": 193.62,
+     "end": 199.38,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Hall: And for the adults?",
+     "start": 199.95,
+     "end": 201.44,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Farm bookings: Adults are free, as long as there's one adult for every six children. Any extra adults pay the full price.",
+     "start": 202.01,
+     "end": 208.62,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Hall: That's very fair. I'll send you the booking form today.",
+     "start": 209.19,
+     "end": 213.62,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t8-p1-g1",
+     "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "title": "Meadowbank Farm – School visit booking",
+     "questions": [
+      {
+       "id": "mh-t8-q1",
+       "numbers": [
+        1
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Number of children: {{1}}",
+       "key": [
+        "28",
+        "twenty-eight"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Lớp có 30 em nhưng hai em không đi được, còn 28.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "Mr Hall: There are thirty in the class, but two of them won't be able to come, so twenty-eight.",
+         "start": 61.17,
+         "end": 66.4,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q2",
+       "numbers": [
+        2
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Year group: Year {{2}}",
+       "key": [
+        "3",
+        "three"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Năm ngoái thầy đưa lớp Year 4; năm nay là Year 3.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "Mr Hall: Last year I brought my Year Four class, but this time it's Year Three. So they're seven or eight.",
+         "start": 68.87,
+         "end": 75.62,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q3",
+       "numbers": [
+        3
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Date of visit: {{3}} May",
+       "key": [
+        "14",
+        "14th",
+        "fourteenth"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Ngày 7 trang trại kín lịch; chọn ngày 14.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "Farm bookings: I'm sorry, we're fully booked that day. What about the following week? The fourteenth is free.",
+         "start": 83.14,
+         "end": 88.95,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q4",
+       "numbers": [
+        4
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Arrival time: {{4}} a.m.",
+       "key": [
+        "10.15",
+        "10:15"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trang trại mở lúc 10 giờ nhưng xe buýt đến khoảng 10:15 (quarter past ten).",
+       "evidence": [
+        {
+         "sentenceIndex": 11,
+         "text": "Mr Hall: The bus company says we'll get there at about quarter past ten.",
+         "start": 95.47,
+         "end": 99.68,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q5",
+       "numbers": [
+        5
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Activity 1: feeding the {{5}}",
+       "key": [
+        "goats"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Cừu non còn quá nhỏ để cho trẻ cầm; các em sẽ cho goats ăn.",
+       "evidence": [
+        {
+         "sentenceIndex": 12,
+         "text": "Farm bookings: That's fine. Now, for the first activity, we usually let the children help with the animals. The lambs are a bit too young to be handled in May, but they can feed the goats instead.",
+         "start": 100.25,
+         "end": 111.41,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t8-p1-g2",
+     "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t8-q6",
+       "numbers": [
+        6
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Activity 2: making {{6}}",
+       "key": [
+        "butter"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Làm phô mai mất quá lâu; các em sẽ làm butter.",
+       "evidence": [
+        {
+         "sentenceIndex": 14,
+         "text": "Farm bookings: After that, there's a hands-on activity. We used to make cheese, but it took far too long. So now the children make butter and take some home.",
+         "start": 152.55,
+         "end": 161.39,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q7",
+       "numbers": [
+        7
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Lunch: eaten in the {{7}}",
+       "key": [
+        "barn"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Ăn trưa ngoài vườn nếu trời đẹp là ý cũ; giờ luôn ăn trong barn.",
+       "evidence": [
+        {
+         "sentenceIndex": 16,
+         "text": "Farm bookings: You'll need to bring packed lunches. We used to let groups eat in the garden, but the weather's so unpredictable that everyone now eats in the barn.",
+         "start": 165.33,
+         "end": 173.64,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q8",
+       "numbers": [
+        8
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Children must bring {{8}}",
+       "key": [
+        "raincoats"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Ủng được trang trại cho mượn; các em cần mang raincoats.",
+       "evidence": [
+        {
+         "sentenceIndex": 18,
+         "text": "Farm bookings: We lend everyone wellington boots, so don't worry about those. But please make sure they all bring raincoats, because we're outside most of the day.",
+         "start": 177.49,
+         "end": 186.53,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q9",
+       "numbers": [
+        9
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Cost per child: £{{9}}",
+       "key": [
+        "8.50",
+        "£8.50"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Giá £9 là của năm ngoái; năm nay nhóm trường học £8.50.",
+       "evidence": [
+        {
+         "sentenceIndex": 20,
+         "text": "Farm bookings: It was, but this year we have a special rate for schools. It's eight pounds fifty per child.",
+         "start": 193.62,
+         "end": 199.38,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q10",
+       "numbers": [
+        10
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Free adult places: one for every {{10}} children",
+       "key": [
+        "6",
+        "six"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Cứ sáu em thì có một người lớn đi kèm miễn phí.",
+       "evidence": [
+        {
+         "sentenceIndex": 22,
+         "text": "Farm bookings: Adults are free, as long as there's one adult for every six children. Any extra adults pay the full price.",
+         "start": 202.01,
+         "end": 208.62,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Charity fun run",
+   "audio": "audio/mh-t8-p2.mp3",
+   "transcript": [
+    {
+     "text": "Good evening, and thank you for coming to hear about this year's Harbourside Fun Run. I'm Gary, and I'm one of the organisers.",
+     "start": 43.06,
+     "end": 49.72,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Last year, we raised over twenty thousand pounds for the children's hospital. This year, all the money will go to St Anne's, the local hospice, which cares for people at the end of their lives.",
+     "start": 50.49,
+     "end": 60.7,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "As before, there are two distances. You can run either five kilometres or ten. Some of you asked for a half marathon, and we may add that next year.",
+     "start": 61.47,
+     "end": 70.45,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In the past, we posted race numbers to everyone, but too many went missing. And we won't be handing them out on the morning, because it caused long queues. Instead, please collect your number from Fast Feet, the sports shop on the high street, during the week before the race.",
+     "start": 71.22,
+     "end": 85.84,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We'd love you to wear fancy dress. There'll be a prize for the best costume, so be creative.",
+     "start": 86.61,
+     "end": 91.85,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And yes, you can bring your dog, as long as it stays on a lead. But dogs can only take part in the five kilometre run, not the ten.",
+     "start": 92.62,
+     "end": 100.42,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Now let me take you through the route. We start in the park.",
+     "start": 139.93,
+     "end": 143.73,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "You'll find the changing tents just inside the park gates, where you can leave your bags.",
+     "start": 144.5,
+     "end": 148.67,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "From there, the route goes over the old bridge. Look out for our photographer, who'll be standing on the bridge taking pictures of every runner. You can buy them online afterwards.",
+     "start": 149.44,
+     "end": 159.15,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Then you'll reach the school. That's where the water station is. It's also the turning point for the five kilometre runners.",
+     "start": 159.92,
+     "end": 167.82,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ten kilometre runners carry on up the hill. It's steep, but the school band will be there playing music to keep you going.",
+     "start": 168.59,
+     "end": 175.22,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And finally, everyone finishes down at the harbour. That's where the finish line is, and that's also where you'll find our first aid team, if you need them.",
+     "start": 175.99,
+     "end": 183.93,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We hope to see you all there.",
+     "start": 184.7,
+     "end": 186.44,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t8-p2-g1",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "Harbourside Fun Run",
+     "questions": [
+      {
+       "id": "mh-t8-q11",
+       "numbers": [
+        11
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "This year, the run is raising money for",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "a children's hospital."
+        },
+        {
+         "key": "B",
+         "text": "an animal shelter."
+        },
+        {
+         "key": "C",
+         "text": "a local hospice."
+        }
+       ],
+       "why": "Năm ngoái quyên góp cho bệnh viện nhi; năm nay cho nhà chăm sóc cuối đời (hospice) địa phương → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 1,
+         "text": "Last year, we raised over twenty thousand pounds for the children's hospital. This year, all the money will go to St Anne's, the local hospice, which cares for people at the end of their lives.",
+         "start": 50.49,
+         "end": 60.7,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q12",
+       "numbers": [
+        12
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Which distances can runners choose?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "5 km only"
+        },
+        {
+         "key": "B",
+         "text": "5 km or 10 km"
+        },
+        {
+         "key": "C",
+         "text": "10 km only"
+        }
+       ],
+       "why": "Có hai cự ly 5 km và 10 km; chạy nửa marathon chỉ là ý tưởng cho năm sau → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 2,
+         "text": "As before, there are two distances. You can run either five kilometres or ten. Some of you asked for a half marathon, and we may add that next year.",
+         "start": 61.47,
+         "end": 70.45,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q13",
+       "numbers": [
+        13
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Where do runners collect their numbers?",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "They are sent by post."
+        },
+        {
+         "key": "B",
+         "text": "at the start on the morning of the race"
+        },
+        {
+         "key": "C",
+         "text": "at a sports shop in town"
+        }
+       ],
+       "why": "Không gửi qua bưu điện nữa, và buổi sáng không phát số; nhận ở cửa hàng thể thao trong thị trấn → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "In the past, we posted race numbers to everyone, but too many went missing. And we won't be handing them out on the morning, because it caused long queues. Instead, please collect your number from Fast Feet, the sports shop on the high street, during the week before the race.",
+         "start": 71.22,
+         "end": 85.84,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q14",
+       "numbers": [
+        14
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What is said about fancy dress?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "There is a prize for the best costume."
+        },
+        {
+         "key": "B",
+         "text": "It is not allowed."
+        },
+        {
+         "key": "C",
+         "text": "It is compulsory for children."
+        }
+       ],
+       "why": "Hoá trang được khuyến khích và có giải cho bộ đẹp nhất → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "We'd love you to wear fancy dress. There'll be a prize for the best costume, so be creative.",
+         "start": 86.61,
+         "end": 91.85,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q15",
+       "numbers": [
+        15
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Dogs are",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "allowed on the 5 km route only."
+        },
+        {
+         "key": "B",
+         "text": "not allowed at all."
+        },
+        {
+         "key": "C",
+         "text": "allowed anywhere on a lead."
+        }
+       ],
+       "why": "Chó chỉ được đi cự ly 5 km và phải có dây xích → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "And yes, you can bring your dog, as long as it stays on a lead. But dogs can only take part in the five kilometre run, not the ten.",
+         "start": 92.62,
+         "end": 100.42,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t8-p2-g2",
+     "instruction": "What will runners find at each place? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+     "title": "The route",
+     "questions": [
+      {
+       "id": "mh-t8-q16",
+       "numbers": [
+        16
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "the park gates",
+       "key": "F",
+       "choices": [
+        {
+         "key": "A",
+         "text": "a water station"
+        },
+        {
+         "key": "B",
+         "text": "first aid"
+        },
+        {
+         "key": "C",
+         "text": "a photographer"
+        },
+        {
+         "key": "D",
+         "text": "live music"
+        },
+        {
+         "key": "E",
+         "text": "toilets"
+        },
+        {
+         "key": "F",
+         "text": "changing tents"
+        },
+        {
+         "key": "G",
+         "text": "the finish line"
+        }
+       ],
+       "why": "Lều thay đồ đặt ở cổng công viên → F.",
+       "evidence": [
+        {
+         "sentenceIndex": 7,
+         "text": "You'll find the changing tents just inside the park gates, where you can leave your bags.",
+         "start": 144.5,
+         "end": 148.67,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q17",
+       "numbers": [
+        17
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "the bridge",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "a water station"
+        },
+        {
+         "key": "B",
+         "text": "first aid"
+        },
+        {
+         "key": "C",
+         "text": "a photographer"
+        },
+        {
+         "key": "D",
+         "text": "live music"
+        },
+        {
+         "key": "E",
+         "text": "toilets"
+        },
+        {
+         "key": "F",
+         "text": "changing tents"
+        },
+        {
+         "key": "G",
+         "text": "the finish line"
+        }
+       ],
+       "why": "Nhiếp ảnh gia đứng trên cầu chụp ảnh từng người → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "From there, the route goes over the old bridge. Look out for our photographer, who'll be standing on the bridge taking pictures of every runner. You can buy them online afterwards.",
+         "start": 149.44,
+         "end": 159.15,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q18",
+       "numbers": [
+        18
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "the school",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "a water station"
+        },
+        {
+         "key": "B",
+         "text": "first aid"
+        },
+        {
+         "key": "C",
+         "text": "a photographer"
+        },
+        {
+         "key": "D",
+         "text": "live music"
+        },
+        {
+         "key": "E",
+         "text": "toilets"
+        },
+        {
+         "key": "F",
+         "text": "changing tents"
+        },
+        {
+         "key": "G",
+         "text": "the finish line"
+        }
+       ],
+       "why": "Trạm nước đặt ở trường học, cũng là điểm quay đầu của cự ly 5 km → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "Then you'll reach the school. That's where the water station is. It's also the turning point for the five kilometre runners.",
+         "start": 159.92,
+         "end": 167.82,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q19",
+       "numbers": [
+        19
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "the hill",
+       "key": "D",
+       "choices": [
+        {
+         "key": "A",
+         "text": "a water station"
+        },
+        {
+         "key": "B",
+         "text": "first aid"
+        },
+        {
+         "key": "C",
+         "text": "a photographer"
+        },
+        {
+         "key": "D",
+         "text": "live music"
+        },
+        {
+         "key": "E",
+         "text": "toilets"
+        },
+        {
+         "key": "F",
+         "text": "changing tents"
+        },
+        {
+         "key": "G",
+         "text": "the finish line"
+        }
+       ],
+       "why": "Ở dốc đồi có ban nhạc của trường cổ vũ → D. Sơ cứu nằm cùng chỗ với vạch đích chứ không ở đồi.",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "Ten kilometre runners carry on up the hill. It's steep, but the school band will be there playing music to keep you going.",
+         "start": 168.59,
+         "end": 175.22,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q20",
+       "numbers": [
+        20
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "the harbour",
+       "key": "G",
+       "choices": [
+        {
+         "key": "A",
+         "text": "a water station"
+        },
+        {
+         "key": "B",
+         "text": "first aid"
+        },
+        {
+         "key": "C",
+         "text": "a photographer"
+        },
+        {
+         "key": "D",
+         "text": "live music"
+        },
+        {
+         "key": "E",
+         "text": "toilets"
+        },
+        {
+         "key": "F",
+         "text": "changing tents"
+        },
+        {
+         "key": "G",
+         "text": "the finish line"
+        }
+       ],
+       "why": "Vạch đích ở bến cảng, có cả đội sơ cứu → G.",
+       "evidence": [
+        {
+         "sentenceIndex": 11,
+         "text": "And finally, everyone finishes down at the harbour. That's where the finish line is, and that's also where you'll find our first aid team, if you need them.",
+         "start": 175.99,
+         "end": 183.93,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Business case study",
+   "audio": "audio/mh-t8-p3.mp3",
+   "transcript": [
+    {
+     "text": "Grace: Ben, shall we go through our notes on the Rossi's case study?",
+     "start": 45.99,
+     "end": 49.89,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ben: Sure. We should explain why we chose it.",
+     "start": 50.46,
+     "end": 54.09,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Grace: Well, there isn't much information about it online, and our tutor actually suggested a different company.",
+     "start": 54.66,
+     "end": 61.4,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ben: But my parents have known the Rossi family for years, so we were able to interview them. That made all the difference.",
+     "start": 61.97,
+     "end": 70.28,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Grace: Definitely. So, the early history. They started with one ice cream shop by the sea.",
+     "start": 70.85,
+     "end": 76.45,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ben: And then they made their biggest mistake. They opened five more shops in just two years. They couldn't manage them all, and nearly went out of business.",
+     "start": 77.02,
+     "end": 88.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Grace: The location of the first shop was perfect, though. It was the expansion that caused the trouble.",
+     "start": 88.61,
+     "end": 93.66,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ben: So what saved them? They tried lots of new flavours, but that didn't really help.",
+     "start": 94.23,
+     "end": 100.07,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Grace: No, it was when they started selling to supermarkets that things turned round.",
+     "start": 100.64,
+     "end": 105.4,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ben: Right. Is there anything you'd criticise about them now?",
+     "start": 105.97,
+     "end": 109.81,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Grace: Their packaging is great, and the prices seem fair. But I don't like the way they advertise to young children, with cartoon characters and free toys.",
+     "start": 110.38,
+     "end": 119.82,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ben: I see what you mean. So what's the main lesson?",
+     "start": 120.39,
+     "end": 123.6,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Grace: Some people would say it's all about family values. But for me, it's about money coming in and going out.",
+     "start": 124.17,
+     "end": 130.88,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ben: I agree. If they'd managed their cash flow properly, they wouldn't have got into trouble.",
+     "start": 131.45,
+     "end": 137.56,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Grace: Now, the decisions they made more recently. First, moving production to the new factory.",
+     "start": 177.82,
+     "end": 183.42,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ben: That was a good move. The building is much more efficient, so it reduced their energy costs considerably.",
+     "start": 183.99,
+     "end": 191.71,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Grace: Then the vegan range.",
+     "start": 192.28,
+     "end": 193.51,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ben: That was a huge success. Their sales went up by a third in the first year.",
+     "start": 194.08,
+     "end": 199.95,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Grace: And they introduced a four-day week for their staff.",
+     "start": 200.52,
+     "end": 203.43,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ben: Mrs Rossi said everyone was much happier at work, and fewer people left.",
+     "start": 204.0,
+     "end": 209.59,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Grace: What about the new logo? It must have been expensive.",
+     "start": 210.16,
+     "end": 213.33,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ben: It was, but as far as they could tell, it didn't make any difference at all.",
+     "start": 213.9,
+     "end": 218.96,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Grace: And finally, they put their prices up by ten per cent.",
+     "start": 219.53,
+     "end": 222.67,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ben: Customers didn't like it, and they went back to the old prices six months later.",
+     "start": 223.24,
+     "end": 228.99,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Grace: OK. I think we've got enough for the report.",
+     "start": 229.56,
+     "end": 232.28,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t8-p3-g1",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t8-q21",
+       "numbers": [
+        21
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Why did Grace and Ben choose Rossi's for their case study?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "Ben's family knows the owners."
+        },
+        {
+         "key": "B",
+         "text": "There is a lot of information about it online."
+        },
+        {
+         "key": "C",
+         "text": "Their tutor recommended it."
+        }
+       ],
+       "why": "Thông tin trên mạng rất ít và giảng viên gợi ý công ty khác; họ chọn vì gia đình Ben quen chủ, nên phỏng vấn được → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "Ben: But my parents have known the Rossi family for years, so we were able to interview them. That made all the difference.",
+         "start": 61.97,
+         "end": 70.28,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q22",
+       "numbers": [
+        22
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What was the company's biggest early mistake?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "opening too many shops too quickly"
+        },
+        {
+         "key": "B",
+         "text": "choosing the wrong location"
+        },
+        {
+         "key": "C",
+         "text": "ignoring online sales"
+        }
+       ],
+       "why": "Sai lầm lớn nhất: mở năm cửa hàng trong hai năm, quá nhanh → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "Ben: And then they made their biggest mistake. They opened five more shops in just two years. They couldn't manage them all, and nearly went out of business.",
+         "start": 77.02,
+         "end": 88.04,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q23",
+       "numbers": [
+        23
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What helped the company to recover?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "new flavours"
+        },
+        {
+         "key": "B",
+         "text": "selling to supermarkets"
+        },
+        {
+         "key": "C",
+         "text": "opening a café"
+        }
+       ],
+       "why": "Hương vị mới không giúp được nhiều; bán cho siêu thị mới cứu công ty → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "Grace: No, it was when they started selling to supermarkets that things turned round.",
+         "start": 100.64,
+         "end": 105.4,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q24",
+       "numbers": [
+        24
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Grace is critical of the company's",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "packaging."
+        },
+        {
+         "key": "B",
+         "text": "advertising aimed at children."
+        },
+        {
+         "key": "C",
+         "text": "prices."
+        }
+       ],
+       "why": "Grace phê phán quảng cáo nhắm vào trẻ em → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "Grace: Their packaging is great, and the prices seem fair. But I don't like the way they advertise to young children, with cartoon characters and free toys.",
+         "start": 110.38,
+         "end": 119.82,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q25",
+       "numbers": [
+        25
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "They agree that the case study shows the importance of",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "family values."
+        },
+        {
+         "key": "B",
+         "text": "listening to customers."
+        },
+        {
+         "key": "C",
+         "text": "managing cash flow."
+        }
+       ],
+       "why": "Cả hai đồng ý bài học chính là quản lý dòng tiền → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 13,
+         "text": "Ben: I agree. If they'd managed their cash flow properly, they wouldn't have got into trouble.",
+         "start": 131.45,
+         "end": 137.56,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t8-p3-g2",
+     "instruction": "What was the result of each decision? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+     "title": "Decisions",
+     "questions": [
+      {
+       "id": "mh-t8-q26",
+       "numbers": [
+        26
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "moving production to a new factory",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It increased sales."
+        },
+        {
+         "key": "B",
+         "text": "It reduced costs."
+        },
+        {
+         "key": "C",
+         "text": "It improved staff morale."
+        },
+        {
+         "key": "D",
+         "text": "It attracted criticism."
+        },
+        {
+         "key": "E",
+         "text": "It had no noticeable effect."
+        },
+        {
+         "key": "F",
+         "text": "It was later reversed."
+        },
+        {
+         "key": "G",
+         "text": "It won an award."
+        }
+       ],
+       "why": "Chuyển sang nhà máy mới giúp giảm chi phí năng lượng → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 15,
+         "text": "Ben: That was a good move. The building is much more efficient, so it reduced their energy costs considerably.",
+         "start": 183.99,
+         "end": 191.71,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q27",
+       "numbers": [
+        27
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "introducing a vegan range",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It increased sales."
+        },
+        {
+         "key": "B",
+         "text": "It reduced costs."
+        },
+        {
+         "key": "C",
+         "text": "It improved staff morale."
+        },
+        {
+         "key": "D",
+         "text": "It attracted criticism."
+        },
+        {
+         "key": "E",
+         "text": "It had no noticeable effect."
+        },
+        {
+         "key": "F",
+         "text": "It was later reversed."
+        },
+        {
+         "key": "G",
+         "text": "It won an award."
+        }
+       ],
+       "why": "Dòng kem thuần chay làm doanh số tăng mạnh → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 17,
+         "text": "Ben: That was a huge success. Their sales went up by a third in the first year.",
+         "start": 194.08,
+         "end": 199.95,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q28",
+       "numbers": [
+        28
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "a four-day working week",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It increased sales."
+        },
+        {
+         "key": "B",
+         "text": "It reduced costs."
+        },
+        {
+         "key": "C",
+         "text": "It improved staff morale."
+        },
+        {
+         "key": "D",
+         "text": "It attracted criticism."
+        },
+        {
+         "key": "E",
+         "text": "It had no noticeable effect."
+        },
+        {
+         "key": "F",
+         "text": "It was later reversed."
+        },
+        {
+         "key": "G",
+         "text": "It won an award."
+        }
+       ],
+       "why": "Tuần làm bốn ngày giúp tinh thần nhân viên tốt hơn → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 19,
+         "text": "Ben: Mrs Rossi said everyone was much happier at work, and fewer people left.",
+         "start": 204.0,
+         "end": 209.59,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q29",
+       "numbers": [
+        29
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "changing the logo",
+       "key": "E",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It increased sales."
+        },
+        {
+         "key": "B",
+         "text": "It reduced costs."
+        },
+        {
+         "key": "C",
+         "text": "It improved staff morale."
+        },
+        {
+         "key": "D",
+         "text": "It attracted criticism."
+        },
+        {
+         "key": "E",
+         "text": "It had no noticeable effect."
+        },
+        {
+         "key": "F",
+         "text": "It was later reversed."
+        },
+        {
+         "key": "G",
+         "text": "It won an award."
+        }
+       ],
+       "why": "Đổi logo tốn tiền nhưng không tạo khác biệt nào → E.",
+       "evidence": [
+        {
+         "sentenceIndex": 21,
+         "text": "Ben: It was, but as far as they could tell, it didn't make any difference at all.",
+         "start": 213.9,
+         "end": 218.96,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q30",
+       "numbers": [
+        30
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "raising prices",
+       "key": "F",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It increased sales."
+        },
+        {
+         "key": "B",
+         "text": "It reduced costs."
+        },
+        {
+         "key": "C",
+         "text": "It improved staff morale."
+        },
+        {
+         "key": "D",
+         "text": "It attracted criticism."
+        },
+        {
+         "key": "E",
+         "text": "It had no noticeable effect."
+        },
+        {
+         "key": "F",
+         "text": "It was later reversed."
+        },
+        {
+         "key": "G",
+         "text": "It won an award."
+        }
+       ],
+       "why": "Tăng giá làm khách bỏ đi nên sáu tháng sau phải hạ lại → F.",
+       "evidence": [
+        {
+         "sentenceIndex": 23,
+         "text": "Ben: Customers didn't like it, and they went back to the old prices six months later.",
+         "start": 223.24,
+         "end": 228.99,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "title": "How desert plants survive",
+   "audio": "audio/mh-t8-p4.mp3",
+   "transcript": [
+    {
+     "text": "Good morning. Today we'll look at plants that live in some of the harshest places on Earth: deserts.",
+     "start": 58.17,
+     "end": 64.13,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Deserts can go months, or even years, without rain. So how does anything grow there? Plants have developed a number of different strategies.",
+     "start": 64.9,
+     "end": 72.89,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The first strategy is simply to wait. Many desert flowers live as seeds in the ground. These seeds can remain dormant for many years. When rain finally comes, they grow, flower and produce new seeds in just a few weeks.",
+     "start": 73.66,
+     "end": 87.89,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The second strategy is to store water. The best-known example is the cactus. Cacti store large amounts of water in their thick stems, which can swell up after rain.",
+     "start": 88.66,
+     "end": 99.2,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Most cacti don't have ordinary leaves, because leaves lose a lot of water. Instead, they have spines. These protect the plant from animals looking for a drink.",
+     "start": 99.97,
+     "end": 110.27,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "They also do something less obvious. Together, the spines provide a surprising amount of shade from the burning sun.",
+     "start": 111.04,
+     "end": 118.22,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Many desert plants are also covered in a waxy layer. This coating greatly reduces water loss from the surface of the plant.",
+     "start": 118.99,
+     "end": 126.7,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Plants need to take in carbon dioxide through tiny pores, but every time a pore opens, water escapes. Many desert plants solve this by opening their pores only at night, when it's cooler and less water is lost.",
+     "start": 127.47,
+     "end": 141.86,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Roots are important too. Some plants have roots that spread out very widely, just below the surface, so that they can catch as much rain as possible when it falls.",
+     "start": 142.63,
+     "end": 152.76,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Others take the opposite approach. They grow extremely deep roots, sometimes over fifty metres long, to reach groundwater far below.",
+     "start": 153.53,
+     "end": 162.35,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Colour can also help. Some plants have pale or hairy leaves, which reflect heat and keep the plant cooler.",
+     "start": 163.12,
+     "end": 169.95,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And finally, some desert shrubs simply give up their leaves when conditions are hard. They drop them during long droughts, and grow new ones when the rain returns.",
+     "start": 170.72,
+     "end": 181.06,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In the next session, we'll look at how desert animals survive.",
+     "start": 181.83,
+     "end": 185.5,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t8-p4-g1",
+     "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+     "title": "How desert plants survive",
+     "questions": [
+      {
+       "id": "mh-t8-q31",
+       "numbers": [
+        31
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Some seeds can remain {{31}} for many years until it rains.",
+       "key": [
+        "dormant"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Hạt giống ở trạng thái ngủ (dormant) nhiều năm cho đến khi có mưa.",
+       "evidence": [
+        {
+         "sentenceIndex": 2,
+         "text": "The first strategy is simply to wait. Many desert flowers live as seeds in the ground. These seeds can remain dormant for many years. When rain finally comes, they grow, flower and produce new seeds in just a few weeks.",
+         "start": 73.66,
+         "end": 87.89,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q32",
+       "numbers": [
+        32
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Cacti store water in their thick {{32}}.",
+       "key": [
+        "stems"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Xương rồng trữ nước trong thân (stems) dày.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "The second strategy is to store water. The best-known example is the cactus. Cacti store large amounts of water in their thick stems, which can swell up after rain.",
+         "start": 88.66,
+         "end": 99.2,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q33",
+       "numbers": [
+        33
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Instead of leaves, cacti have {{33}}.",
+       "key": [
+        "spines"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Xương rồng có gai (spines) thay cho lá.",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "Most cacti don't have ordinary leaves, because leaves lose a lot of water. Instead, they have spines. These protect the plant from animals looking for a drink.",
+         "start": 99.97,
+         "end": 110.27,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q34",
+       "numbers": [
+        34
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "These also provide {{34}} from the sun.",
+       "key": [
+        "shade"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Gai còn tạo bóng râm (shade) che nắng.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "They also do something less obvious. Together, the spines provide a surprising amount of shade from the burning sun.",
+         "start": 111.04,
+         "end": 118.22,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q35",
+       "numbers": [
+        35
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "A waxy surface reduces water {{35}}.",
+       "key": [
+        "loss"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Lớp sáp giảm mất nước (water loss).",
+       "evidence": [
+        {
+         "sentenceIndex": 6,
+         "text": "Many desert plants are also covered in a waxy layer. This coating greatly reduces water loss from the surface of the plant.",
+         "start": 118.99,
+         "end": 126.7,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q36",
+       "numbers": [
+        36
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Many desert plants open their pores at {{36}}.",
+       "key": [
+        "night"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Nhiều cây mở lỗ khí vào ban đêm (night) khi trời mát.",
+       "evidence": [
+        {
+         "sentenceIndex": 7,
+         "text": "Plants need to take in carbon dioxide through tiny pores, but every time a pore opens, water escapes. Many desert plants solve this by opening their pores only at night, when it's cooler and less water is lost.",
+         "start": 127.47,
+         "end": 141.86,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q37",
+       "numbers": [
+        37
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Some roots spread widely just below the {{37}}.",
+       "key": [
+        "surface"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Một số loại rễ lan rộng ngay dưới mặt đất (surface) để hứng mưa.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "Roots are important too. Some plants have roots that spread out very widely, just below the surface, so that they can catch as much rain as possible when it falls.",
+         "start": 142.63,
+         "end": 152.76,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q38",
+       "numbers": [
+        38
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Other plants have very deep roots that reach {{38}}.",
+       "key": [
+        "groundwater"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Cây khác có rễ rất sâu để chạm tới nước ngầm (groundwater).",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "Others take the opposite approach. They grow extremely deep roots, sometimes over fifty metres long, to reach groundwater far below.",
+         "start": 153.53,
+         "end": 162.35,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q39",
+       "numbers": [
+        39
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Pale or hairy leaves help to reflect {{39}}.",
+       "key": [
+        "heat"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Lá nhạt màu hoặc có lông giúp phản xạ heat.",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "Colour can also help. Some plants have pale or hairy leaves, which reflect heat and keep the plant cooler.",
+         "start": 163.12,
+         "end": 169.95,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t8-q40",
+       "numbers": [
+        40
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Some shrubs drop their leaves during {{40}}.",
+       "key": [
+        "droughts",
+        "drought"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Một số cây bụi rụng lá trong các đợt hạn hán (droughts).",
+       "evidence": [
+        {
+         "sentenceIndex": 11,
+         "text": "And finally, some desert shrubs simply give up their leaves when conditions are hard. They drop them during long droughts, and grow new ones when the rain returns.",
+         "start": 170.72,
+         "end": 181.06,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scoring": {
+  "oneMarkPerNumber": true,
+  "caseSensitive": false,
+  "multiselect": "Câu chọn hai: mỗi lựa chọn đúng một điểm, không phân biệt thứ tự; chọn quá số lượng thì 0 điểm.",
+  "completion": "So khớp không phân biệt hoa thường, chuẩn hoá khoảng trắng; áp giới hạn số từ/số.",
+  "bandNote": "Điểm /40 dùng để tự luyện; không phải điểm IELTS chính thức."
+ },
+ "source": {
+  "answerKey": "đáp án của đề do Ms Hiền biên soạn",
+  "authoring": "Đề, bài nghe và đáp án do Ms Hiền biên soạn theo dạng bài IELTS/Cambridge; không sao chép đề Cambridge.",
+  "audio": "Giọng đọc tổng hợp (Piper, giọng Anh-Anh). Mốc thời gian lấy trực tiếp khi dựng audio.",
+  "answerCrosschecks": [],
+  "corrections": [],
+  "reviewDate": "2026-12-03",
+  "limitations": [
+   "Giọng đọc là giọng máy; tốc độ và ngữ điệu có thể khác bài thi thật."
+  ]
+ }
+}

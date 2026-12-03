@@ -1,0 +1,2156 @@
+{
+ "id": "mh-t6-listening",
+ "book": "mh",
+ "test": 6,
+ "series": "MS HIỀN · ĐỀ LUYỆN",
+ "title": "Ms Hiền · Listening Practice Test 6",
+ "original": true,
+ "totalMarks": 40,
+ "parts": [
+  {
+   "part": 1,
+   "title": "Evening Spanish classes",
+   "audio": "audio/mh-t6-p1.mp3",
+   "transcript": [
+    {
+     "text": "Receptionist: Hartley Adult Education Centre. How can I help you?",
+     "start": 46.47,
+     "end": 49.79,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Tom: Hi. I'm interested in your evening Spanish classes, and I'm not sure which level would suit me.",
+     "start": 50.36,
+     "end": 57.45,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Receptionist: Have you learned Spanish before?",
+     "start": 58.02,
+     "end": 59.69,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Tom: Yes, I did two years at school, but that was a long time ago. I can still remember quite a lot of basic vocabulary.",
+     "start": 60.26,
+     "end": 69.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Receptionist: Then the beginners' class would probably be too easy for you. I'd suggest the elementary course.",
+     "start": 69.81,
+     "end": 74.8,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Tom: That sounds right. When is it?",
+     "start": 75.37,
+     "end": 78.27,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Receptionist: There are two groups. The Thursday class is full, I'm afraid, but there are still places on Monday evenings.",
+     "start": 78.84,
+     "end": 85.3,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Tom: Monday's fine. What time does it start?",
+     "start": 85.87,
+     "end": 89.36,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Receptionist: Seven o'clock, and it finishes at nine, with a short break in the middle.",
+     "start": 89.93,
+     "end": 94.19,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Tom: OK. And where is it held?",
+     "start": 94.76,
+     "end": 97.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Receptionist: In the new building, room B twelve. Not A twelve, that's in the old building across the road.",
+     "start": 98.04,
+     "end": 103.56,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Tom: Got it. Do you know who the teacher is?",
+     "start": 104.13,
+     "end": 107.16,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Receptionist: Yes, it's Carmen Ruiz. That's R, U, I, Z. She's from Madrid, and the students love her.",
+     "start": 107.72,
+     "end": 114.01,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Tom: Is there anything I need to buy?",
+     "start": 153.09,
+     "end": 155.08,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Receptionist: The fee covers all the photocopied materials. But you'll need the course book, which costs eighteen pounds. You can buy it on the first evening.",
+     "start": 155.65,
+     "end": 163.95,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Tom: And how long is the course?",
+     "start": 164.52,
+     "end": 166.3,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Receptionist: It used to run for twelve weeks, but this year it's ten weeks.",
+     "start": 166.87,
+     "end": 170.59,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Tom: Is there any kind of discount? I'm a teacher, actually.",
+     "start": 171.16,
+     "end": 175.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Receptionist: Unfortunately not for teachers. The only discount is for students, if you have a student card.",
+     "start": 176.04,
+     "end": 181.97,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Tom: Never mind. How do I sign up?",
+     "start": 182.54,
+     "end": 185.27,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Receptionist: You can enrol online, or just come in and do it at reception. We're open until eight every evening.",
+     "start": 185.84,
+     "end": 192.43,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Tom: Great. Is there anything I could do before the course starts, to get back into it?",
+     "start": 193.0,
+     "end": 198.63,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Receptionist: Carmen usually says that films are too fast at this level, even with subtitles. She recommends listening to Spanish podcasts, because you can play them again and again.",
+     "start": 199.2,
+     "end": 209.76,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Tom: That's a good tip. Thanks very much.",
+     "start": 210.33,
+     "end": 213.64,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t6-p1-g1",
+     "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "title": "Hartley Adult Education Centre – Spanish courses",
+     "questions": [
+      {
+       "id": "mh-t6-q1",
+       "numbers": [
+        1
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Recommended level: {{1}}",
+       "key": [
+        "elementary"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Tom học tiếng Tây Ban Nha hai năm ở trường nên không cần lớp beginners; nhân viên khuyên lớp elementary.",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "Receptionist: Then the beginners' class would probably be too easy for you. I'd suggest the elementary course.",
+         "start": 69.81,
+         "end": 74.8,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q2",
+       "numbers": [
+        2
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Day: {{2}} evenings",
+       "key": [
+        "Monday",
+        "Mondays"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Lớp thứ Năm đã kín; lớp elementary còn chỗ vào tối Monday.",
+       "evidence": [
+        {
+         "sentenceIndex": 6,
+         "text": "Receptionist: There are two groups. The Thursday class is full, I'm afraid, but there are still places on Monday evenings.",
+         "start": 78.84,
+         "end": 85.3,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q3",
+       "numbers": [
+        3
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Time: 7 p.m. to {{3}} p.m.",
+       "key": [
+        "9",
+        "nine"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Lớp kéo dài từ 7 đến 9 giờ, có nghỉ giải lao.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "Receptionist: Seven o'clock, and it finishes at nine, with a short break in the middle.",
+         "start": 89.93,
+         "end": 94.19,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q4",
+       "numbers": [
+        4
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Room: {{4}}",
+       "key": [
+        "B12"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Phòng B12 ở toà nhà mới (không phải A12).",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "Receptionist: In the new building, room B twelve. Not A twelve, that's in the old building across the road.",
+         "start": 98.04,
+         "end": 103.56,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q5",
+       "numbers": [
+        5
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Teacher: Carmen {{5}}",
+       "key": [
+        "Ruiz"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Tên giáo viên đánh vần R-U-I-Z.",
+       "evidence": [
+        {
+         "sentenceIndex": 12,
+         "text": "Receptionist: Yes, it's Carmen Ruiz. That's R, U, I, Z. She's from Madrid, and the students love her.",
+         "start": 107.72,
+         "end": 114.01,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t6-p1-g2",
+     "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t6-q6",
+       "numbers": [
+        6
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Course book: £{{6}}",
+       "key": [
+        "18",
+        "£18"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Học phí đã gồm tài liệu photo; sách giáo trình mua riêng £18.",
+       "evidence": [
+        {
+         "sentenceIndex": 14,
+         "text": "Receptionist: The fee covers all the photocopied materials. But you'll need the course book, which costs eighteen pounds. You can buy it on the first evening.",
+         "start": 155.65,
+         "end": 163.95,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q7",
+       "numbers": [
+        7
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Length of course: {{7}} weeks",
+       "key": [
+        "10",
+        "ten"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Khoá học trước đây 12 tuần, nay rút còn 10 tuần.",
+       "evidence": [
+        {
+         "sentenceIndex": 16,
+         "text": "Receptionist: It used to run for twelve weeks, but this year it's ten weeks.",
+         "start": 166.87,
+         "end": 170.59,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q8",
+       "numbers": [
+        8
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Discount available for {{8}}",
+       "key": [
+        "students"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Giáo viên không được giảm; chỉ students được giảm giá.",
+       "evidence": [
+        {
+         "sentenceIndex": 18,
+         "text": "Receptionist: Unfortunately not for teachers. The only discount is for students, if you have a student card.",
+         "start": 176.04,
+         "end": 181.97,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q9",
+       "numbers": [
+        9
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Enrol online or at {{9}}",
+       "key": [
+        "reception"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Đăng ký online hoặc trực tiếp tại reception.",
+       "evidence": [
+        {
+         "sentenceIndex": 20,
+         "text": "Receptionist: You can enrol online, or just come in and do it at reception. We're open until eight every evening.",
+         "start": 185.84,
+         "end": 192.43,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q10",
+       "numbers": [
+        10
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Teacher recommends listening to Spanish {{10}}",
+       "key": [
+        "podcasts"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Phim có phụ đề thì quá nhanh với trình độ này; giáo viên khuyên nghe podcasts.",
+       "evidence": [
+        {
+         "sentenceIndex": 22,
+         "text": "Receptionist: Carmen usually says that films are too fast at this level, even with subtitles. She recommends listening to Spanish podcasts, because you can play them again and again.",
+         "start": 199.2,
+         "end": 209.76,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Old town walking tour",
+   "audio": "audio/mh-t6-p2.mp3",
+   "transcript": [
+    {
+     "text": "Good morning, everyone, and welcome to Kingsford. My name's Alan, and I'll be your guide today.",
+     "start": 42.96,
+     "end": 48.91,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Your leaflet says this tour takes two hours. We've shortened it recently, so it'll be about ninety minutes in total, with a few stops along the way.",
+     "start": 49.68,
+     "end": 57.93,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We start here in the market square, and we'll finish down by the river bridge, which is a good place to find lunch.",
+     "start": 58.7,
+     "end": 64.22,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "First, a question I'm always asked: where does the name Kingsford come from? Some people will tell you it's a Roman name, but that's not correct.",
+     "start": 64.99,
+     "end": 72.81,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "A ford is a shallow place where people could cross the river, and this one was owned by the king. So, quite simply, it was the king's ford.",
+     "start": 73.58,
+     "end": 81.09,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "A couple of practical points. The streets in the old town are covered in uneven stones, so I hope you're wearing comfortable shoes. The forecast is dry, so you won't need an umbrella, and everywhere we visit takes cards.",
+     "start": 81.86,
+     "end": 94.87,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "You're welcome to take photos in the guildhall and the museum. The only place where photography isn't allowed is inside the cathedral when a service is taking place.",
+     "start": 95.64,
+     "end": 104.94,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Let me give you a quick preview of what we'll see.",
+     "start": 144.66,
+     "end": 147.21,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Our first stop is the Guildhall. It looks very old, but most of the building you see today dates from eighteen twenty-two. The original was almost completely destroyed by fire two years earlier.",
+     "start": 147.98,
+     "end": 159.3,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Then we'll pass the Old Mill. It stopped grinding flour about a hundred years ago, and since then it's been a school and a library. Today, it's a rather smart hotel, and the restaurant is excellent.",
+     "start": 160.07,
+     "end": 171.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "After that, we come to the Corn Exchange, where farmers used to sell their grain. It's only open to the public in the summer months, when it holds a craft fair.",
+     "start": 171.81,
+     "end": 179.84,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Next is St Mary's Tower. Parts of it are more than nine hundred years old, which makes it the oldest building we'll see today.",
+     "start": 180.61,
+     "end": 187.42,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And finally, Bridge House, just before the bridge. It looks like a pretty cottage now, but for two hundred years it was the town prison.",
+     "start": 188.19,
+     "end": 195.21,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "A film crew came to look at it a few years ago, but in the end they decided to film somewhere else. Right, let's get started.",
+     "start": 195.98,
+     "end": 203.23,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t6-p2-g1",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "Walking tour of Kingsford",
+     "questions": [
+      {
+       "id": "mh-t6-q11",
+       "numbers": [
+        11
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "How long does the walking tour last?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "one hour"
+        },
+        {
+         "key": "B",
+         "text": "ninety minutes"
+        },
+        {
+         "key": "C",
+         "text": "two hours"
+        }
+       ],
+       "why": "Tờ rơi ghi hai tiếng nhưng tour đã rút ngắn còn khoảng 90 phút → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 1,
+         "text": "Your leaflet says this tour takes two hours. We've shortened it recently, so it'll be about ninety minutes in total, with a few stops along the way.",
+         "start": 49.68,
+         "end": 57.93,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q12",
+       "numbers": [
+        12
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Where does the tour finish?",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "at the cathedral"
+        },
+        {
+         "key": "B",
+         "text": "in the market square"
+        },
+        {
+         "key": "C",
+         "text": "by the river bridge"
+        }
+       ],
+       "why": "Tour bắt đầu ở quảng trường chợ và kết thúc ở cầu sông → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 2,
+         "text": "We start here in the market square, and we'll finish down by the river bridge, which is a good place to find lunch.",
+         "start": 58.7,
+         "end": 64.22,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q13",
+       "numbers": [
+        13
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What does the guide say about the town's name?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It comes from a Roman word."
+        },
+        {
+         "key": "B",
+         "text": "It describes a place to cross the river."
+        },
+        {
+         "key": "C",
+         "text": "Nobody knows where it comes from."
+        }
+       ],
+       "why": "Có người nói tên gốc La Mã nhưng không đúng; 'ford' là chỗ lội qua sông → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "A ford is a shallow place where people could cross the river, and this one was owned by the king. So, quite simply, it was the king's ford.",
+         "start": 73.58,
+         "end": 81.09,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q14",
+       "numbers": [
+        14
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Visitors are advised to",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "wear comfortable shoes."
+        },
+        {
+         "key": "B",
+         "text": "bring an umbrella."
+        },
+        {
+         "key": "C",
+         "text": "carry some cash."
+        }
+       ],
+       "why": "Đường lát đá không bằng phẳng nên cần giày thoải mái → A. Trời sẽ không mưa, và các nơi đều nhận thẻ.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "A couple of practical points. The streets in the old town are covered in uneven stones, so I hope you're wearing comfortable shoes. The forecast is dry, so you won't need an umbrella, and everywhere we visit takes cards.",
+         "start": 81.86,
+         "end": 94.87,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q15",
+       "numbers": [
+        15
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Where are photographs not allowed?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "inside the guildhall"
+        },
+        {
+         "key": "B",
+         "text": "in the cathedral during services"
+        },
+        {
+         "key": "C",
+         "text": "in the museum"
+        }
+       ],
+       "why": "Được chụp ở hội quán và bảo tàng; chỉ cấm chụp trong nhà thờ khi đang làm lễ → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 6,
+         "text": "You're welcome to take photos in the guildhall and the museum. The only place where photography isn't allowed is inside the cathedral when a service is taking place.",
+         "start": 95.64,
+         "end": 104.94,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t6-p2-g2",
+     "instruction": "What does the guide say about each place? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+     "title": "Places on the tour",
+     "questions": [
+      {
+       "id": "mh-t6-q16",
+       "numbers": [
+        16
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "the Guildhall",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It used to be a prison."
+        },
+        {
+         "key": "B",
+         "text": "It was rebuilt after a fire."
+        },
+        {
+         "key": "C",
+         "text": "It is the oldest building on the tour."
+        },
+        {
+         "key": "D",
+         "text": "It is still used for its original purpose."
+        },
+        {
+         "key": "E",
+         "text": "It is now a hotel."
+        },
+        {
+         "key": "F",
+         "text": "It appeared in a well-known film."
+        },
+        {
+         "key": "G",
+         "text": "It is only open in summer."
+        }
+       ],
+       "why": "Hội quán bị cháy năm 1820 và được xây lại → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "Our first stop is the Guildhall. It looks very old, but most of the building you see today dates from eighteen twenty-two. The original was almost completely destroyed by fire two years earlier.",
+         "start": 147.98,
+         "end": 159.3,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q17",
+       "numbers": [
+        17
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "the Old Mill",
+       "key": "E",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It used to be a prison."
+        },
+        {
+         "key": "B",
+         "text": "It was rebuilt after a fire."
+        },
+        {
+         "key": "C",
+         "text": "It is the oldest building on the tour."
+        },
+        {
+         "key": "D",
+         "text": "It is still used for its original purpose."
+        },
+        {
+         "key": "E",
+         "text": "It is now a hotel."
+        },
+        {
+         "key": "F",
+         "text": "It appeared in a well-known film."
+        },
+        {
+         "key": "G",
+         "text": "It is only open in summer."
+        }
+       ],
+       "why": "Cối xay cũ ngừng xay bột từ lâu và nay là khách sạn → E.",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "Then we'll pass the Old Mill. It stopped grinding flour about a hundred years ago, and since then it's been a school and a library. Today, it's a rather smart hotel, and the restaurant is excellent.",
+         "start": 160.07,
+         "end": 171.04,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q18",
+       "numbers": [
+        18
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "the Corn Exchange",
+       "key": "G",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It used to be a prison."
+        },
+        {
+         "key": "B",
+         "text": "It was rebuilt after a fire."
+        },
+        {
+         "key": "C",
+         "text": "It is the oldest building on the tour."
+        },
+        {
+         "key": "D",
+         "text": "It is still used for its original purpose."
+        },
+        {
+         "key": "E",
+         "text": "It is now a hotel."
+        },
+        {
+         "key": "F",
+         "text": "It appeared in a well-known film."
+        },
+        {
+         "key": "G",
+         "text": "It is only open in summer."
+        }
+       ],
+       "why": "Corn Exchange chỉ mở cửa vào mùa hè, khi có hội chợ thủ công → G.",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "After that, we come to the Corn Exchange, where farmers used to sell their grain. It's only open to the public in the summer months, when it holds a craft fair.",
+         "start": 171.81,
+         "end": 179.84,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q19",
+       "numbers": [
+        19
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "St Mary's Tower",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It used to be a prison."
+        },
+        {
+         "key": "B",
+         "text": "It was rebuilt after a fire."
+        },
+        {
+         "key": "C",
+         "text": "It is the oldest building on the tour."
+        },
+        {
+         "key": "D",
+         "text": "It is still used for its original purpose."
+        },
+        {
+         "key": "E",
+         "text": "It is now a hotel."
+        },
+        {
+         "key": "F",
+         "text": "It appeared in a well-known film."
+        },
+        {
+         "key": "G",
+         "text": "It is only open in summer."
+        }
+       ],
+       "why": "Tháp St Mary là công trình cổ nhất trên tuyến, hơn 900 năm → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 11,
+         "text": "Next is St Mary's Tower. Parts of it are more than nine hundred years old, which makes it the oldest building we'll see today.",
+         "start": 180.61,
+         "end": 187.42,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q20",
+       "numbers": [
+        20
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Bridge House",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It used to be a prison."
+        },
+        {
+         "key": "B",
+         "text": "It was rebuilt after a fire."
+        },
+        {
+         "key": "C",
+         "text": "It is the oldest building on the tour."
+        },
+        {
+         "key": "D",
+         "text": "It is still used for its original purpose."
+        },
+        {
+         "key": "E",
+         "text": "It is now a hotel."
+        },
+        {
+         "key": "F",
+         "text": "It appeared in a well-known film."
+        },
+        {
+         "key": "G",
+         "text": "It is only open in summer."
+        }
+       ],
+       "why": "Bridge House từng là nhà tù của thị trấn → A. Có đoàn làm phim từng đến nhưng không quay ở đây (bẫy F).",
+       "evidence": [
+        {
+         "sentenceIndex": 12,
+         "text": "And finally, Bridge House, just before the bridge. It looks like a pretty cottage now, but for two hundred years it was the town prison.",
+         "start": 188.19,
+         "end": 195.21,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Work placement review",
+   "audio": "audio/mh-t6-p3.mp3",
+   "transcript": [
+    {
+     "text": "Dr Shaw: Come in, Mia. It's good to hear about your placement. How did it go?",
+     "start": 43.72,
+     "end": 48.79,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mia: Really well, thanks, Dr Shaw. I learned a lot.",
+     "start": 49.36,
+     "end": 52.68,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Shaw: Remind me why you chose that agency. Was it close to home?",
+     "start": 53.25,
+     "end": 57.21,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mia: Not really, it was over an hour on the bus. And a friend of mine worked at a different agency. But I chose this one because most of their clients are charities, and that's the area I'd like to work in.",
+     "start": 57.78,
+     "end": 69.48,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Shaw: And what did you find hardest at first?",
+     "start": 70.05,
+     "end": 72.87,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mia: Well, I was already used to writing posts for social media, and I'd used the design software before. The difficult thing was speaking up in meetings. Everyone seemed so confident.",
+     "start": 73.44,
+     "end": 84.32,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Shaw: That's very common. Now, I've read the first draft of your placement report. You spend a lot of time describing the company and its history.",
+     "start": 84.89,
+     "end": 93.29,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mia: Is that a problem?",
+     "start": 93.86,
+     "end": 94.87,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Shaw: It's fine to include some of that. But what we really want to see is what you learned and how you developed.",
+     "start": 95.44,
+     "end": 101.23,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mia: OK, I'll change the focus. My supervisor did give me some nice feedback, actually. She said the research I did into the customer data was the most useful work anyone on placement had done.",
+     "start": 101.8,
+     "end": 114.01,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Shaw: Excellent. And do you know what you'll do after you graduate?",
+     "start": 114.58,
+     "end": 118.21,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mia: The agency said they might have a job for me. But I've decided to do a master's degree first.",
+     "start": 118.78,
+     "end": 124.08,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Shaw: Let's go through the skills section of your report. Teamwork?",
+     "start": 164.21,
+     "end": 168.27,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mia: To be honest, I didn't learn much there. I've played in sports teams all my life, so I was already good at working with others.",
+     "start": 168.84,
+     "end": 176.53,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Shaw: What about time management?",
+     "start": 177.1,
+     "end": 178.81,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mia: That's where I improved the most. At the beginning, I kept missing small deadlines, but by the end I was organising my whole week.",
+     "start": 179.38,
+     "end": 187.54,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Shaw: And data analysis?",
+     "start": 188.11,
+     "end": 189.82,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mia: I thought marketing would be all about creative ideas. But I ended up using data analysis much more than I expected. Almost every day, in fact.",
+     "start": 190.39,
+     "end": 199.96,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Shaw: Copywriting?",
+     "start": 200.53,
+     "end": 201.73,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mia: My supervisor helped me a lot with that. She went through everything I wrote and showed me how to make it shorter and clearer.",
+     "start": 202.3,
+     "end": 209.43,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Shaw: And I see you did some video editing too.",
+     "start": 210.0,
+     "end": 212.53,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mia: Yes, a little. But I'm still very slow at it. I definitely need more practice.",
+     "start": 213.1,
+     "end": 218.42,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Shaw: Well, that's all very encouraging. Send me the next draft when it's ready.",
+     "start": 218.99,
+     "end": 223.54,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t6-p3-g1",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t6-q21",
+       "numbers": [
+        21
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Why did Mia choose this marketing agency?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It works mainly for charities."
+        },
+        {
+         "key": "B",
+         "text": "It is close to where she lives."
+        },
+        {
+         "key": "C",
+         "text": "A friend had worked there."
+        }
+       ],
+       "why": "Mia có bạn từng làm ở công ty khác và công ty này không gần nhà; cô chọn vì họ chủ yếu làm cho tổ chức từ thiện → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "Mia: Not really, it was over an hour on the bus. And a friend of mine worked at a different agency. But I chose this one because most of their clients are charities, and that's the area I'd like to work in.",
+         "start": 57.78,
+         "end": 69.48,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q22",
+       "numbers": [
+        22
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What did Mia find most difficult at the start?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "writing for social media"
+        },
+        {
+         "key": "B",
+         "text": "speaking in meetings"
+        },
+        {
+         "key": "C",
+         "text": "using design software"
+        }
+       ],
+       "why": "Viết bài mạng xã hội và phần mềm thiết kế cô đã quen; khó nhất là phát biểu trong cuộc họp → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "Mia: Well, I was already used to writing posts for social media, and I'd used the design software before. The difficult thing was speaking up in meetings. Everyone seemed so confident.",
+         "start": 73.44,
+         "end": 84.32,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q23",
+       "numbers": [
+        23
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "The tutor says her placement report should focus more on",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "what she learned."
+        },
+        {
+         "key": "B",
+         "text": "the history of the company."
+        },
+        {
+         "key": "C",
+         "text": "the company's clients."
+        }
+       ],
+       "why": "Bản nháp tả công ty quá nhiều; thầy muốn tập trung vào những gì cô học được → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "Dr Shaw: It's fine to include some of that. But what we really want to see is what you learned and how you developed.",
+         "start": 95.44,
+         "end": 101.23,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q24",
+       "numbers": [
+        24
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Mia's supervisor praised her for",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "her research into customer data."
+        },
+        {
+         "key": "B",
+         "text": "her final presentation."
+        },
+        {
+         "key": "C",
+         "text": "her ideas for a campaign."
+        }
+       ],
+       "why": "Người hướng dẫn khen phần nghiên cứu dữ liệu khách hàng → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "Mia: OK, I'll change the focus. My supervisor did give me some nice feedback, actually. She said the research I did into the customer data was the most useful work anyone on placement had done.",
+         "start": 101.8,
+         "end": 114.01,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q25",
+       "numbers": [
+        25
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What does Mia plan to do next?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "apply for a job at the agency"
+        },
+        {
+         "key": "B",
+         "text": "take a master's course"
+        },
+        {
+         "key": "C",
+         "text": "work abroad for a year"
+        }
+       ],
+       "why": "Công ty có ngỏ ý nhận cô nhưng cô quyết định học thạc sĩ trước → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 11,
+         "text": "Mia: The agency said they might have a job for me. But I've decided to do a master's degree first.",
+         "start": 118.78,
+         "end": 124.08,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t6-p3-g2",
+     "instruction": "What does Mia say about each skill? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+     "title": "Skills",
+     "questions": [
+      {
+       "id": "mh-t6-q26",
+       "numbers": [
+        26
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "teamwork",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "She improved it the most."
+        },
+        {
+         "key": "B",
+         "text": "She needs more practice."
+        },
+        {
+         "key": "C",
+         "text": "She already had it before the placement."
+        },
+        {
+         "key": "D",
+         "text": "She used it more than she expected."
+        },
+        {
+         "key": "E",
+         "text": "It was the least useful."
+        },
+        {
+         "key": "F",
+         "text": "Her supervisor helped her with it."
+        },
+        {
+         "key": "G",
+         "text": "She learned it on a short course."
+        }
+       ],
+       "why": "Làm việc nhóm cô đã có từ trước nhờ chơi thể thao đồng đội → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 13,
+         "text": "Mia: To be honest, I didn't learn much there. I've played in sports teams all my life, so I was already good at working with others.",
+         "start": 168.84,
+         "end": 176.53,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q27",
+       "numbers": [
+        27
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "time management",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "She improved it the most."
+        },
+        {
+         "key": "B",
+         "text": "She needs more practice."
+        },
+        {
+         "key": "C",
+         "text": "She already had it before the placement."
+        },
+        {
+         "key": "D",
+         "text": "She used it more than she expected."
+        },
+        {
+         "key": "E",
+         "text": "It was the least useful."
+        },
+        {
+         "key": "F",
+         "text": "Her supervisor helped her with it."
+        },
+        {
+         "key": "G",
+         "text": "She learned it on a short course."
+        }
+       ],
+       "why": "Quản lý thời gian là kỹ năng cô tiến bộ nhiều nhất → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 15,
+         "text": "Mia: That's where I improved the most. At the beginning, I kept missing small deadlines, but by the end I was organising my whole week.",
+         "start": 179.38,
+         "end": 187.54,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q28",
+       "numbers": [
+        28
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "data analysis",
+       "key": "D",
+       "choices": [
+        {
+         "key": "A",
+         "text": "She improved it the most."
+        },
+        {
+         "key": "B",
+         "text": "She needs more practice."
+        },
+        {
+         "key": "C",
+         "text": "She already had it before the placement."
+        },
+        {
+         "key": "D",
+         "text": "She used it more than she expected."
+        },
+        {
+         "key": "E",
+         "text": "It was the least useful."
+        },
+        {
+         "key": "F",
+         "text": "Her supervisor helped her with it."
+        },
+        {
+         "key": "G",
+         "text": "She learned it on a short course."
+        }
+       ],
+       "why": "Cô tưởng marketing chủ yếu là sáng tạo, nhưng dùng phân tích dữ liệu nhiều hơn mình nghĩ → D.",
+       "evidence": [
+        {
+         "sentenceIndex": 17,
+         "text": "Mia: I thought marketing would be all about creative ideas. But I ended up using data analysis much more than I expected. Almost every day, in fact.",
+         "start": 190.39,
+         "end": 199.96,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q29",
+       "numbers": [
+        29
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "copywriting",
+       "key": "F",
+       "choices": [
+        {
+         "key": "A",
+         "text": "She improved it the most."
+        },
+        {
+         "key": "B",
+         "text": "She needs more practice."
+        },
+        {
+         "key": "C",
+         "text": "She already had it before the placement."
+        },
+        {
+         "key": "D",
+         "text": "She used it more than she expected."
+        },
+        {
+         "key": "E",
+         "text": "It was the least useful."
+        },
+        {
+         "key": "F",
+         "text": "Her supervisor helped her with it."
+        },
+        {
+         "key": "G",
+         "text": "She learned it on a short course."
+        }
+       ],
+       "why": "Người hướng dẫn sửa từng bản viết của cô và chỉ cách viết ngắn gọn → F.",
+       "evidence": [
+        {
+         "sentenceIndex": 19,
+         "text": "Mia: My supervisor helped me a lot with that. She went through everything I wrote and showed me how to make it shorter and clearer.",
+         "start": 202.3,
+         "end": 209.43,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q30",
+       "numbers": [
+        30
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "video editing",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "She improved it the most."
+        },
+        {
+         "key": "B",
+         "text": "She needs more practice."
+        },
+        {
+         "key": "C",
+         "text": "She already had it before the placement."
+        },
+        {
+         "key": "D",
+         "text": "She used it more than she expected."
+        },
+        {
+         "key": "E",
+         "text": "It was the least useful."
+        },
+        {
+         "key": "F",
+         "text": "Her supervisor helped her with it."
+        },
+        {
+         "key": "G",
+         "text": "She learned it on a short course."
+        }
+       ],
+       "why": "Cô có thử dựng video nhưng vẫn còn chậm, cần luyện thêm → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 21,
+         "text": "Mia: Yes, a little. But I'm still very slow at it. I definitely need more practice.",
+         "start": 213.1,
+         "end": 218.42,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "title": "The history of the bicycle",
+   "audio": "audio/mh-t6-p4.mp3",
+   "transcript": [
+    {
+     "text": "Good morning. Today we're looking at an invention that most of us take for granted: the bicycle.",
+     "start": 57.57,
+     "end": 64.22,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The story begins in Germany in eighteen seventeen, with a wooden machine with two wheels. It looked a little like a modern bicycle, but there was one big difference. It had no pedals.",
+     "start": 64.99,
+     "end": 78.41,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The rider sat on the seat and pushed the machine forward with their feet on the ground, rather like a child's balance bike today.",
+     "start": 79.18,
+     "end": 87.36,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "About fifty years later, in the eighteen sixties, French makers had the idea of attaching pedals directly to the front wheel. At last, riders could keep their feet off the ground. But because each turn of the pedals only turned the wheel once, these machines were quite slow.",
+     "start": 88.13,
+     "end": 108.1,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The solution was to make the front wheel bigger and bigger. This led to the famous penny-farthing, with an enormous front wheel and a tiny one at the back. The huge wheel greatly increased the machine's speed.",
+     "start": 108.87,
+     "end": 123.51,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Unfortunately, it was also extremely dangerous. The rider sat very high up, and if the wheel hit a stone, they were often thrown forward over the handlebars. Cycling was mainly a sport for brave young men.",
+     "start": 124.28,
+     "end": 139.68,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Everything changed in the eighteen eighties with the so-called safety bicycle. Its two wheels were the same size, and the rider's pedals turned a chain that drove the back wheel. This is essentially the bicycle we ride today.",
+     "start": 140.45,
+     "end": 156.09,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Soon afterwards came tyres filled with air. Before this, wheels had solid rubber or even metal around them, and riding on rough roads was very unpleasant. Air-filled tyres made cycling far more comfortable.",
+     "start": 156.86,
+     "end": 171.96,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The social effects were remarkable. For many women in particular, the bicycle offered a new kind of independence. They could travel on their own, without needing a horse or a companion.",
+     "start": 172.73,
+     "end": 185.34,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It even changed women's fashion, as long heavy skirts were replaced by more practical clothing for riding.",
+     "start": 186.11,
+     "end": 193.42,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Today, the bicycle is enjoying a new popularity, especially in cities. Many have bike-sharing schemes, where you simply unlock a bike using an app on your phone, ride it across town, and leave it for the next person.",
+     "start": 194.19,
+     "end": 209.76,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Next time, we'll look at how cities are redesigning their streets for cyclists.",
+     "start": 210.53,
+     "end": 215.91,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t6-p4-g1",
+     "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+     "title": "The history of the bicycle",
+     "questions": [
+      {
+       "id": "mh-t6-q31",
+       "numbers": [
+        31
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "The first two-wheeled machine (1817) had no {{31}}.",
+       "key": [
+        "pedals"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Chiếc xe hai bánh đầu tiên năm 1817 không có pedals.",
+       "evidence": [
+        {
+         "sentenceIndex": 1,
+         "text": "The story begins in Germany in eighteen seventeen, with a wooden machine with two wheels. It looked a little like a modern bicycle, but there was one big difference. It had no pedals.",
+         "start": 64.99,
+         "end": 78.41,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q32",
+       "numbers": [
+        32
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Riders moved it along by pushing with their {{32}}.",
+       "key": [
+        "feet"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Người lái đẩy xe bằng chân (feet) trên mặt đất.",
+       "evidence": [
+        {
+         "sentenceIndex": 2,
+         "text": "The rider sat on the seat and pushed the machine forward with their feet on the ground, rather like a child's balance bike today.",
+         "start": 79.18,
+         "end": 87.36,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q33",
+       "numbers": [
+        33
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "In the 1860s, pedals were fixed to the front {{33}}.",
+       "key": [
+        "wheel"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Thập niên 1860, bàn đạp gắn thẳng vào bánh trước (front wheel).",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "About fifty years later, in the eighteen sixties, French makers had the idea of attaching pedals directly to the front wheel. At last, riders could keep their feet off the ground. But because each turn of the pedals only turned the wheel once, these machines were quite slow.",
+         "start": 88.13,
+         "end": 108.1,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q34",
+       "numbers": [
+        34
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "The large front wheel of the 'penny-farthing' increased its {{34}}.",
+       "key": [
+        "speed"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Bánh trước rất to giúp tăng speed.",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "The solution was to make the front wheel bigger and bigger. This led to the famous penny-farthing, with an enormous front wheel and a tiny one at the back. The huge wheel greatly increased the machine's speed.",
+         "start": 108.87,
+         "end": 123.51,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q35",
+       "numbers": [
+        35
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Riders often fell forward over the {{35}}.",
+       "key": [
+        "handlebars"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Người lái hay ngã chúi qua tay lái (handlebars).",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "Unfortunately, it was also extremely dangerous. The rider sat very high up, and if the wheel hit a stone, they were often thrown forward over the handlebars. Cycling was mainly a sport for brave young men.",
+         "start": 124.28,
+         "end": 139.68,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q36",
+       "numbers": [
+        36
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "The 'safety bicycle' used a {{36}} to turn the back wheel.",
+       "key": [
+        "chain"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Xe đạp an toàn dùng chain để quay bánh sau.",
+       "evidence": [
+        {
+         "sentenceIndex": 6,
+         "text": "Everything changed in the eighteen eighties with the so-called safety bicycle. Its two wheels were the same size, and the rider's pedals turned a chain that drove the back wheel. This is essentially the bicycle we ride today.",
+         "start": 140.45,
+         "end": 156.09,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q37",
+       "numbers": [
+        37
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Air-filled tyres made cycling more {{37}}.",
+       "key": [
+        "comfortable"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Lốp bơm hơi làm việc đạp xe comfortable hơn.",
+       "evidence": [
+        {
+         "sentenceIndex": 7,
+         "text": "Soon afterwards came tyres filled with air. Before this, wheels had solid rubber or even metal around them, and riding on rough roads was very unpleasant. Air-filled tyres made cycling far more comfortable.",
+         "start": 156.86,
+         "end": 171.96,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q38",
+       "numbers": [
+        38
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "The bicycle gave many women greater {{38}}.",
+       "key": [
+        "independence"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Xe đạp mang lại cho phụ nữ nhiều independence hơn.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "The social effects were remarkable. For many women in particular, the bicycle offered a new kind of independence. They could travel on their own, without needing a horse or a companion.",
+         "start": 172.73,
+         "end": 185.34,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q39",
+       "numbers": [
+        39
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Cycling also led to changes in women's {{39}}.",
+       "key": [
+        "fashion"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Đạp xe kéo theo thay đổi về thời trang (fashion) của phụ nữ.",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "It even changed women's fashion, as long heavy skirts were replaced by more practical clothing for riding.",
+         "start": 186.11,
+         "end": 193.42,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t6-q40",
+       "numbers": [
+        40
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Today, people unlock shared bikes using a smartphone {{40}}.",
+       "key": [
+        "app"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Xe đạp công cộng ngày nay mở khoá bằng app trên điện thoại.",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "Today, the bicycle is enjoying a new popularity, especially in cities. Many have bike-sharing schemes, where you simply unlock a bike using an app on your phone, ride it across town, and leave it for the next person.",
+         "start": 194.19,
+         "end": 209.76,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scoring": {
+  "oneMarkPerNumber": true,
+  "caseSensitive": false,
+  "multiselect": "Câu chọn hai: mỗi lựa chọn đúng một điểm, không phân biệt thứ tự; chọn quá số lượng thì 0 điểm.",
+  "completion": "So khớp không phân biệt hoa thường, chuẩn hoá khoảng trắng; áp giới hạn số từ/số.",
+  "bandNote": "Điểm /40 dùng để tự luyện; không phải điểm IELTS chính thức."
+ },
+ "source": {
+  "answerKey": "đáp án của đề do Ms Hiền biên soạn",
+  "authoring": "Đề, bài nghe và đáp án do Ms Hiền biên soạn theo dạng bài IELTS/Cambridge; không sao chép đề Cambridge.",
+  "audio": "Giọng đọc tổng hợp (Piper, giọng Anh-Anh). Mốc thời gian lấy trực tiếp khi dựng audio.",
+  "answerCrosschecks": [],
+  "corrections": [],
+  "reviewDate": "2026-12-03",
+  "limitations": [
+   "Giọng đọc là giọng máy; tốc độ và ngữ điệu có thể khác bài thi thật."
+  ]
+ }
+}

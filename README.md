@@ -10,6 +10,6 @@ Chọn Cambridge 18–21 và Test 1–4 từ màn hình Phòng Thi Ảo. Cambrid
 
 ## Đề luyện Listening Ms Hiền (tự soạn)
 
-Phòng Thi Ảo có thêm bộ **Ms Hiền · Đề luyện tự soạn**, Test 1–4: mỗi Test đủ 4 Part, 40 câu (điền form/ghi chú, trắc nghiệm, chọn hai, nối). Đề, bài nghe, đáp án và giải thích do Ms Hiền biên soạn theo dạng bài Cambridge, không sao chép đề Cambridge. Audio là giọng đọc tổng hợp Anh-Anh, lưu tại `listening/audio/mh-tN-pK.mp3`; dữ liệu tại `learning-data/listening-mh-tN.json`. Mốc thời gian câu dẫn chứng lấy trực tiếp khi dựng audio. Mở: `/#exam/mh/1` hoặc thẳng vào đề `/#exam/listening/mh/1`.
+Phòng Thi Ảo có thêm bộ **Ms Hiền · Đề luyện tự soạn**, Test 1–8: mỗi Test đủ 4 Part, 40 câu (điền form/ghi chú, trắc nghiệm, chọn hai, nối). Đề, bài nghe, đáp án và giải thích do Ms Hiền biên soạn theo dạng bài Cambridge, không sao chép đề Cambridge. Audio là giọng đọc tổng hợp Anh-Anh, lưu tại `listening/audio/mh-tN-pK.mp3`; dữ liệu tại `learning-data/listening-mh-tN.json`. Mốc thời gian câu dẫn chứng lấy trực tiếp khi dựng audio. Mở: `/#exam/mh/1` hoặc thẳng vào đề `/#exam/listening/mh/1`.
 
 Phản hồi tự động là công cụ tự luyện, không phải điểm IELTS chính thức. Bài làm lưu trong trình duyệt của sinh viên.
