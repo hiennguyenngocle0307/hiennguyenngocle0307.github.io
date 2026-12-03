@@ -1,0 +1,30 @@
+{
+  "id": "./",
+  "name": "IELTS CITY · Miss Hien",
+  "short_name": "IELTS CITY",
+  "description": "Thành phố 3D phong cách Roblox để luyện IELTS: 150 từ vựng Band 5.5–7.5+, Reading, Listening, Speaking, Writing.",
+  "lang": "vi",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#1e293b",
+  "theme_color": "#4f46e5",
+  "categories": ["education", "games"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Dò Từ Vựng", "short_name": "Từ vựng", "url": "./?open=vocab", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "IELTS Reading", "short_name": "Reading", "url": "./?open=reading", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Listening Dictation", "short_name": "Listening", "url": "./?open=listening", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ],
+  "screenshots": [
+    { "src": "screenshots/wide.jpg", "sizes": "1280x760", "type": "image/jpeg", "form_factor": "wide", "label": "Thành phố IELTS CITY" },
+    { "src": "screenshots/narrow.jpg", "sizes": "1170x1992", "type": "image/jpeg", "form_factor": "narrow", "label": "Chơi trên điện thoại" }
+  ]
+}

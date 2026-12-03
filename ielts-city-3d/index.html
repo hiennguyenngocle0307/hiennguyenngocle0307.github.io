@@ -3,11 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="description" content="IELTS CITY — 3D Roblox-style city game for practising IELTS vocabulary, reading, listening, speaking and writing (Band 5.5–7.5+)." />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#4f46e5" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="IELTS CITY" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
   <title>IELTS CITY · Miss Hien Created — 3D Roblox-style IELTS Game (v16)</title>
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <!-- Libraries are bundled locally so the web app loads fast and works offline -->
+  <script src="vendor/three.min.js"></script>
+  <script src="vendor/confetti.browser.js"></script>
   <style>
     * { box-sizing: border-box; user-select: none; -webkit-tap-highlight-color: transparent; }
     html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #1e293b; }
@@ -30,8 +38,13 @@
     .badge-pulse { animation: pulseGlow 2s infinite; }
     @keyframes pulseGlow { 0%, 100% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.65); } 50% { box-shadow: 0 0 0 10px rgba(251, 191, 36, 0); } }
     #photo-exit { position: fixed; bottom: 16px; right: 16px; z-index: 60; }
+    html, body { overscroll-behavior: none; touch-action: manipulation; }
+    #hud > div:first-child { padding-top: max(10px, env(safe-area-inset-top)); padding-left: max(10px, env(safe-area-inset-left)); padding-right: max(10px, env(safe-area-inset-right)); }
+    #hud-bottom { bottom: max(10px, env(safe-area-inset-bottom)) !important; left: max(10px, env(safe-area-inset-left)) !important; right: max(10px, env(safe-area-inset-right)) !important; }
+    #update-banner { padding-bottom: max(8px, env(safe-area-inset-bottom)); }
     #vignette { position: fixed; inset: 0; pointer-events: none; z-index: 2; background: radial-gradient(ellipse at center, rgba(0,0,0,0) 58%, rgba(15,23,42,0.32) 100%); }
   </style>
+  <link rel="stylesheet" href="app.css" />
 </head>
 <body>
   <canvas id="game-canvas"></canvas>
@@ -52,15 +65,15 @@
           <button onclick="openAvatarStudioModal()" title="Tủ đồ 4 lớp & 8 Thú cưng" class="w-8 h-8 rounded-xl bg-gradient-to-br from-amber-300 via-rose-400 to-indigo-500 flex items-center justify-center text-base shadow-inner" id="hud-role-icon">👷</button>
           <div class="leading-tight">
             <div class="text-xs font-extrabold text-amber-200 flex items-center gap-1.5">
-              <span>IELTS CITY · Miss Hien</span>
+              <span class="hidden sm:inline whitespace-nowrap">IELTS CITY · Miss Hien</span><span class="sm:hidden whitespace-nowrap">IELTS CITY</span>
               <span id="hud-pet-lv" class="px-1.5 py-0.5 rounded bg-emerald-500/30 text-[10px] text-emerald-200 font-bold">Pet Lv.1</span>
             </div>
             <div class="text-[11px] text-slate-200 flex flex-wrap items-center gap-1.5">
-              <span id="hud-player-name" class="font-bold text-white">Alex</span>
+              <span id="hud-player-name" class="font-bold text-white max-w-[70px] sm:max-w-none truncate">Alex</span>
               <span>•</span>
-              <span class="text-amber-300 font-bold">🪙 <span id="hud-coins">260</span></span>
+              <span class="text-amber-300 font-bold whitespace-nowrap">🪙 <span id="hud-coins">260</span></span>
               <span>•</span>
-              <span class="text-sky-200 font-bold" title="Band ước tính từ kết quả làm bài thật">⭐ Band~<span id="hud-band">5.5</span></span>
+              <span class="text-sky-200 font-bold whitespace-nowrap" title="Band ước tính từ kết quả làm bài thật">⭐ <span class="hidden sm:inline">Band~</span><span id="hud-band">5.5</span></span>
               <span class="hidden md:inline text-emerald-300 font-bold">• 💰<span id="hud-sk-w">0</span> 🤝<span id="hud-sk-n">0</span> 🧩<span id="hud-sk-p">0</span></span>
             </div>
           </div>
@@ -69,19 +82,19 @@
 
       <div class="hud-interactive flex items-center gap-1.5">
         <button onclick="openVocabModal('drill_en_vi')" class="btn-pill rounded-xl px-2.5 py-2 bg-gradient-to-r from-sky-500 to-blue-600 hover:brightness-110 text-white text-xs font-black shadow-md flex items-center gap-1">
-          <span>📘</span><span>Dò Từ Vựng</span>
+          <span>📘</span><span class="hidden sm:inline whitespace-nowrap">Dò Từ Vựng</span>
         </button>
-        <button onclick="openSkillAbilityShopModal()" class="btn-pill glass rounded-xl px-2.5 py-2 text-amber-200 text-xs font-black hover:bg-white/15 flex items-center gap-1">
+        <button onclick="openSkillAbilityShopModal()" class="hidden sm:flex btn-pill glass rounded-xl px-2.5 py-2 text-amber-200 text-xs font-black hover:bg-white/15 flex items-center gap-1">
           <span>🛒</span><span class="hidden sm:inline">Shop Skill</span>
         </button>
-        <button onclick="openAvatarStudioModal()" class="btn-pill glass rounded-xl px-2.5 py-2 text-pink-200 text-xs font-black hover:bg-white/15 flex items-center gap-1">
+        <button onclick="openAvatarStudioModal()" class="hidden sm:flex btn-pill glass rounded-xl px-2.5 py-2 text-pink-200 text-xs font-black hover:bg-white/15 flex items-center gap-1">
           <span>✨</span><span class="hidden sm:inline">4 Lớp & Pet</span>
         </button>
-        <button onclick="open100CitizensModal()" class="btn-pill glass rounded-xl px-2.5 py-2 text-emerald-200 text-xs font-black hover:bg-white/15 flex items-center gap-1">
+        <button onclick="open100CitizensModal()" class="hidden sm:flex btn-pill glass rounded-xl px-2.5 py-2 text-emerald-200 text-xs font-black hover:bg-white/15 flex items-center gap-1">
           <span>👥</span><span id="hud-met-count">0/100</span>
         </button>
         <button onclick="toggleMenuDrawer(true)" class="btn-pill rounded-xl px-3.5 py-2 bg-gradient-to-r from-indigo-500 to-violet-600 hover:brightness-110 text-white text-xs font-black shadow-lg flex items-center gap-1.5">
-          <span>☰</span><span>Menu</span>
+          <span>☰</span><span class="hidden sm:inline">Menu</span>
         </button>
       </div>
     </div>
@@ -115,7 +128,7 @@
     </div>
 
     <!-- Bottom Row -->
-    <div class="fixed bottom-2.5 left-2.5 right-2.5 flex items-end justify-between gap-2 pointer-events-none">
+    <div id="hud-bottom" class="fixed bottom-2.5 left-2.5 right-2.5 flex items-end justify-between gap-2 pointer-events-none">
       <div class="hud-interactive glass rounded-2xl p-1.5 text-white flex items-center gap-1">
         <button onpointerdown="setKey('a',true)" onpointerup="setKey('a',false)" onpointerleave="setKey('a',false)" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/25 font-bold text-xs">◀</button>
         <div class="flex flex-col gap-1">
@@ -169,6 +182,7 @@
         <span class="text-emerald-300 font-bold">👥 100</span>
       </div>
       <button onclick="toggleMenuDrawer(false); openVocabModal('drill_en_vi');" class="mt-2 w-full py-2 rounded-xl bg-sky-500/30 border border-sky-400/50 text-sky-100 hover:bg-sky-500/40 text-xs font-black">📘 Dò 150 Từ Vựng IELTS (Band 5.5 → 6.5 → 7.5+)</button>
+      <button onclick="toggleMenuDrawer(false); installApp();" class="install-app-btn hidden mt-1.5 w-full py-2 rounded-xl bg-emerald-500/30 border border-emerald-400/50 text-emerald-100 hover:bg-emerald-500/40 text-xs font-black">📲 Cài IELTS CITY thành ứng dụng</button>
       <button onclick="toggleMenuDrawer(false); resetToPlaza();" class="mt-1.5 w-full py-2 rounded-xl bg-amber-500/20 text-amber-200 hover:bg-amber-500/30 text-xs font-bold">🔄 Về Quảng trường (Unstuck)</button>
     </div>
   </div>
@@ -262,6 +276,7 @@
         </div>
       </div>
 
+      <button onclick="installApp()" class="install-app-btn hidden btn-pill w-full mb-2 py-2 rounded-xl bg-emerald-50 border border-emerald-300 text-emerald-800 font-black text-sm hover:bg-emerald-100">📲 Cài app lên điện thoại / máy tính (chơi cả khi không có mạng)</button>
       <button onclick="startGame()" class="btn-pill w-full py-3 rounded-xl bg-gradient-to-r from-amber-400 via-rose-500 to-indigo-600 text-white font-black text-base shadow-lg hover:brightness-110">
         ✨ Bước vào Thành phố Nắng Vàng Tuyệt Đẹp!
       </button>
@@ -271,6 +286,15 @@
   <!-- Generic Dynamic Modal Container -->
   <div id="modal-root" class="modal-backdrop hidden" onclick="if(event.target===this) closeModal()">
     <div id="modal-content" class="modal-card p-5 sm:p-6 scroll-thin"></div>
+  </div>
+
+  <!-- New-version banner (service worker update) -->
+  <div id="update-banner" class="hidden fixed left-0 right-0 bottom-0 z-[70] flex justify-center px-3 pt-2">
+    <div class="flex items-center gap-2 px-4 py-2 rounded-2xl bg-slate-900/95 text-white text-xs font-bold shadow-2xl border border-emerald-400">
+      ✨ Có phiên bản IELTS CITY mới!
+      <button onclick="applyAppUpdate()" class="px-3 py-1 rounded-lg bg-emerald-500 text-slate-950 font-black">Cập nhật</button>
+      <button onclick="document.getElementById('update-banner').classList.add('hidden')" class="px-2 py-1 rounded-lg bg-white/10">Để sau</button>
+    </div>
   </div>
 
   <!-- Toast Notification -->
@@ -2419,6 +2443,40 @@ document.getElementById("ob-acc").value = state.acc;
 document.getElementById("ob-pet").value = state.pet;
 document.getElementById("ob-hairstyle").value = state.hairStyle || "long";
 initThree();
+
+// ---------- WEB APP (PWA): install prompt, offline service worker, update banner, home-screen shortcuts ----------
+let deferredInstall = null;
+const isStandalone = () => window.matchMedia("(display-mode: standalone)").matches || window.matchMedia("(display-mode: fullscreen)").matches || window.navigator.standalone === true;
+const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+function showInstallButtons(show) { document.querySelectorAll(".install-app-btn").forEach(b => b.classList.toggle("hidden", !show)); }
+window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); deferredInstall = e; showInstallButtons(true); });
+window.addEventListener("appinstalled", () => { deferredInstall = null; showInstallButtons(false); showToast("🎉 Đã cài IELTS CITY! Mở từ màn hình chính nhé."); });
+if (!isStandalone() && isIOS()) showInstallButtons(true);
+async function installApp() {
+  if (deferredInstall) { deferredInstall.prompt(); const r = await deferredInstall.userChoice; if (r.outcome === "accepted") showInstallButtons(false); deferredInstall = null; return; }
+  if (isIOS()) { openModal(`<div class="flex justify-between mb-3"><h2 class="text-lg font-black">📲 Cài IELTS CITY trên iPhone / iPad</h2><button onclick="closeModal()" class="px-3 py-1 rounded-lg bg-slate-100 font-bold text-sm">✕</button></div><ol class="text-sm space-y-2 list-decimal pl-5"><li>Mở trang này bằng <b>Safari</b>.</li><li>Bấm nút <b>Chia sẻ</b> (hình vuông có mũi tên ↑).</li><li>Chọn <b>"Thêm vào MH chính"</b> (Add to Home Screen) → <b>Thêm</b>.</li><li>Mở IELTS CITY từ biểu tượng trên màn hình chính — chơi toàn màn hình, cả khi không có mạng.</li></ol>`); return; }
+  showToast("Dùng menu trình duyệt → \"Cài đặt ứng dụng\" / \"Add to Home screen\".");
+}
+let waitingWorker = null;
+function applyAppUpdate() { if (waitingWorker) { saveState(); waitingWorker.postMessage("skipWaiting"); } else location.reload(); }
+if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").then((reg) => {
+      const watch = (w) => w && w.addEventListener("statechange", () => { if (w.state === "installed" && navigator.serviceWorker.controller) { waitingWorker = w; document.getElementById("update-banner").classList.remove("hidden"); } });
+      if (reg.waiting && navigator.serviceWorker.controller) { waitingWorker = reg.waiting; document.getElementById("update-banner").classList.remove("hidden"); }
+      reg.addEventListener("updatefound", () => watch(reg.installing));
+    }).catch(() => {});
+    let reloaded = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => { if (waitingWorker && !reloaded) { reloaded = true; location.reload(); } });
+  });
+}
+// Home-screen shortcuts (?open=vocab|reading|listening) jump straight in for returning players
+(function handleShortcut() {
+  const open = new URLSearchParams(location.search).get("open"); if (!open) return;
+  if (!localStorage.getItem("ilcity_v16_save")) return;
+  startGame();
+  setTimeout(() => { if (open === "vocab") openVocabModal("drill_en_vi"); else if (open === "reading") openQuestModal(1); else if (open === "listening") openQuestModal(2); }, 400);
+})();
 </script>
 </body>
 </html>

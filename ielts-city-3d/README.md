@@ -2,10 +2,30 @@
 
 Game học IELTS 3D phong cách Roblox: đi dạo thành phố, kết bạn với 100 cư dân, làm ca làm mini và luyện **Từ vựng (150 từ, Band 5.5 → 7.5+), Reading, Listening, Speaking, Writing**.
 
-Toàn bộ game nằm trong **một file `index.html`** — không cần cài đặt.
+Game chạy ngay trên trình duyệt và **cài được như một ứng dụng (Web App / PWA)** trên điện thoại, máy tính bảng và máy tính.
+
+## 📲 Cài IELTS CITY như ứng dụng
+Mở https://hiennguyenngocle0307.github.io/ielts-city-3d/ rồi:
+- **Android (Chrome) / máy tính (Chrome, Edge):** bấm nút **📲 Cài app**  ở màn hình bắt đầu hoặc trong Menu ☰ — hoặc biểu tượng cài đặt trên thanh địa chỉ.
+- **iPhone / iPad (Safari):** bấm **Chia sẻ ⬆️ → Thêm vào MH chính (Add to Home Screen)** → Thêm.
+
+Sau khi cài:
+- Có biểu tượng **IC** trên màn hình chính, mở toàn màn hình như app thật.
+- **Chơi được khi không có mạng** (sau lần mở đầu tiên). Tiến độ lưu trên máy.
+- Nhấn giữ biểu tượng app để mở nhanh **Từ vựng / Reading / Listening**.
+- Khi có bản mới sẽ hiện thông báo **“Có bản cập nhật”** — bấm để tải lại.
+
+### Cấu trúc thư mục
+| File | Vai trò |
+|---|---|
+| `index.html` | Toàn bộ game |
+| `app.css` | Tailwind đã build sẵn (không cần CDN) |
+| `vendor/` | Three.js r128, canvas-confetti (chạy offline) |
+| `manifest.webmanifest`, `icons/`, `screenshots/` | Thông tin cài đặt app |
+| `sw.js` | Service worker — lưu cache để chơi offline |
 
 ## Chơi thử / Deploy lên GitHub Pages
-1. Đưa `index.html` vào thư mục gốc của repository.
+1. Đưa **cả thư mục** (`index.html`, `app.css`, `sw.js`, `manifest.webmanifest`, `vendor/`, `icons/`, `screenshots/`) lên repository.
 2. Vào **Settings → Pages → Deploy from a branch → `main` / `(root)`** → Save.
 3. Sau 1–2 phút game chạy tại `https://<tên-tài-khoản>.github.io/<tên-repo>/` — bản hiện tại: https://hiennguyenngocle0307.github.io/ielts-city-3d/.
 
