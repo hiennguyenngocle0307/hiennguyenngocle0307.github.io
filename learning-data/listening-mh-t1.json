@@ -1,0 +1,2269 @@
+{
+ "id": "mh-t1-listening",
+ "book": "mh",
+ "test": 1,
+ "series": "MS HIỀN · ĐỀ LUYỆN",
+ "title": "Ms Hiền · Listening Practice Test 1",
+ "original": true,
+ "totalMarks": 40,
+ "parts": [
+  {
+   "part": 1,
+   "title": "Riverside Community Garden",
+   "audio": "audio/mh-t1-p1.mp3",
+   "transcript": [
+    {
+     "text": "Helen: Good morning, Riverside Community Garden. Helen speaking.",
+     "start": 45.95,
+     "end": 49.53,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mark: Oh, hello. I saw your poster in the library about needing volunteers, and I'd like to find out a bit more.",
+     "start": 50.1,
+     "end": 58.18,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Helen: Wonderful. We're always looking for more help, especially at this time of year. Shall I take a few details first? Then I can tell you how everything works.",
+     "start": 58.75,
+     "end": 68.2,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mark: Yes, that would be great.",
+     "start": 68.77,
+     "end": 71.17,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Helen: OK. What's your name?",
+     "start": 71.74,
+     "end": 73.44,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mark: It's Mark Tasker.",
+     "start": 74.01,
+     "end": 75.75,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Helen: Could you spell your surname for me?",
+     "start": 76.32,
+     "end": 77.89,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mark: Sure. It's T, A, S, K, E, R.",
+     "start": 78.46,
+     "end": 82.77,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Helen: Thank you. And your address?",
+     "start": 83.34,
+     "end": 85.06,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mark: It's forty-one Hazel Road. People often write it down as fourteen, but it's four, one.",
+     "start": 85.63,
+     "end": 91.96,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Helen: Forty-one Hazel Road. That's very close to us, isn't it? Just the other side of the river.",
+     "start": 92.53,
+     "end": 98.42,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mark: That's right. I can walk here in about ten minutes.",
+     "start": 98.99,
+     "end": 103.43,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Helen: Now, we're open for volunteers four days a week. Which day would suit you best?",
+     "start": 104.0,
+     "end": 109.02,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mark: Well, I was going to say Sunday mornings, but I've just started taking my son to football then. So Saturday would be better.",
+     "start": 109.59,
+     "end": 118.21,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Helen: Saturday's our busiest day, so that's ideal. And is there any particular kind of work you'd like to do? Most people start in the vegetable beds.",
+     "start": 118.78,
+     "end": 127.51,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mark: To be honest, I've got a bit of a bad back, so I'd rather avoid a lot of bending. Is there anything else?",
+     "start": 128.08,
+     "end": 135.09,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Helen: Yes, there's plenty to do in the greenhouse, where everything is on tables at waist height. We grow all our young plants in there.",
+     "start": 135.66,
+     "end": 142.95,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mark: That sounds perfect.",
+     "start": 143.52,
+     "end": 145.36,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Helen: Have you done any gardening before?",
+     "start": 145.93,
+     "end": 147.65,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mark: Not really. I tried growing herbs on my balcony last year, but they all died, I'm afraid. I had much more success with tomatoes. We had so many that we were giving them away.",
+     "start": 148.22,
+     "end": 162.42,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Helen: Well, that's a good start.",
+     "start": 162.99,
+     "end": 164.66,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Helen: Now, I need to tell you about one or two practical things. First of all, health and safety. We provide gloves for everyone, but you'll need to bring your own strong boots. Trainers aren't allowed in the garden, I'm afraid.",
+     "start": 203.87,
+     "end": 217.17,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mark: That's fine, I've got some walking boots.",
+     "start": 217.74,
+     "end": 220.99,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Helen: Good. On your first morning, you'll have a short training session. It only takes about twenty minutes. Our manager explains how to use the tools safely, and where everything is kept.",
+     "start": 221.56,
+     "end": 232.98,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mark: Right.",
+     "start": 233.55,
+     "end": 234.22,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Helen: There's also something to encourage people to keep coming. We used to give volunteers a free T-shirt, but we stopped doing that last year. Now, after ten sessions, you receive a certificate. Quite a few people have used it when they apply for jobs.",
+     "start": 234.79,
+     "end": 249.83,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mark: That's a nice idea.",
+     "start": 250.4,
+     "end": 252.28,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Helen: Will you be coming by car?",
+     "start": 252.85,
+     "end": 254.3,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mark: Probably not, but my wife might drop me off sometimes.",
+     "start": 254.87,
+     "end": 259.22,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Helen: Well, if she does, please don't let her stop outside the church. The car park there is only for people attending services. It's best to park behind the library. It's free on Saturdays.",
+     "start": 259.79,
+     "end": 271.46,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mark: OK, I'll tell her.",
+     "start": 272.03,
+     "end": 273.94,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Helen: And finally, we need the name of someone we can contact in an emergency.",
+     "start": 274.51,
+     "end": 278.93,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mark: Normally I'd give my wife's name, but she's working abroad for the next few months. So could you put down my sister? She lives nearby.",
+     "start": 279.5,
+     "end": 289.0,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Helen: Of course. I'll email you a form so you can give me her number. Thanks so much, Mark. We'll see you on Saturday.",
+     "start": 289.57,
+     "end": 296.5,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t1-p1-g1",
+     "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "title": "Riverside Community Garden – Volunteer details",
+     "questions": [
+      {
+       "id": "mh-t1-q1",
+       "numbers": [
+        1
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Name: Mark {{1}}",
+       "key": [
+        "Tasker"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Mark đánh vần họ: T-A-S-K-E-R. Phần Part 1 hay kiểm tra chính tả tên riêng; nghe từng chữ cái.",
+       "evidence": [
+        {
+         "sentenceIndex": 7,
+         "text": "Mark: Sure. It's T, A, S, K, E, R.",
+         "start": 78.46,
+         "end": 82.77,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q2",
+       "numbers": [
+        2
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Address: {{2}} Hazel Road",
+       "key": [
+        "41",
+        "forty-one"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Mark nói rõ là forty-one và cảnh báo người ta hay ghi nhầm thành fourteen (14) – đây là bẫy số.",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "Mark: It's forty-one Hazel Road. People often write it down as fourteen, but it's four, one.",
+         "start": 85.63,
+         "end": 91.96,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q3",
+       "numbers": [
+        3
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Best day to volunteer: {{3}}",
+       "key": [
+        "Saturday"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Sunday được nhắc trước nhưng anh không đi được vì đưa con đi đá bóng; đáp án là Saturday.",
+       "evidence": [
+        {
+         "sentenceIndex": 13,
+         "text": "Mark: Well, I was going to say Sunday mornings, but I've just started taking my son to football then. So Saturday would be better.",
+         "start": 109.59,
+         "end": 118.21,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q4",
+       "numbers": [
+        4
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Preferred place to work: the {{4}}",
+       "key": [
+        "greenhouse"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Vegetable beds là chỗ đa số bắt đầu, nhưng Mark đau lưng nên chọn greenhouse, nơi cây đặt trên bàn cao.",
+       "evidence": [
+        {
+         "sentenceIndex": 16,
+         "text": "Helen: Yes, there's plenty to do in the greenhouse, where everything is on tables at waist height. We grow all our young plants in there.",
+         "start": 135.66,
+         "end": 142.95,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q5",
+       "numbers": [
+        5
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Gardening experience: has grown {{5}} at home",
+       "key": [
+        "tomatoes"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Rau thơm (herbs) đều chết; trồng thành công là tomatoes. Chú ý dạng số nhiều.",
+       "evidence": [
+        {
+         "sentenceIndex": 19,
+         "text": "Mark: Not really. I tried growing herbs on my balcony last year, but they all died, I'm afraid. I had much more success with tomatoes. We had so many that we were giving them away.",
+         "start": 148.22,
+         "end": 162.42,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t1-p1-g2",
+     "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "title": "Information for new volunteers",
+     "questions": [
+      {
+       "id": "mh-t1-q6",
+       "numbers": [
+        6
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Volunteers must bring their own strong {{6}}",
+       "key": [
+        "boots"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Găng tay (gloves) được phát sẵn; tình nguyện viên tự mang strong boots.",
+       "evidence": [
+        {
+         "sentenceIndex": 21,
+         "text": "Helen: Now, I need to tell you about one or two practical things. First of all, health and safety. We provide gloves for everyone, but you'll need to bring your own strong boots. Trainers aren't allowed in the garden, I'm afraid.",
+         "start": 203.87,
+         "end": 217.17,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q7",
+       "numbers": [
+        7
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "First visit: short training on using the {{7}} safely",
+       "key": [
+        "tools"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Buổi đầu có 20 phút hướng dẫn cách dùng tools an toàn và nơi cất đồ.",
+       "evidence": [
+        {
+         "sentenceIndex": 23,
+         "text": "Helen: Good. On your first morning, you'll have a short training session. It only takes about twenty minutes. Our manager explains how to use the tools safely, and where everything is kept.",
+         "start": 221.56,
+         "end": 232.98,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q8",
+       "numbers": [
+        8
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "After ten sessions, volunteers receive a {{8}}",
+       "key": [
+        "certificate"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Áo T-shirt là quà cũ, đã dừng từ năm ngoái; hiện nay sau 10 buổi nhận certificate.",
+       "evidence": [
+        {
+         "sentenceIndex": 25,
+         "text": "Helen: There's also something to encourage people to keep coming. We used to give volunteers a free T-shirt, but we stopped doing that last year. Now, after ten sessions, you receive a certificate. Quite a few people have used it when they apply for jobs.",
+         "start": 234.79,
+         "end": 249.83,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q9",
+       "numbers": [
+        9
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Car parking: behind the {{9}}",
+       "key": [
+        "library"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Không đỗ ở nhà thờ (chỉ dành cho người dự lễ); nên đỗ phía sau library.",
+       "evidence": [
+        {
+         "sentenceIndex": 29,
+         "text": "Helen: Well, if she does, please don't let her stop outside the church. The car park there is only for people attending services. It's best to park behind the library. It's free on Saturdays.",
+         "start": 259.79,
+         "end": 271.46,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q10",
+       "numbers": [
+        10
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Emergency contact: Mark's {{10}}",
+       "key": [
+        "sister"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Vợ Mark đang làm việc ở nước ngoài nên anh nhờ ghi tên sister.",
+       "evidence": [
+        {
+         "sentenceIndex": 32,
+         "text": "Mark: Normally I'd give my wife's name, but she's working abroad for the next few months. So could you put down my sister? She lives nearby.",
+         "start": 279.5,
+         "end": 289.0,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Saltmarsh Nature Reserve",
+   "audio": "audio/mh-t1-p2.mp3",
+   "transcript": [
+    {
+     "text": "Good morning, everyone, and welcome to Saltmarsh Nature Reserve. My name's Tom, and I'm one of the wardens here.",
+     "start": 42.27,
+     "end": 49.14,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I'll start with a little history. A lot of visitors assume the reserve was set up to protect the avocets, the black and white birds you'll see on our signs.",
+     "start": 49.91,
+     "end": 58.59,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In fact, the land was flooded on purpose about twenty years ago to protect the farms further inland from the sea. The avocets only arrived afterwards.",
+     "start": 59.36,
+     "end": 67.75,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Scientists from the university do carry out studies here, but that was never the reason for creating the reserve.",
+     "start": 68.52,
+     "end": 74.06,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "You've probably noticed our visitor centre. It may look very modern, but almost everything in it has been used before.",
+     "start": 74.83,
+     "end": 81.18,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The walls are made from old railway sleepers, and the floor came from a school sports hall that was knocked down.",
+     "start": 81.95,
+     "end": 87.11,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We'd love to put solar panels on the roof and make our own electricity, but we haven't found the funding yet. And there are no plans to make the building any bigger.",
+     "start": 87.88,
+     "end": 96.19,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Now, a few requests. Dogs are welcome, as long as they're kept on a lead. And please feel free to take as many photographs as you like.",
+     "start": 96.96,
+     "end": 105.21,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The one thing we do ask is that you stay on the marked paths at all times. Many of our birds nest on the ground, and their eggs are almost impossible to see.",
+     "start": 105.98,
+     "end": 113.92,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "People often ask me when they should come to see the most birds. They usually expect me to say dawn.",
+     "start": 114.69,
+     "end": 120.29,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Actually, the time of day matters much less than the tide. As the water rises, the birds are pushed onto the higher mud close to the hides.",
+     "start": 121.06,
+     "end": 128.9,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So, if you can, try to arrive about an hour before high tide. The times are on the board by the door.",
+     "start": 129.67,
+     "end": 135.67,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "There's quite a lot going on this month. Our bat walks are very popular, but I'm afraid they don't start until July.",
+     "start": 136.44,
+     "end": 143.25,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "However, you're very welcome to join our monthly bird count. You don't need any experience, and it's a great way to learn the different species.",
+     "start": 144.02,
+     "end": 151.61,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "If you haven't brought binoculars, you can hire a pair from the shop for two pounds.",
+     "start": 152.38,
+     "end": 156.44,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The photography course has been fully booked for weeks, and the boat trips have been cancelled for now, because the jetty is being repaired.",
+     "start": 157.21,
+     "end": 163.2,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Now, let me tell you about our four bird hides.",
+     "start": 203.12,
+     "end": 205.89,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Reed Hide is the oldest on the reserve, and it's a little bit dark inside. But it's worth a visit late in the afternoon, because at dusk, barn owls often hunt over the field right in front of it.",
+     "start": 206.66,
+     "end": 216.3,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "From its name, you might expect Harbour Hide to look out over the sea. In fact, the trees block the view.",
+     "start": 217.07,
+     "end": 222.9,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But it's the easiest hide to reach. There's a level path all the way, and the windows are lower, so it's ideal for anyone in a wheelchair.",
+     "start": 223.67,
+     "end": 231.82,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Willow Hide was going to close this month for repairs, but the work has been put off until the autumn.",
+     "start": 232.59,
+     "end": 237.46,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Inside, there's a screen that shows live pictures from the cameras we've placed near the nests. Children love it.",
+     "start": 238.23,
+     "end": 244.34,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Finally, Tower Hide. People often think it's our newest hide, because it looks so smart, but it was built in the nineteen nineties.",
+     "start": 245.11,
+     "end": 252.36,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Climb up to the top floor, and you'll have a view right across the marsh to the sea. Nothing else on the reserve comes close.",
+     "start": 253.13,
+     "end": 259.69,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Right, enjoy your visit, and do come and find me if you have any questions.",
+     "start": 260.46,
+     "end": 264.71,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t1-p2-g1",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "Saltmarsh Nature Reserve",
+     "questions": [
+      {
+       "id": "mh-t1-q11",
+       "numbers": [
+        11
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "The reserve was created mainly to",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "protect a rare bird."
+        },
+        {
+         "key": "B",
+         "text": "prevent flooding of nearby farmland."
+        },
+        {
+         "key": "C",
+         "text": "provide a site for scientific research."
+        }
+       ],
+       "why": "Nhiều người nghĩ khu bảo tồn lập ra vì chim avocet (A), nhưng lý do thật là bảo vệ nông trại phía trong khỏi nước biển. Nghiên cứu khoa học (C) có diễn ra nhưng không phải mục đích.",
+       "evidence": [
+        {
+         "sentenceIndex": 2,
+         "text": "In fact, the land was flooded on purpose about twenty years ago to protect the farms further inland from the sea. The avocets only arrived afterwards.",
+         "start": 59.36,
+         "end": 67.75,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q12",
+       "numbers": [
+        12
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What does the speaker say about the visitor centre?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It was built using recycled materials."
+        },
+        {
+         "key": "B",
+         "text": "It is being extended this year."
+        },
+        {
+         "key": "C",
+         "text": "It produces all its own electricity."
+        }
+       ],
+       "why": "Tường làm từ tà vẹt đường ray cũ, sàn từ phòng thể dục bị phá dỡ → vật liệu tái sử dụng. Pin mặt trời chưa có tiền (C), không có kế hoạch mở rộng (B).",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "You've probably noticed our visitor centre. It may look very modern, but almost everything in it has been used before.",
+         "start": 74.83,
+         "end": 81.18,
+         "timestampStatus": "exact-from-synthesis"
+        },
+        {
+         "sentenceIndex": 5,
+         "text": "The walls are made from old railway sleepers, and the floor came from a school sports hall that was knocked down.",
+         "start": 81.95,
+         "end": 87.11,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q13",
+       "numbers": [
+        13
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Visitors are asked not to",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "bring dogs onto the reserve."
+        },
+        {
+         "key": "B",
+         "text": "leave the marked paths."
+        },
+        {
+         "key": "C",
+         "text": "use cameras near the nests."
+        }
+       ],
+       "why": "Chó được vào nếu có dây xích, chụp ảnh cũng được; điều duy nhất bị yêu cầu là không rời lối đi vì chim làm tổ trên mặt đất.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "The one thing we do ask is that you stay on the marked paths at all times. Many of our birds nest on the ground, and their eggs are almost impossible to see.",
+         "start": 105.98,
+         "end": 113.92,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q14",
+       "numbers": [
+        14
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "The best time to see the largest number of birds is",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "early in the morning."
+        },
+        {
+         "key": "B",
+         "text": "in the middle of the day."
+        },
+        {
+         "key": "C",
+         "text": "an hour before high tide."
+        }
+       ],
+       "why": "Diễn giả bác bỏ ý 'bình minh là tốt nhất': điều quyết định là thủy triều, nên đến khoảng một giờ trước khi triều cường.",
+       "evidence": [
+        {
+         "sentenceIndex": 11,
+         "text": "So, if you can, try to arrive about an hour before high tide. The times are on the board by the door.",
+         "start": 129.67,
+         "end": 135.67,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q15",
+       "numbers": [
+        15,
+        16
+       ],
+       "marks": 2,
+       "type": "multiselect",
+       "text": "Which TWO things can visitors do at the reserve this month?",
+       "key": [
+        "B",
+        "C"
+       ],
+       "choose": 2,
+       "choices": [
+        {
+         "key": "A",
+         "text": "join a bat walk"
+        },
+        {
+         "key": "B",
+         "text": "take part in a bird count"
+        },
+        {
+         "key": "C",
+         "text": "hire binoculars"
+        },
+        {
+         "key": "D",
+         "text": "attend a photography course"
+        },
+        {
+         "key": "E",
+         "text": "go on a boat trip"
+        }
+       ],
+       "why": "Tháng này có đếm chim hằng tháng (B) và thuê ống nhòm ở cửa hàng (C). Đi dạo xem dơi bắt đầu từ tháng 7, khóa nhiếp ảnh đã kín chỗ, thuyền bị huỷ vì đang sửa cầu tàu.",
+       "evidence": [
+        {
+         "sentenceIndex": 13,
+         "text": "However, you're very welcome to join our monthly bird count. You don't need any experience, and it's a great way to learn the different species.",
+         "start": 144.02,
+         "end": 151.61,
+         "timestampStatus": "exact-from-synthesis"
+        },
+        {
+         "sentenceIndex": 14,
+         "text": "If you haven't brought binoculars, you can hire a pair from the shop for two pounds.",
+         "start": 152.38,
+         "end": 156.44,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t1-p2-g2",
+     "instruction": "What does the speaker say about each bird hide? Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 17–20.",
+     "title": "Bird hides",
+     "questions": [
+      {
+       "id": "mh-t1-q17",
+       "numbers": [
+        17
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Reed Hide",
+       "key": "E",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It has the best view of the sea."
+        },
+        {
+         "key": "B",
+         "text": "It is suitable for wheelchair users."
+        },
+        {
+         "key": "C",
+         "text": "It is closed for repairs."
+        },
+        {
+         "key": "D",
+         "text": "It is the newest hide."
+        },
+        {
+         "key": "E",
+         "text": "It is a good place to see owls."
+        },
+        {
+         "key": "F",
+         "text": "It has a screen showing live pictures."
+        }
+       ],
+       "why": "Reed Hide là hide cũ nhất (không phải D), nhưng lúc chạng vạng có cú lợn (barn owls) săn mồi trước hide → E.",
+       "evidence": [
+        {
+         "sentenceIndex": 17,
+         "text": "Reed Hide is the oldest on the reserve, and it's a little bit dark inside. But it's worth a visit late in the afternoon, because at dusk, barn owls often hunt over the field right in front of it.",
+         "start": 206.66,
+         "end": 216.3,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q18",
+       "numbers": [
+        18
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Harbour Hide",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It has the best view of the sea."
+        },
+        {
+         "key": "B",
+         "text": "It is suitable for wheelchair users."
+        },
+        {
+         "key": "C",
+         "text": "It is closed for repairs."
+        },
+        {
+         "key": "D",
+         "text": "It is the newest hide."
+        },
+        {
+         "key": "E",
+         "text": "It is a good place to see owls."
+        },
+        {
+         "key": "F",
+         "text": "It has a screen showing live pictures."
+        }
+       ],
+       "why": "Tên gợi ý nhìn ra biển nhưng cây che mất tầm nhìn; hide có lối đi bằng phẳng và cửa sổ thấp cho xe lăn → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 19,
+         "text": "But it's the easiest hide to reach. There's a level path all the way, and the windows are lower, so it's ideal for anyone in a wheelchair.",
+         "start": 223.67,
+         "end": 231.82,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q19",
+       "numbers": [
+        19
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Willow Hide",
+       "key": "F",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It has the best view of the sea."
+        },
+        {
+         "key": "B",
+         "text": "It is suitable for wheelchair users."
+        },
+        {
+         "key": "C",
+         "text": "It is closed for repairs."
+        },
+        {
+         "key": "D",
+         "text": "It is the newest hide."
+        },
+        {
+         "key": "E",
+         "text": "It is a good place to see owls."
+        },
+        {
+         "key": "F",
+         "text": "It has a screen showing live pictures."
+        }
+       ],
+       "why": "Willow Hide từng định đóng để sửa (C) nhưng việc sửa bị hoãn; bên trong có màn hình chiếu hình trực tiếp từ camera ở tổ → F.",
+       "evidence": [
+        {
+         "sentenceIndex": 21,
+         "text": "Inside, there's a screen that shows live pictures from the cameras we've placed near the nests. Children love it.",
+         "start": 238.23,
+         "end": 244.34,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q20",
+       "numbers": [
+        20
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Tower Hide",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It has the best view of the sea."
+        },
+        {
+         "key": "B",
+         "text": "It is suitable for wheelchair users."
+        },
+        {
+         "key": "C",
+         "text": "It is closed for repairs."
+        },
+        {
+         "key": "D",
+         "text": "It is the newest hide."
+        },
+        {
+         "key": "E",
+         "text": "It is a good place to see owls."
+        },
+        {
+         "key": "F",
+         "text": "It has a screen showing live pictures."
+        }
+       ],
+       "why": "Người ta tưởng Tower Hide mới nhất (D) nhưng nó xây từ thập niên 1990; từ tầng trên nhìn thẳng ra biển → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 23,
+         "text": "Climb up to the top floor, and you'll have a view right across the marsh to the sea. Nothing else on the reserve comes close.",
+         "start": 253.13,
+         "end": 259.69,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Presentation on food packaging",
+   "audio": "audio/mh-t1-p3.mp3",
+   "transcript": [
+    {
+     "text": "Daniel: Hi Maya. Have you got a few minutes to go through our presentation on food packaging?",
+     "start": 44.89,
+     "end": 50.89,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Maya: Sure. I've been meaning to talk to you about the research, actually. It took me much longer than I expected.",
+     "start": 51.46,
+     "end": 58.15,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Daniel: Me too. A lot of the statistics I found were from about ten years ago, so they weren't really much use.",
+     "start": 58.72,
+     "end": 66.44,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Maya: Exactly. And the other thing was that every source seemed to mean something different by packaging waste. Some included bags and some didn't.",
+     "start": 67.01,
+     "end": 75.06,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Daniel: Yes, that was confusing. At least we managed to get hold of that government report in the end. I thought we'd have to pay for it.",
+     "start": 75.63,
+     "end": 85.39,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Maya: And our survey worked out better than I'd feared. We had over a hundred replies.",
+     "start": 85.96,
+     "end": 91.22,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Daniel: Good thing we narrowed the topic to food packaging right at the start. Plastics in general would have been far too much.",
+     "start": 91.79,
+     "end": 100.5,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Maya: Definitely. Anyway, one thing I really didn't expect was what I read about paper.",
+     "start": 101.07,
+     "end": 106.4,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Daniel: You mean paper bags?",
+     "start": 106.97,
+     "end": 108.82,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Maya: Yes. I'd always assumed paper was the green option. But because it takes so much energy and water to make, a paper bag can actually do more harm to the environment than a plastic one, unless you use it many times.",
+     "start": 109.39,
+     "end": 123.36,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Daniel: That's interesting. Of course, a lot of paper does get recycled here, so it's not all bad.",
+     "start": 123.93,
+     "end": 130.8,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Maya: True. What did you think of the bakery case study?",
+     "start": 131.37,
+     "end": 134.28,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Daniel: Well, it's not perfect. There aren't many figures in it, and the owner said she was too busy to talk to us.",
+     "start": 134.85,
+     "end": 142.9,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Maya: That's a shame.",
+     "start": 143.47,
+     "end": 144.27,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Daniel: But I still think it's worth including, because it shows that a small business can change the way it packages things without spending much money at all.",
+     "start": 144.84,
+     "end": 154.36,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Maya: Good point. Now, what about the section on government policy? I'm not sure we need it.",
+     "start": 154.93,
+     "end": 160.58,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Daniel: Oh, I think we do. The examiners will expect it.",
+     "start": 161.15,
+     "end": 165.74,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Maya: Maybe. But it's very long at the moment.",
+     "start": 166.31,
+     "end": 168.58,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Daniel: All right, how about cutting it down to one slide?",
+     "start": 169.15,
+     "end": 172.7,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Maya: OK, let's do that.",
+     "start": 173.27,
+     "end": 174.79,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Daniel: And for the visuals, I found a video about ocean plastic.",
+     "start": 175.36,
+     "end": 179.66,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Maya: It's twenty minutes long, though. We've only got fifteen for the whole presentation. And the graphs in the government report are a bit hard to read, and we'd need permission to use them.",
+     "start": 180.23,
+     "end": 190.33,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Daniel: So shall we just use the photos we took at the supermarket last week?",
+     "start": 190.9,
+     "end": 195.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Maya: Yes, I think they're the most striking.",
+     "start": 196.04,
+     "end": 198.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Daniel: Now, we need to discuss the ideas for reducing packaging. What about refill stations, where people bring their own containers to shops?",
+     "start": 238.56,
+     "end": 248.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Maya: They're not expensive to set up. But I'm just not convinced that shoppers would be willing to carry their own jars around.",
+     "start": 249.04,
+     "end": 255.42,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Daniel: I suppose not everyone would bother. Then there's edible packaging, like seaweed pouches for water.",
+     "start": 255.99,
+     "end": 263.6,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Maya: It's a fascinating idea. But nobody seems to know yet how safe it is, or how long it lasts on the shelf. A lot more studies need to be done.",
+     "start": 264.17,
+     "end": 273.53,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Daniel: Agreed. What about deposit schemes, where you pay a bit extra for a bottle and get the money back when you return it?",
+     "start": 274.1,
+     "end": 282.02,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Maya: Well, that's been tried successfully in lots of countries already. In some places, over ninety per cent of bottles come back.",
+     "start": 282.59,
+     "end": 289.57,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Daniel: And finally, banning the plastic rings and wrapping on multipacks of cans.",
+     "start": 290.14,
+     "end": 295.46,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Maya: That's the easiest one, I think. It only needs a change in the law, and manufacturers already have alternatives, so it could happen almost immediately.",
+     "start": 296.03,
+     "end": 305.14,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Daniel: Great. Shall we start on the slides tomorrow?",
+     "start": 305.71,
+     "end": 308.99,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t1-p3-g1",
+     "instruction": "Choose TWO letters, A–E.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t1-q21",
+       "numbers": [
+        21,
+        22
+       ],
+       "marks": 2,
+       "type": "multiselect",
+       "text": "Which TWO problems did Maya and Daniel have when they were researching their topic?",
+       "key": [
+        "A",
+        "D"
+       ],
+       "choose": 2,
+       "choices": [
+        {
+         "key": "A",
+         "text": "Some of the statistics were out of date."
+        },
+        {
+         "key": "B",
+         "text": "They could not get access to an important report."
+        },
+        {
+         "key": "C",
+         "text": "Their survey had too few responses."
+        },
+        {
+         "key": "D",
+         "text": "Their sources did not agree on definitions."
+        },
+        {
+         "key": "E",
+         "text": "The topic was too broad."
+        }
+       ],
+       "why": "Hai vấn đề: số liệu cũ (A) và các nguồn định nghĩa 'packaging waste' khác nhau (D). Báo cáo của chính phủ hoá ra truy cập được, khảo sát có đủ phản hồi, còn đề tài đã thu hẹp từ đầu.",
+       "evidence": [
+        {
+         "sentenceIndex": 2,
+         "text": "Daniel: Me too. A lot of the statistics I found were from about ten years ago, so they weren't really much use.",
+         "start": 58.72,
+         "end": 66.44,
+         "timestampStatus": "exact-from-synthesis"
+        },
+        {
+         "sentenceIndex": 3,
+         "text": "Maya: Exactly. And the other thing was that every source seemed to mean something different by packaging waste. Some included bags and some didn't.",
+         "start": 67.01,
+         "end": 75.06,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t1-p3-g2",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t1-q23",
+       "numbers": [
+        23
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What surprised Maya about paper packaging?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It costs more to produce than plastic."
+        },
+        {
+         "key": "B",
+         "text": "It can have a greater environmental impact than plastic."
+        },
+        {
+         "key": "C",
+         "text": "It is rarely recycled in the UK."
+        }
+       ],
+       "why": "Maya ngạc nhiên vì túi giấy có thể gây tác động môi trường lớn hơn nhựa do tốn nhiều năng lượng và nước. Chi phí không được nhắc đến, còn giấy thực ra được tái chế nhiều.",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "Maya: Yes. I'd always assumed paper was the green option. But because it takes so much energy and water to make, a paper bag can actually do more harm to the environment than a plastic one, unless you use it many times.",
+         "start": 109.39,
+         "end": 123.36,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q24",
+       "numbers": [
+        24
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Daniel thinks the case study of the local bakery is useful because",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "it shows that small businesses can make changes cheaply."
+        },
+        {
+         "key": "B",
+         "text": "it contains detailed figures."
+        },
+        {
+         "key": "C",
+         "text": "the owner agreed to be interviewed."
+        }
+       ],
+       "why": "Daniel thừa nhận số liệu ít và chủ tiệm không nhận phỏng vấn, nhưng ví dụ cho thấy cửa hàng nhỏ thay đổi với chi phí rất thấp → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 14,
+         "text": "Daniel: But I still think it's worth including, because it shows that a small business can change the way it packages things without spending much money at all.",
+         "start": 144.84,
+         "end": 154.36,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q25",
+       "numbers": [
+        25
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "They agree that the section on government policy should be",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "removed."
+        },
+        {
+         "key": "B",
+         "text": "shortened."
+        },
+        {
+         "key": "C",
+         "text": "moved to the beginning."
+        }
+       ],
+       "why": "Maya muốn bỏ hẳn, Daniel muốn giữ; cuối cùng cả hai thống nhất rút gọn còn một slide.",
+       "evidence": [
+        {
+         "sentenceIndex": 18,
+         "text": "Daniel: All right, how about cutting it down to one slide?",
+         "start": 169.15,
+         "end": 172.7,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q26",
+       "numbers": [
+        26
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What do they decide about the visual material?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "to show a short video"
+        },
+        {
+         "key": "B",
+         "text": "to use photographs they took themselves"
+        },
+        {
+         "key": "C",
+         "text": "to use graphs from a published report"
+        }
+       ],
+       "why": "Video quá dài, biểu đồ trong báo cáo có bản quyền và khó đọc; họ chọn dùng ảnh tự chụp ở siêu thị.",
+       "evidence": [
+        {
+         "sentenceIndex": 22,
+         "text": "Daniel: So shall we just use the photos we took at the supermarket last week?",
+         "start": 190.9,
+         "end": 195.47,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t1-p3-g3",
+     "instruction": "What do Maya and Daniel say about each idea? Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 27–30.",
+     "title": "Ideas for reducing packaging",
+     "questions": [
+      {
+       "id": "mh-t1-q27",
+       "numbers": [
+        27
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "refill stations in shops",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It has already been tried successfully."
+        },
+        {
+         "key": "B",
+         "text": "It would be too expensive."
+        },
+        {
+         "key": "C",
+         "text": "Customers might not accept it."
+        },
+        {
+         "key": "D",
+         "text": "More research is needed."
+        },
+        {
+         "key": "E",
+         "text": "It could be introduced quickly."
+        },
+        {
+         "key": "F",
+         "text": "It would mainly benefit large companies."
+        }
+       ],
+       "why": "Không tốn kém, nhưng khách hàng có thể không chịu mang hộp đựng của mình đi → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 25,
+         "text": "Maya: They're not expensive to set up. But I'm just not convinced that shoppers would be willing to carry their own jars around.",
+         "start": 249.04,
+         "end": 255.42,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q28",
+       "numbers": [
+        28
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "edible packaging",
+       "key": "D",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It has already been tried successfully."
+        },
+        {
+         "key": "B",
+         "text": "It would be too expensive."
+        },
+        {
+         "key": "C",
+         "text": "Customers might not accept it."
+        },
+        {
+         "key": "D",
+         "text": "More research is needed."
+        },
+        {
+         "key": "E",
+         "text": "It could be introduced quickly."
+        },
+        {
+         "key": "F",
+         "text": "It would mainly benefit large companies."
+        }
+       ],
+       "why": "Ý tưởng thú vị nhưng chưa ai biết nó an toàn và bền đến đâu; cần nghiên cứu thêm → D.",
+       "evidence": [
+        {
+         "sentenceIndex": 27,
+         "text": "Maya: It's a fascinating idea. But nobody seems to know yet how safe it is, or how long it lasts on the shelf. A lot more studies need to be done.",
+         "start": 264.17,
+         "end": 273.53,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q29",
+       "numbers": [
+        29
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "a deposit return scheme for bottles",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It has already been tried successfully."
+        },
+        {
+         "key": "B",
+         "text": "It would be too expensive."
+        },
+        {
+         "key": "C",
+         "text": "Customers might not accept it."
+        },
+        {
+         "key": "D",
+         "text": "More research is needed."
+        },
+        {
+         "key": "E",
+         "text": "It could be introduced quickly."
+        },
+        {
+         "key": "F",
+         "text": "It would mainly benefit large companies."
+        }
+       ],
+       "why": "Đã áp dụng thành công ở nhiều nước, tỉ lệ trả chai rất cao → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 29,
+         "text": "Maya: Well, that's been tried successfully in lots of countries already. In some places, over ninety per cent of bottles come back.",
+         "start": 282.59,
+         "end": 289.57,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q30",
+       "numbers": [
+        30
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "banning plastic multipacks",
+       "key": "E",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It has already been tried successfully."
+        },
+        {
+         "key": "B",
+         "text": "It would be too expensive."
+        },
+        {
+         "key": "C",
+         "text": "Customers might not accept it."
+        },
+        {
+         "key": "D",
+         "text": "More research is needed."
+        },
+        {
+         "key": "E",
+         "text": "It could be introduced quickly."
+        },
+        {
+         "key": "F",
+         "text": "It would mainly benefit large companies."
+        }
+       ],
+       "why": "Chỉ cần thay đổi luật, các nhà sản xuất đã có giải pháp thay thế, nên làm được nhanh → E.",
+       "evidence": [
+        {
+         "sentenceIndex": 31,
+         "text": "Maya: That's the easiest one, I think. It only needs a change in the law, and manufacturers already have alternatives, so it could happen almost immediately.",
+         "start": 296.03,
+         "end": 305.14,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "title": "The history of street lighting",
+   "audio": "audio/mh-t1-p4.mp3",
+   "transcript": [
+    {
+     "text": "Good afternoon. Today, I'm going to talk about something most of us never think about: the lights in our streets.",
+     "start": 57.66,
+     "end": 65.84,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "For most of human history, towns were completely dark at night. In medieval Europe, anyone who went out after sunset was expected to carry a lantern. A person walking without one was often suspected of being a thief.",
+     "start": 66.61,
+     "end": 83.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Later, some cities tried to improve things by making householders responsible. In London and Paris, for example, people were ordered to put a candle or lamp in their windows on dark winter evenings.",
+     "start": 83.81,
+     "end": 98.02,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "As you can imagine, many simply ignored the rule.",
+     "start": 98.79,
+     "end": 102.33,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The first real street lamps, in the seventeen hundreds, burned oil. Vegetable oil and even fish oil were used, but the most common fuel was oil from whales, which burned with less smoke.",
+     "start": 103.1,
+     "end": 117.63,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "These lamps were a great improvement, but they had one serious problem. The light they gave was weak. A single lamp only lit up a few metres of pavement.",
+     "start": 118.4,
+     "end": 129.53,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Everything changed at the beginning of the eighteen hundreds with the arrival of gas. Gas was produced in large works on the edge of the city and carried through pipes buried under the streets.",
+     "start": 130.3,
+     "end": 143.69,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Each lamp still had to be lit by hand, of course. That was the job of the lamplighter. Instead of climbing a ladder, he carried a long pole, which he used to turn on the gas and light it.",
+     "start": 144.46,
+     "end": 157.9,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Gas lighting had a big effect on social life. Streets felt much safer, and shops began to stay open later. For the first time, large numbers of people went shopping in the evening, and city centres became busy after dark.",
+     "start": 158.67,
+     "end": 175.33,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Then came electricity. The earliest electric street lights were called arc lamps. They worked, but they were far too bright for ordinary streets, and people complained that they hurt their eyes.",
+     "start": 176.1,
+     "end": 190.55,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It wasn't until the light bulb became cheap and reliable that electric lights took over completely.",
+     "start": 191.32,
+     "end": 197.75,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Today, many cities are replacing older lamps with LED lights. They use much less energy and last for years.",
+     "start": 198.52,
+     "end": 207.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "However, some scientists are worried about the effect of this kind of light on insects, which are attracted to it in huge numbers. Fewer insects means less food for birds and bats.",
+     "start": 208.01,
+     "end": 220.62,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Partly for this reason, and partly to save money, some towns have started switching their street lights off after midnight. Surveys suggest that crime has not increased as a result.",
+     "start": 221.39,
+     "end": 233.65,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In the next lecture, we'll look at how light pollution affects our view of the night sky.",
+     "start": 234.42,
+     "end": 240.4,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t1-p4-g1",
+     "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+     "title": "The history of street lighting",
+     "questions": [
+      {
+       "id": "mh-t1-q31",
+       "numbers": [
+        31
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Before street lights: in medieval towns, people out at night had to carry a {{31}}.",
+       "key": [
+        "lantern"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Thời trung cổ, ai ra đường ban đêm phải tự mang lantern.",
+       "evidence": [
+        {
+         "sentenceIndex": 1,
+         "text": "For most of human history, towns were completely dark at night. In medieval Europe, anyone who went out after sunset was expected to carry a lantern. A person walking without one was often suspected of being a thief.",
+         "start": 66.61,
+         "end": 83.04,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q32",
+       "numbers": [
+        32
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Some cities ordered householders to put a light in their {{32}}.",
+       "key": [
+        "windows"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Một số thành phố yêu cầu chủ nhà đặt đèn ở windows (không phải trước cửa – doors là bẫy).",
+       "evidence": [
+        {
+         "sentenceIndex": 2,
+         "text": "Later, some cities tried to improve things by making householders responsible. In London and Paris, for example, people were ordered to put a candle or lamp in their windows on dark winter evenings.",
+         "start": 83.81,
+         "end": 98.02,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q33",
+       "numbers": [
+        33
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "18th-century oil lamps often burned oil from {{33}}.",
+       "key": [
+        "whales"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Dầu thực vật và dầu cá được nhắc tới, nhưng loại phổ biến nhất là dầu cá voi (whales).",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "The first real street lamps, in the seventeen hundreds, burned oil. Vegetable oil and even fish oil were used, but the most common fuel was oil from whales, which burned with less smoke.",
+         "start": 103.1,
+         "end": 117.63,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q34",
+       "numbers": [
+        34
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "The main problem with oil lamps was that the light was {{34}}.",
+       "key": [
+        "weak"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Vấn đề chính: ánh sáng weak, chỉ chiếu được vài mét.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "These lamps were a great improvement, but they had one serious problem. The light they gave was weak. A single lamp only lit up a few metres of pavement.",
+         "start": 118.4,
+         "end": 129.53,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q35",
+       "numbers": [
+        35
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Gas was carried to lamps through {{35}} under the streets.",
+       "key": [
+        "pipes"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Khí đốt được sản xuất ở nhà máy rồi dẫn qua pipes dưới lòng đường.",
+       "evidence": [
+        {
+         "sentenceIndex": 6,
+         "text": "Everything changed at the beginning of the eighteen hundreds with the arrival of gas. Gas was produced in large works on the edge of the city and carried through pipes buried under the streets.",
+         "start": 130.3,
+         "end": 143.69,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q36",
+       "numbers": [
+        36
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Lamplighters used a long {{36}} to light each lamp.",
+       "key": [
+        "pole"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Người thắp đèn dùng một cây pole dài, không cần thang.",
+       "evidence": [
+        {
+         "sentenceIndex": 7,
+         "text": "Each lamp still had to be lit by hand, of course. That was the job of the lamplighter. Instead of climbing a ladder, he carried a long pole, which he used to turn on the gas and light it.",
+         "start": 144.46,
+         "end": 157.9,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q37",
+       "numbers": [
+        37
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "With gas lighting, more people went {{37}} in the evening.",
+       "key": [
+        "shopping"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Đèn khí đốt khiến nhiều người đi shopping buổi tối; cửa hàng mở muộn hơn.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "Gas lighting had a big effect on social life. Streets felt much safer, and shops began to stay open later. For the first time, large numbers of people went shopping in the evening, and city centres became busy after dark.",
+         "start": 158.67,
+         "end": 175.33,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q38",
+       "numbers": [
+        38
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Early electric arc lamps were too {{38}} for most streets.",
+       "key": [
+        "bright"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Đèn hồ quang điện đời đầu quá bright, gây chói mắt.",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "Then came electricity. The earliest electric street lights were called arc lamps. They worked, but they were far too bright for ordinary streets, and people complained that they hurt their eyes.",
+         "start": 176.1,
+         "end": 190.55,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q39",
+       "numbers": [
+        39
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "LED lights save energy, but scientists are concerned about their effect on {{39}}.",
+       "key": [
+        "insects"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Đèn LED tiết kiệm năng lượng nhưng các nhà khoa học lo ngại tác động lên insects (côn trùng bị ánh sáng thu hút).",
+       "evidence": [
+        {
+         "sentenceIndex": 12,
+         "text": "However, some scientists are worried about the effect of this kind of light on insects, which are attracted to it in huge numbers. Fewer insects means less food for birds and bats.",
+         "start": 208.01,
+         "end": 220.62,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t1-q40",
+       "numbers": [
+        40
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Some towns now switch street lights off after {{40}}.",
+       "key": [
+        "midnight"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Một số thị trấn tắt đèn sau midnight để tiết kiệm và giảm ô nhiễm ánh sáng.",
+       "evidence": [
+        {
+         "sentenceIndex": 13,
+         "text": "Partly for this reason, and partly to save money, some towns have started switching their street lights off after midnight. Surveys suggest that crime has not increased as a result.",
+         "start": 221.39,
+         "end": 233.65,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scoring": {
+  "oneMarkPerNumber": true,
+  "caseSensitive": false,
+  "multiselect": "Câu chọn hai: mỗi lựa chọn đúng một điểm, không phân biệt thứ tự; chọn quá số lượng thì 0 điểm.",
+  "completion": "So khớp không phân biệt hoa thường, chuẩn hoá khoảng trắng; áp giới hạn số từ/số.",
+  "bandNote": "Điểm /40 dùng để tự luyện; không phải điểm IELTS chính thức."
+ },
+ "source": {
+  "answerKey": "đáp án của đề do Ms Hiền biên soạn",
+  "authoring": "Đề, bài nghe và đáp án do Ms Hiền biên soạn theo dạng bài IELTS/Cambridge; không sao chép đề Cambridge.",
+  "audio": "Giọng đọc tổng hợp (Piper, giọng Anh-Anh). Mốc thời gian lấy trực tiếp khi dựng audio.",
+  "answerCrosschecks": [],
+  "corrections": [],
+  "reviewDate": "2026-12-03",
+  "limitations": [
+   "Giọng đọc là giọng máy; tốc độ và ngữ điệu có thể khác bài thi thật."
+  ]
+ }
+}

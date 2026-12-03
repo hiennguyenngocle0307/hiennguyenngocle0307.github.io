@@ -1,0 +1,2099 @@
+{
+ "id": "mh-t4-listening",
+ "book": "mh",
+ "test": 4,
+ "series": "MS HIỀN · ĐỀ LUYỆN",
+ "title": "Ms Hiền · Listening Practice Test 4",
+ "original": true,
+ "totalMarks": 40,
+ "parts": [
+  {
+   "part": 1,
+   "title": "Room to rent",
+   "audio": "audio/mh-t4-p1.mp3",
+   "transcript": [
+    {
+     "text": "Paul: Good afternoon, City Lets. Paul speaking.",
+     "start": 45.46,
+     "end": 49.45,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sara: Hi. I'm calling about the room in a shared flat on Victoria Street. I saw it on your website.",
+     "start": 50.02,
+     "end": 56.29,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Paul: Ah yes. It's still available.",
+     "start": 56.86,
+     "end": 60.07,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sara: Great. Could you tell me exactly where it is? Is it near the station?",
+     "start": 60.64,
+     "end": 65.28,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Paul: Not really, the station's about twenty minutes' walk. But it's very close to the hospital, just across the road, in fact.",
+     "start": 65.85,
+     "end": 74.86,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sara: OK. And the website said the rent is four hundred and fifty pounds a month.",
+     "start": 75.43,
+     "end": 80.27,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Paul: I'm afraid that's slightly out of date. The landlord has just put it up to four hundred and seventy-five.",
+     "start": 80.84,
+     "end": 88.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sara: Oh, I see. Does that include bills?",
+     "start": 89.04,
+     "end": 91.67,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Paul: Some of them. Electricity is paid separately and shared between the tenants, but the water and the internet are included in the rent.",
+     "start": 92.24,
+     "end": 101.21,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sara: That's good. What's the room itself like?",
+     "start": 101.78,
+     "end": 104.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Paul: It's a good size, with a double bed and a wardrobe. It doesn't have its own bathroom, but it does have a small balcony looking over the park.",
+     "start": 104.81,
+     "end": 114.72,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sara: Lovely. And who else lives there?",
+     "start": 115.29,
+     "end": 117.54,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Paul: Until last month there were two students, but they've moved out. The two people living there now are both nurses, so they work shifts.",
+     "start": 118.11,
+     "end": 127.46,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sara: That sounds fine. I'm quite quiet myself.",
+     "start": 128.03,
+     "end": 130.93,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sara: Are there any rules I should know about?",
+     "start": 170.05,
+     "end": 172.07,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Paul: The usual ones. Smoking is allowed out on the balcony, but not inside.",
+     "start": 172.64,
+     "end": 178.38,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sara: I don't smoke anyway.",
+     "start": 178.95,
+     "end": 180.11,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Paul: And the main thing is that the landlord doesn't allow pets of any kind.",
+     "start": 180.68,
+     "end": 185.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sara: That's not a problem. How long would I have to stay?",
+     "start": 185.61,
+     "end": 188.72,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Paul: Most of our contracts are for twelve months, but for this room the minimum is six months.",
+     "start": 189.29,
+     "end": 195.14,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sara: That suits me well. Could I come and see it?",
+     "start": 195.71,
+     "end": 198.3,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Paul: Of course. I'm busy all day on Wednesday. How about Thursday? At about six?",
+     "start": 198.87,
+     "end": 206.41,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sara: Thursday's fine.",
+     "start": 206.98,
+     "end": 208.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Paul: The entrance to the building is a bit hard to find, so let's meet outside the bakery on the corner, and I'll take you in.",
+     "start": 208.61,
+     "end": 216.63,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sara: OK. Do I need to bring anything?",
+     "start": 217.2,
+     "end": 219.42,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Paul: You don't need a reference letter at this stage. But if you decide to take the room, we'll need to see proof of income, so a recent payslip or a letter from your employer would be good.",
+     "start": 219.99,
+     "end": 232.08,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sara: No problem. See you on Thursday, then.",
+     "start": 232.65,
+     "end": 235.19,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t4-p1-g1",
+     "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "title": "Room in shared flat – Victoria Street",
+     "questions": [
+      {
+       "id": "mh-t4-q1",
+       "numbers": [
+        1
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Location: Victoria Street, near the {{1}}",
+       "key": [
+        "hospital"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Sara hỏi có gần nhà ga không; anh Paul nói không, căn hộ ở gần hospital.",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "Paul: Not really, the station's about twenty minutes' walk. But it's very close to the hospital, just across the road, in fact.",
+         "start": 65.85,
+         "end": 74.86,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q2",
+       "numbers": [
+        2
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Rent: £{{2}} per month",
+       "key": [
+        "475",
+        "£475"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Quảng cáo ghi £450 nhưng giá đã tăng lên £475 (four hundred and seventy-five).",
+       "evidence": [
+        {
+         "sentenceIndex": 6,
+         "text": "Paul: I'm afraid that's slightly out of date. The landlord has just put it up to four hundred and seventy-five.",
+         "start": 80.84,
+         "end": 88.47,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q3",
+       "numbers": [
+        3
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Included in rent: water and {{3}}",
+       "key": [
+        "internet"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Tiền điện trả riêng; giá thuê đã gồm nước và internet.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "Paul: Some of them. Electricity is paid separately and shared between the tenants, but the water and the internet are included in the rent.",
+         "start": 92.24,
+         "end": 101.21,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q4",
+       "numbers": [
+        4
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Special feature of the room: its own {{4}}",
+       "key": [
+        "balcony"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Phòng không có phòng tắm riêng nhưng có balcony nhìn ra công viên.",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "Paul: It's a good size, with a double bed and a wardrobe. It doesn't have its own bathroom, but it does have a small balcony looking over the park.",
+         "start": 104.81,
+         "end": 114.72,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q5",
+       "numbers": [
+        5
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Other tenants: two {{5}}",
+       "key": [
+        "nurses"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Hai sinh viên cũ đã chuyển đi; người ở hiện tại là hai nurses làm ở bệnh viện.",
+       "evidence": [
+        {
+         "sentenceIndex": 12,
+         "text": "Paul: Until last month there were two students, but they've moved out. The two people living there now are both nurses, so they work shifts.",
+         "start": 118.11,
+         "end": 127.46,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t4-p1-g2",
+     "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t4-q6",
+       "numbers": [
+        6
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Not allowed in the flat: {{6}}",
+       "key": [
+        "pets"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Hút thuốc được phép ở ngoài ban công; điều cấm là nuôi pets.",
+       "evidence": [
+        {
+         "sentenceIndex": 17,
+         "text": "Paul: And the main thing is that the landlord doesn't allow pets of any kind.",
+         "start": 180.68,
+         "end": 185.04,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q7",
+       "numbers": [
+        7
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Minimum stay: {{7}} months",
+       "key": [
+        "6",
+        "six"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Hợp đồng thường là 12 tháng, nhưng phòng này tối thiểu 6 tháng.",
+       "evidence": [
+        {
+         "sentenceIndex": 19,
+         "text": "Paul: Most of our contracts are for twelve months, but for this room the minimum is six months.",
+         "start": 189.29,
+         "end": 195.14,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q8",
+       "numbers": [
+        8
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Viewing day: {{8}}",
+       "key": [
+        "Thursday"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Thứ Tư anh Paul bận; hẹn xem phòng vào Thursday.",
+       "evidence": [
+        {
+         "sentenceIndex": 21,
+         "text": "Paul: Of course. I'm busy all day on Wednesday. How about Thursday? At about six?",
+         "start": 198.87,
+         "end": 206.41,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q9",
+       "numbers": [
+        9
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Meet the agent outside the {{9}}",
+       "key": [
+        "bakery"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Cửa toà nhà khó tìm nên hẹn gặp trước bakery ở góc phố.",
+       "evidence": [
+        {
+         "sentenceIndex": 23,
+         "text": "Paul: The entrance to the building is a bit hard to find, so let's meet outside the bakery on the corner, and I'll take you in.",
+         "start": 208.61,
+         "end": 216.63,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q10",
+       "numbers": [
+        10
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Bring: proof of {{10}}",
+       "key": [
+        "income"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Không cần thư giới thiệu; cần mang giấy tờ chứng minh thu nhập (proof of income).",
+       "evidence": [
+        {
+         "sentenceIndex": 25,
+         "text": "Paul: You don't need a reference letter at this stage. But if you decide to take the room, we'll need to see proof of income, so a recent payslip or a letter from your employer would be good.",
+         "start": 219.99,
+         "end": 232.08,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Food festival volunteers",
+   "audio": "audio/mh-t4-p2.mp3",
+   "transcript": [
+    {
+     "text": "Hello everyone, and thank you so much for volunteering at this year's Greendale Food Festival. I'm Kate, the organiser.",
+     "start": 43.1,
+     "end": 50.86,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Some of you have helped before, so you'll know that we're back in Castle Field again, and adult tickets are still five pounds.",
+     "start": 51.63,
+     "end": 59.13,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But there's one big change. For the first time, the festival will run for three days, from Friday to Sunday, so we need more of you than ever.",
+     "start": 59.9,
+     "end": 68.46,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Let me start with the entrance. Tickets will be scanned by the security company, so you won't need to deal with those, and there are signs everywhere showing people where to park.",
+     "start": 69.23,
+     "end": 79.26,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Your main job at the entrance will be giving every visitor a copy of the festival map, and pointing them in the right direction.",
+     "start": 80.03,
+     "end": 87.67,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "You may wonder which visitors will need the most help. Last year, we expected it would be parents with small children.",
+     "start": 88.44,
+     "end": 95.53,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In fact, the majority of questions at our information tent came from people with food allergies, asking what was in the dishes. So please know where to find the ingredient lists.",
+     "start": 96.3,
+     "end": 107.22,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Now, your belongings. Please don't leave bags in the information tent. It's open on all sides, and things have gone missing in the past.",
+     "start": 107.99,
+     "end": 116.88,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The school next to the field has given us a room that can be locked, so please leave everything there. It's much closer than the car park, too.",
+     "start": 117.65,
+     "end": 126.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Of course, we're hoping for sunshine. But if there's heavy rain, the festival won't close early. Instead, the cooking demonstrations will move into the sports hall at the school.",
+     "start": 126.81,
+     "end": 137.46,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And finally, a thank-you. In previous years, we gave volunteers a free ticket for the following year. We've changed that.",
+     "start": 138.23,
+     "end": 145.86,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "This year, you'll get a voucher worth ten pounds every day you work, which you can spend at any of the food stalls. You'll also get a festival T-shirt, but I'm afraid we'll need those back at the end.",
+     "start": 146.63,
+     "end": 159.06,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Now, what's new this year? Well, there'll be live music on the main stage as usual, and the recycling point by the gate will be there again.",
+     "start": 198.69,
+     "end": 207.82,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But we're very excited to be holding our first cooking competition for children, on the Saturday afternoon.",
+     "start": 208.59,
+     "end": 214.66,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And because so many people asked for it, there'll be a whole area of stalls selling only vegan food. We'd planned a stall selling cookbooks as well, but sadly that's been cancelled.",
+     "start": 215.43,
+     "end": 226.52,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Finally, a few words about free samples, because stallholders often ask volunteers about the rules.",
+     "start": 227.29,
+     "end": 233.28,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Visitors are welcome to walk around with their samples. They don't have to eat them at the stall, and children are allowed to try them too. There's no limit on how many people can take.",
+     "start": 234.05,
+     "end": 244.67,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "However, all samples must be served on small wooden sticks, not plastic ones, and every plate must have a label listing the ingredients.",
+     "start": 245.44,
+     "end": 254.8,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Right, let's go and find your team leaders.",
+     "start": 255.57,
+     "end": 258.45,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t4-p2-g1",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "Greendale Food Festival",
+     "questions": [
+      {
+       "id": "mh-t4-q11",
+       "numbers": [
+        11
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What is different about the festival this year?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It lasts for three days."
+        },
+        {
+         "key": "B",
+         "text": "Entry is free."
+        },
+        {
+         "key": "C",
+         "text": "It is held in the town centre."
+        }
+       ],
+       "why": "Địa điểm và giá vé giữ nguyên; điểm mới là lần đầu tiên kéo dài từ thứ Sáu đến Chủ nhật → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 2,
+         "text": "But there's one big change. For the first time, the festival will run for three days, from Friday to Sunday, so we need more of you than ever.",
+         "start": 59.9,
+         "end": 68.46,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q12",
+       "numbers": [
+        12
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Volunteers at the entrance will mainly",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "check tickets."
+        },
+        {
+         "key": "B",
+         "text": "give out maps."
+        },
+        {
+         "key": "C",
+         "text": "answer questions about parking."
+        }
+       ],
+       "why": "Vé do công ty an ninh quét, biển chỉ dẫn đỗ xe đã có; nhiệm vụ chính là phát bản đồ → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "Your main job at the entrance will be giving every visitor a copy of the festival map, and pointing them in the right direction.",
+         "start": 80.03,
+         "end": 87.67,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q13",
+       "numbers": [
+        13
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Which visitors needed most help last year?",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "families with young children"
+        },
+        {
+         "key": "B",
+         "text": "elderly visitors"
+        },
+        {
+         "key": "C",
+         "text": "people with food allergies"
+        }
+       ],
+       "why": "Phần lớn câu hỏi ở lều thông tin năm ngoái là về thành phần món ăn của người bị dị ứng → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 6,
+         "text": "In fact, the majority of questions at our information tent came from people with food allergies, asking what was in the dishes. So please know where to find the ingredient lists.",
+         "start": 96.3,
+         "end": 107.22,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q14",
+       "numbers": [
+        14
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Where should volunteers leave their belongings?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "in the information tent"
+        },
+        {
+         "key": "B",
+         "text": "in a locked room in the school"
+        },
+        {
+         "key": "C",
+         "text": "in their cars"
+        }
+       ],
+       "why": "Lều thông tin không an toàn, xe ô tô thì xa; hãy để đồ trong phòng khoá ở trường học → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "The school next to the field has given us a room that can be locked, so please leave everything there. It's much closer than the car park, too.",
+         "start": 117.65,
+         "end": 126.04,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q15",
+       "numbers": [
+        15
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What will happen if there is heavy rain?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "The cooking demonstrations will move indoors."
+        },
+        {
+         "key": "B",
+         "text": "The festival will close early."
+        },
+        {
+         "key": "C",
+         "text": "Some food stalls will be cancelled."
+        }
+       ],
+       "why": "Lễ hội không đóng cửa sớm; các buổi trình diễn nấu ăn sẽ chuyển vào nhà thi đấu → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "Of course, we're hoping for sunshine. But if there's heavy rain, the festival won't close early. Instead, the cooking demonstrations will move into the sports hall at the school.",
+         "start": 126.81,
+         "end": 137.46,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q16",
+       "numbers": [
+        16
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "As a thank-you, volunteers will receive",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "vouchers to spend on food."
+        },
+        {
+         "key": "B",
+         "text": "a free ticket for next year."
+        },
+        {
+         "key": "C",
+         "text": "a festival T-shirt to keep."
+        }
+       ],
+       "why": "Vé miễn phí năm sau là cách làm cũ; áo phông phải trả lại. Năm nay mỗi ngày nhận phiếu £10 mua đồ ăn → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 11,
+         "text": "This year, you'll get a voucher worth ten pounds every day you work, which you can spend at any of the food stalls. You'll also get a festival T-shirt, but I'm afraid we'll need those back at the end.",
+         "start": 146.63,
+         "end": 159.06,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t4-p2-g2",
+     "instruction": "Choose TWO letters, A–E.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t4-q17",
+       "numbers": [
+        17,
+        18
+       ],
+       "marks": 2,
+       "type": "multiselect",
+       "text": "Which TWO things are new at the festival this year?",
+       "key": [
+        "A",
+        "D"
+       ],
+       "choose": 2,
+       "choices": [
+        {
+         "key": "A",
+         "text": "a cooking competition for children"
+        },
+        {
+         "key": "B",
+         "text": "a recycling point"
+        },
+        {
+         "key": "C",
+         "text": "live music"
+        },
+        {
+         "key": "D",
+         "text": "a vegan food area"
+        },
+        {
+         "key": "E",
+         "text": "a stall selling cookbooks"
+        }
+       ],
+       "why": "Mới năm nay: cuộc thi nấu ăn cho trẻ em (A) và khu đồ ăn thuần chay (D). Nhạc sống và điểm tái chế đã có từ trước; quầy sách nấu ăn bị huỷ.",
+       "evidence": [
+        {
+         "sentenceIndex": 13,
+         "text": "But we're very excited to be holding our first cooking competition for children, on the Saturday afternoon.",
+         "start": 208.59,
+         "end": 214.66,
+         "timestampStatus": "exact-from-synthesis"
+        },
+        {
+         "sentenceIndex": 14,
+         "text": "And because so many people asked for it, there'll be a whole area of stalls selling only vegan food. We'd planned a stall selling cookbooks as well, but sadly that's been cancelled.",
+         "start": 215.43,
+         "end": 226.52,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q19",
+       "numbers": [
+        19,
+        20
+       ],
+       "marks": 2,
+       "type": "multiselect",
+       "text": "Which TWO rules apply to free food samples?",
+       "key": [
+        "D",
+        "E"
+       ],
+       "choose": 2,
+       "choices": [
+        {
+         "key": "A",
+         "text": "They must be eaten at the stall."
+        },
+        {
+         "key": "B",
+         "text": "They must not be given to children under twelve."
+        },
+        {
+         "key": "C",
+         "text": "Each person may only have one."
+        },
+        {
+         "key": "D",
+         "text": "They must be served on wooden sticks."
+        },
+        {
+         "key": "E",
+         "text": "They must be labelled with their ingredients."
+        }
+       ],
+       "why": "Mẫu thử phải dùng que gỗ (D) và có nhãn thành phần (E). Khách được mang đi, trẻ em được thử, không giới hạn một mẫu/người.",
+       "evidence": [
+        {
+         "sentenceIndex": 17,
+         "text": "However, all samples must be served on small wooden sticks, not plastic ones, and every plate must have a label listing the ingredients.",
+         "start": 245.44,
+         "end": 254.8,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Noise pollution project",
+   "audio": "audio/mh-t4-p3.mp3",
+   "transcript": [
+    {
+     "text": "Sophie: Hi Ravi. Shall we plan the final report for our noise project?",
+     "start": 44.87,
+     "end": 49.01,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ravi: Yes, good idea. I was just thinking about how we got started on it.",
+     "start": 49.58,
+     "end": 55.09,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sophie: Our tutor wanted us to look at air quality, didn't she?",
+     "start": 55.66,
+     "end": 58.94,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ravi: She did. And I know there's already been some research on noise in this city. But for me, it was personal. My room is right next to the ring road, and I hardly sleep some nights.",
+     "start": 59.51,
+     "end": 72.95,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sophie: I remember. Well, it's certainly given us plenty to write about. How should we describe our measurements?",
+     "start": 73.52,
+     "end": 79.7,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ravi: We should explain that we'd planned to use the sound meters from the department, but they'd all been booked by other groups.",
+     "start": 80.27,
+     "end": 87.81,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sophie: And the council only had data for the main roads. So in the end we used that free app on our phones, after checking it against a proper meter.",
+     "start": 88.38,
+     "end": 96.98,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ravi: Right. What about the interviews? You did most of those.",
+     "start": 97.55,
+     "end": 102.54,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sophie: People were really happy to talk, actually, and the recordings were fine. But I noticed that most of them described the noise as much worse than our measurements showed.",
+     "start": 103.11,
+     "end": 112.58,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ravi: That's interesting in itself. We should mention it.",
+     "start": 113.15,
+     "end": 117.11,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sophie: And what about the council's noise map? Should we include it?",
+     "start": 117.68,
+     "end": 121.12,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ravi: It's very clear, and it does show night-time levels.",
+     "start": 121.69,
+     "end": 125.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sophie: But it was made in twenty fifteen, before the new road was built, so a lot of it isn't accurate any more.",
+     "start": 126.04,
+     "end": 131.62,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ravi: Exactly. We'll say that.",
+     "start": 132.19,
+     "end": 135.05,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sophie: What do you think our most useful finding is?",
+     "start": 135.62,
+     "end": 138.28,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ravi: The trees made a small difference, but not as much as we'd hoped. For me, the key point is that the poorer parts of the city have far fewer quiet spaces than the richer areas.",
+     "start": 138.85,
+     "end": 151.41,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sophie: I agree. That's what people will remember.",
+     "start": 151.98,
+     "end": 154.64,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ravi: So what's next? Should we send it to the council?",
+     "start": 155.21,
+     "end": 158.69,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sophie: Maybe later. I think we should start by presenting it at the residents' association meeting next month. They asked if we would.",
+     "start": 159.26,
+     "end": 167.14,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ravi: Good idea. We don't have time to study another district anyway.",
+     "start": 167.71,
+     "end": 173.07,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ravi: Now, the section on different sources of noise. Road traffic first.",
+     "start": 213.44,
+     "end": 219.31,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sophie: You'd expect that to be the biggest complaint. But since the city started using electric buses, traffic noise on the main routes has actually gone down quite a bit.",
+     "start": 219.88,
+     "end": 229.79,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ravi: Yes, that was a nice surprise. Building work next.",
+     "start": 230.36,
+     "end": 235.29,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sophie: People really hate that. But most of it is early in the morning. If building firms started at eight instead of seven, a lot of the disturbance would disappear.",
+     "start": 235.86,
+     "end": 245.52,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ravi: True. And aircraft?",
+     "start": 246.09,
+     "end": 248.31,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sophie: People think there are more flights than before, but the number hasn't changed. The problem was that each plane passes over so quickly that our app couldn't record the noise properly.",
+     "start": 248.88,
+     "end": 259.76,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ravi: Yes, the readings were all over the place. And finally, bars and restaurants.",
+     "start": 260.33,
+     "end": 267.05,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sophie: That's mainly a problem late at night, when people are leaving and going home. During the day, nobody really notices it.",
+     "start": 267.62,
+     "end": 275.16,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ravi: OK. I think we've got a plan.",
+     "start": 275.73,
+     "end": 278.72,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t4-p3-g1",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t4-q21",
+       "numbers": [
+        21
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Why did Sophie and Ravi choose noise pollution as their topic?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It affects where one of them lives."
+        },
+        {
+         "key": "B",
+         "text": "Their tutor suggested it."
+        },
+        {
+         "key": "C",
+         "text": "Little research had been done on it in their city."
+        }
+       ],
+       "why": "Giảng viên có gợi ý chủ đề khác, nghiên cứu về tiếng ồn cũng có rồi; lý do thật là phòng của Ravi cạnh đường vành đai, đêm nào cũng ồn → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "Ravi: She did. And I know there's already been some research on noise in this city. But for me, it was personal. My room is right next to the ring road, and I hardly sleep some nights.",
+         "start": 59.51,
+         "end": 72.95,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q22",
+       "numbers": [
+        22
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "How did they measure noise levels?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "with equipment borrowed from their department"
+        },
+        {
+         "key": "B",
+         "text": "with an app on their phones"
+        },
+        {
+         "key": "C",
+         "text": "using data from the city council"
+        }
+       ],
+       "why": "Máy đo của khoa đã được đặt hết, dữ liệu hội đồng chỉ có cho đường lớn; họ dùng ứng dụng điện thoại → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 6,
+         "text": "Sophie: And the council only had data for the main roads. So in the end we used that free app on our phones, after checking it against a proper meter.",
+         "start": 88.38,
+         "end": 96.98,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q23",
+       "numbers": [
+        23
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What problem did Sophie notice in the interviews?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It was hard to find people willing to take part."
+        },
+        {
+         "key": "B",
+         "text": "People exaggerated how much noise bothered them."
+        },
+        {
+         "key": "C",
+         "text": "Street noise made the recordings difficult to hear."
+        }
+       ],
+       "why": "Người dân sẵn lòng tham gia và ghi âm vẫn rõ; nhưng họ nói quá mức tiếng ồn so với số đo → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "Sophie: People were really happy to talk, actually, and the recordings were fine. But I noticed that most of them described the noise as much worse than our measurements showed.",
+         "start": 103.11,
+         "end": 112.58,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q24",
+       "numbers": [
+        24
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What do they agree about the council's noise map?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It is out of date."
+        },
+        {
+         "key": "B",
+         "text": "It is difficult to understand."
+        },
+        {
+         "key": "C",
+         "text": "It does not include night-time noise."
+        }
+       ],
+       "why": "Bản đồ dễ đọc và có cả ban đêm, nhưng được làm từ 2015, trước khi có đường mới → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 12,
+         "text": "Sophie: But it was made in twenty fifteen, before the new road was built, so a lot of it isn't accurate any more.",
+         "start": 126.04,
+         "end": 131.62,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q25",
+       "numbers": [
+        25
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Ravi thinks their most useful finding is that",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "trees reduce noise more than expected."
+        },
+        {
+         "key": "B",
+         "text": "poorer areas have fewer quiet places."
+        },
+        {
+         "key": "C",
+         "text": "most complaints come from students."
+        }
+       ],
+       "why": "Ravi cho rằng phát hiện quan trọng nhất: khu nghèo có ít nơi yên tĩnh hơn → B. Cây xanh chỉ giảm ồn chút ít.",
+       "evidence": [
+        {
+         "sentenceIndex": 15,
+         "text": "Ravi: The trees made a small difference, but not as much as we'd hoped. For me, the key point is that the poorer parts of the city have far fewer quiet spaces than the richer areas.",
+         "start": 138.85,
+         "end": 151.41,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q26",
+       "numbers": [
+        26
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What will they do next?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "present their findings to a residents' group"
+        },
+        {
+         "key": "B",
+         "text": "send their report to the council"
+        },
+        {
+         "key": "C",
+         "text": "extend the study to another district"
+        }
+       ],
+       "why": "Họ sẽ trình bày kết quả tại buổi họp của hội cư dân → A; việc gửi hội đồng để sau, mở rộng thêm quận thì không đủ thời gian.",
+       "evidence": [
+        {
+         "sentenceIndex": 18,
+         "text": "Sophie: Maybe later. I think we should start by presenting it at the residents' association meeting next month. They asked if we would.",
+         "start": 159.26,
+         "end": 167.14,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t4-p3-g2",
+     "instruction": "What did the students find about each source of noise? Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 27–30.",
+     "title": "Sources of noise",
+     "questions": [
+      {
+       "id": "mh-t4-q27",
+       "numbers": [
+        27
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "road traffic",
+       "key": "F",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It increased during the study period."
+        },
+        {
+         "key": "B",
+         "text": "It was the most common complaint."
+        },
+        {
+         "key": "C",
+         "text": "It mainly affected people at night."
+        },
+        {
+         "key": "D",
+         "text": "It was hard to measure accurately."
+        },
+        {
+         "key": "E",
+         "text": "It could be reduced by changing working hours."
+        },
+        {
+         "key": "F",
+         "text": "It has been reduced by new technology."
+        }
+       ],
+       "why": "Ai cũng nghĩ giao thông là phàn nàn nhiều nhất, nhưng xe buýt điện mới đã làm giảm tiếng ồn → F.",
+       "evidence": [
+        {
+         "sentenceIndex": 21,
+         "text": "Sophie: You'd expect that to be the biggest complaint. But since the city started using electric buses, traffic noise on the main routes has actually gone down quite a bit.",
+         "start": 219.88,
+         "end": 229.79,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q28",
+       "numbers": [
+        28
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "building work",
+       "key": "E",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It increased during the study period."
+        },
+        {
+         "key": "B",
+         "text": "It was the most common complaint."
+        },
+        {
+         "key": "C",
+         "text": "It mainly affected people at night."
+        },
+        {
+         "key": "D",
+         "text": "It was hard to measure accurately."
+        },
+        {
+         "key": "E",
+         "text": "It could be reduced by changing working hours."
+        },
+        {
+         "key": "F",
+         "text": "It has been reduced by new technology."
+        }
+       ],
+       "why": "Nếu công trình bắt đầu lúc 8 giờ thay vì 7 giờ thì phần lớn phiền toái sẽ hết → E.",
+       "evidence": [
+        {
+         "sentenceIndex": 23,
+         "text": "Sophie: People really hate that. But most of it is early in the morning. If building firms started at eight instead of seven, a lot of the disturbance would disappear.",
+         "start": 235.86,
+         "end": 245.52,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q29",
+       "numbers": [
+        29
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "aircraft",
+       "key": "D",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It increased during the study period."
+        },
+        {
+         "key": "B",
+         "text": "It was the most common complaint."
+        },
+        {
+         "key": "C",
+         "text": "It mainly affected people at night."
+        },
+        {
+         "key": "D",
+         "text": "It was hard to measure accurately."
+        },
+        {
+         "key": "E",
+         "text": "It could be reduced by changing working hours."
+        },
+        {
+         "key": "F",
+         "text": "It has been reduced by new technology."
+        }
+       ],
+       "why": "Máy bay bay qua quá nhanh, ứng dụng không ghi lại chính xác được → D. Số chuyến bay không tăng (bẫy A).",
+       "evidence": [
+        {
+         "sentenceIndex": 25,
+         "text": "Sophie: People think there are more flights than before, but the number hasn't changed. The problem was that each plane passes over so quickly that our app couldn't record the noise properly.",
+         "start": 248.88,
+         "end": 259.76,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q30",
+       "numbers": [
+        30
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "bars and restaurants",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It increased during the study period."
+        },
+        {
+         "key": "B",
+         "text": "It was the most common complaint."
+        },
+        {
+         "key": "C",
+         "text": "It mainly affected people at night."
+        },
+        {
+         "key": "D",
+         "text": "It was hard to measure accurately."
+        },
+        {
+         "key": "E",
+         "text": "It could be reduced by changing working hours."
+        },
+        {
+         "key": "F",
+         "text": "It has been reduced by new technology."
+        }
+       ],
+       "why": "Tiếng ồn từ quán bar chủ yếu ảnh hưởng ban đêm, khi khách ra về → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 27,
+         "text": "Sophie: That's mainly a problem late at night, when people are leaving and going home. During the day, nobody really notices it.",
+         "start": 267.62,
+         "end": 275.16,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "title": "Ice houses",
+   "audio": "audio/mh-t4-p4.mp3",
+   "transcript": [
+    {
+     "text": "Good morning. Today, we're going to look at how people kept food and drink cold in the days before the refrigerator, and in particular at a type of building called the ice house.",
+     "start": 57.62,
+     "end": 66.6,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "An ice house was a store for ice. Most were built partly underground, because the temperature below the surface stays low and steady all year round.",
+     "start": 67.37,
+     "end": 76.09,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "They were often shaped like an egg, with a narrow entrance facing north, away from the sun.",
+     "start": 76.86,
+     "end": 81.16,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In the middle of winter, workers cut ice from frozen ponds. Rivers were less useful, because the moving water rarely froze thickly enough.",
+     "start": 81.93,
+     "end": 90.29,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The blocks were carried to the ice house and packed in tightly. Between the layers, workers put straw, which kept the warm air out and stopped the ice from melting. Some ice houses could keep ice for two years.",
+     "start": 91.06,
+     "end": 103.51,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Of course, some ice always melted, so there was a drain at the bottom to carry away the water. Without it, the rest of the ice would have melted much faster.",
+     "start": 104.28,
+     "end": 112.91,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In Britain, the first ice houses appeared in the seventeenth century, and for a long time they were a luxury. Most belonged to wealthy landowners with large country houses.",
+     "start": 113.68,
+     "end": 122.69,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "What did they use the ice for? Mainly for pleasure. Ice was used to cool wine and to make ice cream and other desserts for dinner parties.",
+     "start": 123.46,
+     "end": 131.98,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But it also had medical uses. Doctors used it to reduce swelling, and to treat fevers.",
+     "start": 132.75,
+     "end": 138.73,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In the nineteenth century, demand for ice grew enormously, especially from fishmongers and restaurants. British winters weren't cold enough to supply it all, so ice began to be imported.",
+     "start": 139.5,
+     "end": 150.1,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The first shipments came all the way from America. But before long, most of the ice came from Norway, which was much closer, and had plenty of frozen lakes.",
+     "start": 150.87,
+     "end": 159.61,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ships brought the ice to ports, and in London, huge ice wells were dug next to the canals, so the ice could be delivered by boat.",
+     "start": 160.38,
+     "end": 166.71,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The end came towards the close of the century, when it became possible to make ice using machines. This was cheaper and more reliable than shipping it across the sea, and later the home refrigerator made ice houses completely unnecessary.",
+     "start": 167.48,
+     "end": 179.83,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Many old ice houses have survived, though. Some have been restored as tourist attractions. But many others now provide a home for bats, which like their cool, dark, quiet conditions.",
+     "start": 180.6,
+     "end": 191.21,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Next week, we'll look at the early history of the refrigerator itself.",
+     "start": 191.98,
+     "end": 195.56,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t4-p4-g1",
+     "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+     "title": "Ice houses: keeping things cold before refrigerators",
+     "questions": [
+      {
+       "id": "mh-t4-q31",
+       "numbers": [
+        31
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Ice houses were usually built partly {{31}}.",
+       "key": [
+        "underground"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Nhà chứa băng thường được xây một phần dưới lòng đất (underground).",
+       "evidence": [
+        {
+         "sentenceIndex": 1,
+         "text": "An ice house was a store for ice. Most were built partly underground, because the temperature below the surface stays low and steady all year round.",
+         "start": 67.37,
+         "end": 76.09,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q32",
+       "numbers": [
+        32
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "In winter, ice was collected from {{32}}.",
+       "key": [
+        "ponds"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Băng được lấy từ các ponds đóng băng; sông chảy nên ít khi đóng băng đủ dày.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "In the middle of winter, workers cut ice from frozen ponds. Rivers were less useful, because the moving water rarely froze thickly enough.",
+         "start": 81.93,
+         "end": 90.29,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q33",
+       "numbers": [
+        33
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Layers of {{33}} were used to stop the ice melting.",
+       "key": [
+        "straw"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Các lớp straw (rơm) giữ cho băng không tan.",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "The blocks were carried to the ice house and packed in tightly. Between the layers, workers put straw, which kept the warm air out and stopped the ice from melting. Some ice houses could keep ice for two years.",
+         "start": 91.06,
+         "end": 103.51,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q34",
+       "numbers": [
+        34
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "A drain at the bottom removed {{34}}.",
+       "key": [
+        "water"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Ống thoát ở đáy để dẫn nước băng tan (water) ra ngoài.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "Of course, some ice always melted, so there was a drain at the bottom to carry away the water. Without it, the rest of the ice would have melted much faster.",
+         "start": 104.28,
+         "end": 112.91,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q35",
+       "numbers": [
+        35
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Most early ice houses belonged to wealthy {{35}}.",
+       "key": [
+        "landowners"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Phần lớn thuộc về các địa chủ giàu có (landowners).",
+       "evidence": [
+        {
+         "sentenceIndex": 6,
+         "text": "In Britain, the first ice houses appeared in the seventeenth century, and for a long time they were a luxury. Most belonged to wealthy landowners with large country houses.",
+         "start": 113.68,
+         "end": 122.69,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q36",
+       "numbers": [
+        36
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Ice was used in desserts and to treat {{36}}.",
+       "key": [
+        "fevers"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Băng dùng làm món tráng miệng và để hạ sốt (fevers).",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "But it also had medical uses. Doctors used it to reduce swelling, and to treat fevers.",
+         "start": 132.75,
+         "end": 138.73,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q37",
+       "numbers": [
+        37
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "In the 19th century, large amounts of ice were imported from {{37}}.",
+       "key": [
+        "Norway"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Ban đầu băng nhập từ Mỹ, nhưng về sau phần lớn đến từ Norway vì gần hơn.",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "The first shipments came all the way from America. But before long, most of the ice came from Norway, which was much closer, and had plenty of frozen lakes.",
+         "start": 150.87,
+         "end": 159.61,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q38",
+       "numbers": [
+        38
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Large commercial ice wells were built next to {{38}}.",
+       "key": [
+        "canals"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Các giếng băng thương mại xây cạnh canals để thuyền chở băng tới.",
+       "evidence": [
+        {
+         "sentenceIndex": 11,
+         "text": "Ships brought the ice to ports, and in London, huge ice wells were dug next to the canals, so the ice could be delivered by boat.",
+         "start": 160.38,
+         "end": 166.71,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q39",
+       "numbers": [
+        39
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Ice houses declined when ice could be made by {{39}}.",
+       "key": [
+        "machines"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Nhà chứa băng mất dần khi băng được sản xuất bằng machines.",
+       "evidence": [
+        {
+         "sentenceIndex": 12,
+         "text": "The end came towards the close of the century, when it became possible to make ice using machines. This was cheaper and more reliable than shipping it across the sea, and later the home refrigerator made ice houses completely unnecessary.",
+         "start": 167.48,
+         "end": 179.83,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t4-q40",
+       "numbers": [
+        40
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Today, many old ice houses are used by {{40}}.",
+       "key": [
+        "bats"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Ngày nay nhiều nhà chứa băng cũ là nơi trú của bats.",
+       "evidence": [
+        {
+         "sentenceIndex": 13,
+         "text": "Many old ice houses have survived, though. Some have been restored as tourist attractions. But many others now provide a home for bats, which like their cool, dark, quiet conditions.",
+         "start": 180.6,
+         "end": 191.21,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scoring": {
+  "oneMarkPerNumber": true,
+  "caseSensitive": false,
+  "multiselect": "Câu chọn hai: mỗi lựa chọn đúng một điểm, không phân biệt thứ tự; chọn quá số lượng thì 0 điểm.",
+  "completion": "So khớp không phân biệt hoa thường, chuẩn hoá khoảng trắng; áp giới hạn số từ/số.",
+  "bandNote": "Điểm /40 dùng để tự luyện; không phải điểm IELTS chính thức."
+ },
+ "source": {
+  "answerKey": "đáp án của đề do Ms Hiền biên soạn",
+  "authoring": "Đề, bài nghe và đáp án do Ms Hiền biên soạn theo dạng bài IELTS/Cambridge; không sao chép đề Cambridge.",
+  "audio": "Giọng đọc tổng hợp (Piper, giọng Anh-Anh). Mốc thời gian lấy trực tiếp khi dựng audio.",
+  "answerCrosschecks": [],
+  "corrections": [],
+  "reviewDate": "2026-12-03",
+  "limitations": [
+   "Giọng đọc là giọng máy; tốc độ và ngữ điệu có thể khác bài thi thật."
+  ]
+ }
+}

@@ -1,0 +1,2186 @@
+{
+ "id": "mh-t3-listening",
+ "book": "mh",
+ "test": 3,
+ "series": "MS HIỀN · ĐỀ LUYỆN",
+ "title": "Ms Hiền · Listening Practice Test 3",
+ "original": true,
+ "totalMarks": 40,
+ "parts": [
+  {
+   "part": 1,
+   "title": "Lost property report",
+   "audio": "audio/mh-t3-p1.mp3",
+   "transcript": [
+    {
+     "text": "Claire: Northline Trains, lost property. Claire speaking. How can I help?",
+     "start": 44.76,
+     "end": 49.48,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Okafor: Good morning. I'm afraid I left a bag on one of your trains, and I'm hoping someone has handed it in.",
+     "start": 50.05,
+     "end": 57.69,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Claire: I'll take some details and check for you. What kind of bag is it?",
+     "start": 58.26,
+     "end": 62.26,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Okafor: It's a brown leather bag, quite small, with a shoulder strap. I had a canvas one with me as well, but luckily I remembered that one.",
+     "start": 62.83,
+     "end": 72.12,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Claire: Right. And when were you travelling?",
+     "start": 72.69,
+     "end": 74.94,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Okafor: It was on Thursday. Today's the fifth, so that would have been Thursday the third.",
+     "start": 75.51,
+     "end": 81.45,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Claire: Of October. And where did the train leave from?",
+     "start": 82.02,
+     "end": 85.03,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Okafor: From Bramley. That's B, R, A, M, L, E, Y. I was going to Leeford.",
+     "start": 85.6,
+     "end": 92.57,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Claire: Thank you. Do you remember which coach you were in?",
+     "start": 93.14,
+     "end": 96.13,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Okafor: My ticket said coach B, but there was a school group in there and it was really noisy, so I moved to coach D. I think I left the bag on the rack above my seat.",
+     "start": 96.7,
+     "end": 107.97,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Claire: OK. That's useful, because the cleaners check each coach separately.",
+     "start": 108.54,
+     "end": 112.99,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Claire: Could you tell me what was in the bag? It helps us to identify it.",
+     "start": 152.0,
+     "end": 155.97,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Okafor: Of course. Fortunately, I had my laptop with me in my rucksack. But there was a folder with some documents for work. Those are the most important thing.",
+     "start": 156.54,
+     "end": 167.75,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Claire: Anything else?",
+     "start": 168.32,
+     "end": 169.16,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Okafor: A book. It was a present for my birthday. It's about photography, with a black and white cover.",
+     "start": 169.73,
+     "end": 177.19,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Claire: OK.",
+     "start": 177.76,
+     "end": 178.37,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Okafor: And a pair of glasses in a blue case. They're my reading glasses. My sunglasses were in my jacket pocket, thank goodness.",
+     "start": 178.94,
+     "end": 189.38,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Claire: Right. Can I take your name?",
+     "start": 189.95,
+     "end": 191.93,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Okafor: Daniel Okafor. That's O, K, A, F, O, R.",
+     "start": 192.5,
+     "end": 197.37,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Claire: Thank you, Mr Okafor. If we find it, how would you like us to contact you? Is a phone call OK?",
+     "start": 197.94,
+     "end": 204.37,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Okafor: I'm in meetings most of the day this week, so I probably wouldn't answer. Could you contact me by email instead?",
+     "start": 204.94,
+     "end": 213.09,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Claire: Of course. I'll take your address in a moment. And if the bag is found, you'll be able to collect it from our office at Leeford Station.",
+     "start": 213.66,
+     "end": 221.95,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Okafor: Is that the office next to the ticket office?",
+     "start": 222.52,
+     "end": 225.33,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Claire: It used to be. We've moved, and we're now next to the bookshop on platform one.",
+     "start": 225.9,
+     "end": 230.57,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mr Okafor: That's great. Thanks for your help.",
+     "start": 231.14,
+     "end": 234.11,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t3-p1-g1",
+     "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "title": "Northline Trains – Lost property report",
+     "questions": [
+      {
+       "id": "mh-t3-q1",
+       "numbers": [
+        1
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Item: brown {{1}} bag",
+       "key": [
+        "leather"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Anh có hai túi; túi vải canvas vẫn còn, túi bị mất là túi leather màu nâu.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "Mr Okafor: It's a brown leather bag, quite small, with a shoulder strap. I had a canvas one with me as well, but luckily I remembered that one.",
+         "start": 62.83,
+         "end": 72.12,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q2",
+       "numbers": [
+        2
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Date of journey: {{2}} October",
+       "key": [
+        "3",
+        "3rd",
+        "third"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Hôm nay ngày 5; chuyến tàu là ngày 3 (Thursday the third).",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "Mr Okafor: It was on Thursday. Today's the fifth, so that would have been Thursday the third.",
+         "start": 75.51,
+         "end": 81.45,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q3",
+       "numbers": [
+        3
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Train departed from: {{3}}",
+       "key": [
+        "Bramley"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Tên ga đánh vần B-R-A-M-L-E-Y. Ga Leeford là ga đến, không phải ga đi.",
+       "evidence": [
+        {
+         "sentenceIndex": 7,
+         "text": "Mr Okafor: From Bramley. That's B, R, A, M, L, E, Y. I was going to Leeford.",
+         "start": 85.6,
+         "end": 92.57,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q4",
+       "numbers": [
+        4
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Seat was in coach: {{4}}",
+       "key": [
+        "D"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Vé ghi toa B nhưng toa B quá ồn nên anh chuyển sang toa D.",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "Mr Okafor: My ticket said coach B, but there was a school group in there and it was really noisy, so I moved to coach D. I think I left the bag on the rack above my seat.",
+         "start": 96.7,
+         "end": 107.97,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t3-p1-g2",
+     "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t3-q5",
+       "numbers": [
+        5
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Contents: a {{5}} containing work documents",
+       "key": [
+        "folder"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Laptop anh mang theo người; trong túi có một folder đựng tài liệu.",
+       "evidence": [
+        {
+         "sentenceIndex": 12,
+         "text": "Mr Okafor: Of course. Fortunately, I had my laptop with me in my rucksack. But there was a folder with some documents for work. Those are the most important thing.",
+         "start": 156.54,
+         "end": 167.75,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q6",
+       "numbers": [
+        6
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "a book about {{6}}",
+       "key": [
+        "photography"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Cuốn sách là về photography (quà sinh nhật), không phải sách du lịch.",
+       "evidence": [
+        {
+         "sentenceIndex": 14,
+         "text": "Mr Okafor: A book. It was a present for my birthday. It's about photography, with a black and white cover.",
+         "start": 169.73,
+         "end": 177.19,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q7",
+       "numbers": [
+        7
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "a pair of {{7}}",
+       "key": [
+        "glasses"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Kính râm (sunglasses) ở trong túi áo; trong túi xách là đôi glasses để đọc.",
+       "evidence": [
+        {
+         "sentenceIndex": 16,
+         "text": "Mr Okafor: And a pair of glasses in a blue case. They're my reading glasses. My sunglasses were in my jacket pocket, thank goodness.",
+         "start": 178.94,
+         "end": 189.38,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q8",
+       "numbers": [
+        8
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Name: Daniel {{8}}",
+       "key": [
+        "Okafor"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Họ đánh vần O-K-A-F-O-R.",
+       "evidence": [
+        {
+         "sentenceIndex": 18,
+         "text": "Mr Okafor: Daniel Okafor. That's O, K, A, F, O, R.",
+         "start": 192.5,
+         "end": 197.37,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q9",
+       "numbers": [
+        9
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Preferred contact method: {{9}}",
+       "key": [
+        "email"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Anh họp cả ngày nên không nghe điện thoại; muốn liên lạc qua email.",
+       "evidence": [
+        {
+         "sentenceIndex": 20,
+         "text": "Mr Okafor: I'm in meetings most of the day this week, so I probably wouldn't answer. Could you contact me by email instead?",
+         "start": 204.94,
+         "end": 213.09,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q10",
+       "numbers": [
+        10
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Collection: office next to the {{10}} at Leeford Station",
+       "key": [
+        "bookshop"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Văn phòng nhận đồ không còn ở cạnh quầy vé nữa mà chuyển sang cạnh bookshop.",
+       "evidence": [
+        {
+         "sentenceIndex": 23,
+         "text": "Claire: It used to be. We've moved, and we're now next to the bookshop on platform one.",
+         "start": 225.9,
+         "end": 230.57,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Elm Park redevelopment",
+   "audio": "audio/mh-t3-p2.mp3",
+   "transcript": [
+    {
+     "text": "Good evening, and thank you all for coming. I'm Martin Hughes from the city council's parks department, and I'm here to explain our plans for Elm Park.",
+     "start": 42.53,
+     "end": 50.73,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "As many of you know, the park hasn't had much attention for a long time. A few of the old trees have become diseased, and we've had complaints about broken benches.",
+     "start": 51.5,
+     "end": 60.55,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But what has made it possible to start now is that we've been given a large grant from a national fund for improving green spaces.",
+     "start": 61.32,
+     "end": 66.94,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Last year, we asked residents what they wanted. We were fairly sure most people would ask for more places to sit. In fact, the thing that came up most often was better lighting, especially along the paths in winter. Toilets were also mentioned, but less often.",
+     "start": 67.71,
+     "end": 82.01,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Now, you'll want to know how the work will affect you. Our original plan was to close the whole park for three months.",
+     "start": 82.78,
+     "end": 88.99,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We've listened to your concerns, though, and now we'll do the work one section at a time. That means most of the park will stay open throughout.",
+     "start": 89.76,
+     "end": 97.06,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "One thing I'm particularly pleased about is the new café. It will be run by a local charity that trains young people for jobs in catering.",
+     "start": 97.83,
+     "end": 105.51,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It won't open in the evenings, I'm afraid, at least not at first. And no, it won't sell vegetables from the community garden. The garden is far too small for that.",
+     "start": 106.28,
+     "end": 116.06,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Let me now tell you where the main new features will go.",
+     "start": 155.64,
+     "end": 158.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The children's playground was originally going to be next to the lake. But parents felt that wasn't safe for young children, so instead it will be beside the tennis courts.",
+     "start": 159.24,
+     "end": 167.53,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The outdoor gym, with exercise machines for adults, will be up on the hill, so people can enjoy the view while they work out.",
+     "start": 168.3,
+     "end": 174.6,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Behind the café, there's an empty area of grass that isn't used for much at the moment. We're going to turn that into a wildflower meadow, which will be great for bees and butterflies.",
+     "start": 175.37,
+     "end": 184.34,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "For families, there'll be a new picnic area right next to the lake, with tables and plenty of shade from the trees.",
+     "start": 185.11,
+     "end": 190.56,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Cyclists will be pleased to hear that we're putting in a bike repair station, with free tools and a pump. That'll be near the main gate, where the cycle path comes into the park. It's not far from the car park either, but on the other side.",
+     "start": 191.33,
+     "end": 203.62,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And finally, students from the art college are making a large sculpture for the park. It won't be near the bandstand, as some people have suggested. It'll go in the old walled garden, where it'll be protected from the wind.",
+     "start": 204.39,
+     "end": 215.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I'll now be happy to take any questions.",
+     "start": 216.01,
+     "end": 218.54,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t3-p2-g1",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "Elm Park redevelopment",
+     "questions": [
+      {
+       "id": "mh-t3-q11",
+       "numbers": [
+        11
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Why is the park being redeveloped now?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "The council has received money from a national fund."
+        },
+        {
+         "key": "B",
+         "text": "Residents complained that it was unsafe."
+        },
+        {
+         "key": "C",
+         "text": "Many of the trees in the park were diseased."
+        }
+       ],
+       "why": "Có vài cây bị bệnh và có phàn nàn, nhưng lý do làm ngay bây giờ là hội đồng nhận được tiền từ quỹ quốc gia → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 2,
+         "text": "But what has made it possible to start now is that we've been given a large grant from a national fund for improving green spaces.",
+         "start": 61.32,
+         "end": 66.94,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q12",
+       "numbers": [
+        12
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "In the survey, what did residents ask for most?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "more seating"
+        },
+        {
+         "key": "B",
+         "text": "better lighting"
+        },
+        {
+         "key": "C",
+         "text": "public toilets"
+        }
+       ],
+       "why": "Hội đồng tưởng dân muốn thêm ghế ngồi; thực tế yêu cầu nhiều nhất là chiếu sáng tốt hơn → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "Last year, we asked residents what they wanted. We were fairly sure most people would ask for more places to sit. In fact, the thing that came up most often was better lighting, especially along the paths in winter. Toilets were also mentioned, but less often.",
+         "start": 67.71,
+         "end": 82.01,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q13",
+       "numbers": [
+        13
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "While the work is being done, the park will",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "be completely closed for three months."
+        },
+        {
+         "key": "B",
+         "text": "stay partly open."
+        },
+        {
+         "key": "C",
+         "text": "only be open at weekends."
+        }
+       ],
+       "why": "Ban đầu định đóng cửa ba tháng, nhưng nay làm từng khu một, nên công viên vẫn mở một phần → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "We've listened to your concerns, though, and now we'll do the work one section at a time. That means most of the park will stay open throughout.",
+         "start": 89.76,
+         "end": 97.06,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q14",
+       "numbers": [
+        14
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "The speaker says the new café will",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "be run by a local charity."
+        },
+        {
+         "key": "B",
+         "text": "sell food grown in the park."
+        },
+        {
+         "key": "C",
+         "text": "open in the evenings."
+        }
+       ],
+       "why": "Quán cà phê do một tổ chức từ thiện địa phương điều hành → A. Không mở buổi tối, và vườn rau quá nhỏ để cung cấp thực phẩm.",
+       "evidence": [
+        {
+         "sentenceIndex": 6,
+         "text": "One thing I'm particularly pleased about is the new café. It will be run by a local charity that trains young people for jobs in catering.",
+         "start": 97.83,
+         "end": 105.51,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t3-p2-g2",
+     "instruction": "Where will each of the following features be? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 15–20.",
+     "title": "Location of new features",
+     "questions": [
+      {
+       "id": "mh-t3-q15",
+       "numbers": [
+        15
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "children's playground",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "next to the lake"
+        },
+        {
+         "key": "B",
+         "text": "near the main gate"
+        },
+        {
+         "key": "C",
+         "text": "beside the tennis courts"
+        },
+        {
+         "key": "D",
+         "text": "in the old walled garden"
+        },
+        {
+         "key": "E",
+         "text": "behind the café"
+        },
+        {
+         "key": "F",
+         "text": "on the hill"
+        },
+        {
+         "key": "G",
+         "text": "near the car park"
+        },
+        {
+         "key": "H",
+         "text": "opposite the bandstand"
+        }
+       ],
+       "why": "Sân chơi từng định đặt gần hồ nhưng bị cho là không an toàn; sẽ đặt cạnh sân tennis → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "The children's playground was originally going to be next to the lake. But parents felt that wasn't safe for young children, so instead it will be beside the tennis courts.",
+         "start": 159.24,
+         "end": 167.53,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q16",
+       "numbers": [
+        16
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "outdoor gym",
+       "key": "F",
+       "choices": [
+        {
+         "key": "A",
+         "text": "next to the lake"
+        },
+        {
+         "key": "B",
+         "text": "near the main gate"
+        },
+        {
+         "key": "C",
+         "text": "beside the tennis courts"
+        },
+        {
+         "key": "D",
+         "text": "in the old walled garden"
+        },
+        {
+         "key": "E",
+         "text": "behind the café"
+        },
+        {
+         "key": "F",
+         "text": "on the hill"
+        },
+        {
+         "key": "G",
+         "text": "near the car park"
+        },
+        {
+         "key": "H",
+         "text": "opposite the bandstand"
+        }
+       ],
+       "why": "Phòng tập ngoài trời đặt trên đồi, nơi có view đẹp → F.",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "The outdoor gym, with exercise machines for adults, will be up on the hill, so people can enjoy the view while they work out.",
+         "start": 168.3,
+         "end": 174.6,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q17",
+       "numbers": [
+        17
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "wildflower meadow",
+       "key": "E",
+       "choices": [
+        {
+         "key": "A",
+         "text": "next to the lake"
+        },
+        {
+         "key": "B",
+         "text": "near the main gate"
+        },
+        {
+         "key": "C",
+         "text": "beside the tennis courts"
+        },
+        {
+         "key": "D",
+         "text": "in the old walled garden"
+        },
+        {
+         "key": "E",
+         "text": "behind the café"
+        },
+        {
+         "key": "F",
+         "text": "on the hill"
+        },
+        {
+         "key": "G",
+         "text": "near the car park"
+        },
+        {
+         "key": "H",
+         "text": "opposite the bandstand"
+        }
+       ],
+       "why": "Đồng hoa dại ở khu đất trống phía sau quán cà phê → E.",
+       "evidence": [
+        {
+         "sentenceIndex": 11,
+         "text": "Behind the café, there's an empty area of grass that isn't used for much at the moment. We're going to turn that into a wildflower meadow, which will be great for bees and butterflies.",
+         "start": 175.37,
+         "end": 184.34,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q18",
+       "numbers": [
+        18
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "picnic area",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "next to the lake"
+        },
+        {
+         "key": "B",
+         "text": "near the main gate"
+        },
+        {
+         "key": "C",
+         "text": "beside the tennis courts"
+        },
+        {
+         "key": "D",
+         "text": "in the old walled garden"
+        },
+        {
+         "key": "E",
+         "text": "behind the café"
+        },
+        {
+         "key": "F",
+         "text": "on the hill"
+        },
+        {
+         "key": "G",
+         "text": "near the car park"
+        },
+        {
+         "key": "H",
+         "text": "opposite the bandstand"
+        }
+       ],
+       "why": "Khu picnic đặt cạnh hồ, có bàn và bóng cây → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 12,
+         "text": "For families, there'll be a new picnic area right next to the lake, with tables and plenty of shade from the trees.",
+         "start": 185.11,
+         "end": 190.56,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q19",
+       "numbers": [
+        19
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "bike repair station",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "next to the lake"
+        },
+        {
+         "key": "B",
+         "text": "near the main gate"
+        },
+        {
+         "key": "C",
+         "text": "beside the tennis courts"
+        },
+        {
+         "key": "D",
+         "text": "in the old walled garden"
+        },
+        {
+         "key": "E",
+         "text": "behind the café"
+        },
+        {
+         "key": "F",
+         "text": "on the hill"
+        },
+        {
+         "key": "G",
+         "text": "near the car park"
+        },
+        {
+         "key": "H",
+         "text": "opposite the bandstand"
+        }
+       ],
+       "why": "Trạm sửa xe đạp đặt gần cổng chính, nơi đường xe đạp đi vào → B. Bãi đỗ xe là bẫy.",
+       "evidence": [
+        {
+         "sentenceIndex": 13,
+         "text": "Cyclists will be pleased to hear that we're putting in a bike repair station, with free tools and a pump. That'll be near the main gate, where the cycle path comes into the park. It's not far from the car park either, but on the other side.",
+         "start": 191.33,
+         "end": 203.62,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q20",
+       "numbers": [
+        20
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "sculpture",
+       "key": "D",
+       "choices": [
+        {
+         "key": "A",
+         "text": "next to the lake"
+        },
+        {
+         "key": "B",
+         "text": "near the main gate"
+        },
+        {
+         "key": "C",
+         "text": "beside the tennis courts"
+        },
+        {
+         "key": "D",
+         "text": "in the old walled garden"
+        },
+        {
+         "key": "E",
+         "text": "behind the café"
+        },
+        {
+         "key": "F",
+         "text": "on the hill"
+        },
+        {
+         "key": "G",
+         "text": "near the car park"
+        },
+        {
+         "key": "H",
+         "text": "opposite the bandstand"
+        }
+       ],
+       "why": "Tượng điêu khắc của học sinh đặt trong khu vườn có tường bao cũ → D. Nhà hát ngoài trời (bandstand) là bẫy.",
+       "evidence": [
+        {
+         "sentenceIndex": 14,
+         "text": "And finally, students from the art college are making a large sculpture for the park. It won't be near the bandstand, as some people have suggested. It'll go in the old walled garden, where it'll be protected from the wind.",
+         "start": 204.39,
+         "end": 215.24,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Sleep and memory experiment",
+   "audio": "audio/mh-t3-p3.mp3",
+   "transcript": [
+    {
+     "text": "Emma: Hi Josh. Shall we go through the results of our sleep experiment?",
+     "start": 46.15,
+     "end": 50.19,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Josh: Sure. I've put all the data into one file now.",
+     "start": 50.76,
+     "end": 54.91,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Emma: Great. First, I need to describe the participants in the report. Remind me who we ended up with.",
+     "start": 55.48,
+     "end": 61.91,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Josh: Well, we'd hoped to include some older adults from that community group, but in the end only two of them came. And the sports students were all busy training.",
+     "start": 62.48,
+     "end": 73.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Emma: So it was mostly first-years from the halls of residence, wasn't it?",
+     "start": 74.04,
+     "end": 77.93,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Josh: That's right, about thirty of them.",
+     "start": 78.5,
+     "end": 81.01,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Emma: And we need to explain why we changed the design.",
+     "start": 81.58,
+     "end": 84.48,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Josh: Yes. Our original plan was to ask people to learn forty words. But when we tried it out on a few friends, they could hardly remember any of them, so we reduced it to twenty.",
+     "start": 85.05,
+     "end": 98.54,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Emma: Our tutor did say it was a bit ambitious. Anyway, I've had a look at the results, and something really surprised me.",
+     "start": 99.11,
+     "end": 106.13,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Josh: What was that?",
+     "start": 106.7,
+     "end": 107.92,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Emma: Well, the group who had a nap did remember more words, as we expected. But the group who just lay quietly with their eyes closed, without falling asleep, did almost as well.",
+     "start": 108.49,
+     "end": 118.69,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Josh: Interesting. So maybe it's the rest that matters, not the sleep itself.",
+     "start": 119.26,
+     "end": 124.8,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Emma: Possibly. And the coffee drinkers weren't any different from the others.",
+     "start": 125.37,
+     "end": 129.58,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Josh: We should also say something about the weaknesses of the study.",
+     "start": 130.15,
+     "end": 134.14,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Emma: The obvious one is that we only had thirty people.",
+     "start": 134.71,
+     "end": 137.39,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Josh: That's normal for a student project, though. For me, the biggest problem was the room. It was right next to the cafeteria, and it was so noisy that some people just couldn't fall asleep.",
+     "start": 137.96,
+     "end": 151.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Emma: You're right. We'll have to book somewhere quieter if we ever do it again.",
+     "start": 151.61,
+     "end": 155.53,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Josh: What else should we put in the report?",
+     "start": 156.1,
+     "end": 158.27,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Emma: I think we should compare our results with that published study from Canada.",
+     "start": 158.84,
+     "end": 162.97,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Josh: Definitely. And we should finish with some ideas for future research.",
+     "start": 163.54,
+     "end": 169.03,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Emma: What about a photo of the laboratory?",
+     "start": 169.6,
+     "end": 171.77,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Josh: I don't think that adds anything. And the raw data can go in an appendix rather than a table in the main text.",
+     "start": 172.34,
+     "end": 180.49,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Emma: Right, let's divide up the work. I could write the introduction.",
+     "start": 220.84,
+     "end": 224.85,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Josh: Actually, I've already made a start on it, so I'll carry on with that.",
+     "start": 225.42,
+     "end": 230.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Emma: Fine. Then I'll do the graphs. I'm quite quick with the statistics software.",
+     "start": 231.04,
+     "end": 236.01,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Josh: Thanks. We also need to check a few things with our tutor.",
+     "start": 236.58,
+     "end": 241.36,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Emma: Shall I email her?",
+     "start": 241.93,
+     "end": 243.17,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Josh: I think it'd be better if we both went to see her in her office hours on Thursday.",
+     "start": 243.74,
+     "end": 249.7,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Emma: OK, let's do that together.",
+     "start": 250.27,
+     "end": 252.4,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Josh: And then there are the slides for the presentation. I could do those.",
+     "start": 252.97,
+     "end": 257.95,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Emma: Are you sure?",
+     "start": 258.52,
+     "end": 259.23,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Josh: Well, to be honest, your slides always look much better than mine. Would you mind doing them?",
+     "start": 259.8,
+     "end": 266.14,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Emma: No problem. I'll do the slides, and you can practise the talk.",
+     "start": 266.71,
+     "end": 270.68,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Josh: Deal.",
+     "start": 271.25,
+     "end": 271.91,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t3-p3-g1",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t3-q21",
+       "numbers": [
+        21
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Most of the participants in the experiment were",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "first-year students."
+        },
+        {
+         "key": "B",
+         "text": "students on sports courses."
+        },
+        {
+         "key": "C",
+         "text": "older adults from a community group."
+        }
+       ],
+       "why": "Nhóm người lớn tuổi chỉ có hai người đến, sinh viên thể thao bận tập luyện; phần lớn là sinh viên năm nhất ở ký túc xá → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "Emma: So it was mostly first-years from the halls of residence, wasn't it?",
+         "start": 74.04,
+         "end": 77.93,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q22",
+       "numbers": [
+        22
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Why did they change their original plan?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "The laboratory was not available in the afternoons."
+        },
+        {
+         "key": "B",
+         "text": "Participants in the trial found the memory test too difficult."
+        },
+        {
+         "key": "C",
+         "text": "Their tutor thought the experiment would take too long."
+        }
+       ],
+       "why": "Trong buổi chạy thử, người tham gia nhớ được rất ít trong 40 từ, nên rút còn 20 → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 7,
+         "text": "Josh: Yes. Our original plan was to ask people to learn forty words. But when we tried it out on a few friends, they could hardly remember any of them, so we reduced it to twenty.",
+         "start": 85.05,
+         "end": 98.54,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q23",
+       "numbers": [
+        23
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What surprised Emma about the results?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "Napping had no effect on how many words people remembered."
+        },
+        {
+         "key": "B",
+         "text": "People who rested without sleeping did almost as well as those who slept."
+        },
+        {
+         "key": "C",
+         "text": "People who drank coffee remembered fewer words."
+        }
+       ],
+       "why": "Nhóm ngủ trưa có nhớ tốt hơn, nhưng điều bất ngờ là nhóm chỉ nằm nghỉ mà không ngủ cũng gần như ngang bằng → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "Emma: Well, the group who had a nap did remember more words, as we expected. But the group who just lay quietly with their eyes closed, without falling asleep, did almost as well.",
+         "start": 108.49,
+         "end": 118.69,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q24",
+       "numbers": [
+        24
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Josh thinks the main weakness of the study was",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "the small number of participants."
+        },
+        {
+         "key": "B",
+         "text": "the time of day of the test."
+        },
+        {
+         "key": "C",
+         "text": "the noise in the room."
+        }
+       ],
+       "why": "Mẫu nhỏ là bình thường với dự án sinh viên; điểm yếu chính là phòng cạnh căng tin rất ồn, nhiều người không ngủ được → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 15,
+         "text": "Josh: That's normal for a student project, though. For me, the biggest problem was the room. It was right next to the cafeteria, and it was so noisy that some people just couldn't fall asleep.",
+         "start": 137.96,
+         "end": 151.04,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q25",
+       "numbers": [
+        25,
+        26
+       ],
+       "marks": 2,
+       "type": "multiselect",
+       "text": "Which TWO things will they add to their report?",
+       "key": [
+        "C",
+        "E"
+       ],
+       "choose": 2,
+       "choices": [
+        {
+         "key": "A",
+         "text": "a photo of the laboratory"
+        },
+        {
+         "key": "B",
+         "text": "quotations from participants"
+        },
+        {
+         "key": "C",
+         "text": "a comparison with a published study"
+        },
+        {
+         "key": "D",
+         "text": "a table of the raw data"
+        },
+        {
+         "key": "E",
+         "text": "suggestions for future research"
+        }
+       ],
+       "why": "Họ sẽ thêm so sánh với một nghiên cứu đã công bố (C) và đề xuất cho nghiên cứu sau (E). Ảnh phòng thí nghiệm không cần, bảng dữ liệu thô đưa vào phụ lục, còn trích lời người tham gia thì không có.",
+       "evidence": [
+        {
+         "sentenceIndex": 18,
+         "text": "Emma: I think we should compare our results with that published study from Canada.",
+         "start": 158.84,
+         "end": 162.97,
+         "timestampStatus": "exact-from-synthesis"
+        },
+        {
+         "sentenceIndex": 19,
+         "text": "Josh: Definitely. And we should finish with some ideas for future research.",
+         "start": 163.54,
+         "end": 169.03,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t3-p3-g2",
+     "instruction": "Who will do each task? Write the correct letter, A, B or C, next to Questions 27–30.",
+     "title": "Tasks",
+     "questions": [
+      {
+       "id": "mh-t3-q27",
+       "numbers": [
+        27
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "write the introduction",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "Emma"
+        },
+        {
+         "key": "B",
+         "text": "Josh"
+        },
+        {
+         "key": "C",
+         "text": "Emma and Josh together"
+        }
+       ],
+       "why": "Emma đề nghị viết, nhưng Josh đã bắt đầu viết rồi nên Josh làm → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 23,
+         "text": "Josh: Actually, I've already made a start on it, so I'll carry on with that.",
+         "start": 225.42,
+         "end": 230.47,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q28",
+       "numbers": [
+        28
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "produce the graphs",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "Emma"
+        },
+        {
+         "key": "B",
+         "text": "Josh"
+        },
+        {
+         "key": "C",
+         "text": "Emma and Josh together"
+        }
+       ],
+       "why": "Emma giỏi phần mềm thống kê nên làm biểu đồ → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 24,
+         "text": "Emma: Fine. Then I'll do the graphs. I'm quite quick with the statistics software.",
+         "start": 231.04,
+         "end": 236.01,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q29",
+       "numbers": [
+        29
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "meet the tutor",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "Emma"
+        },
+        {
+         "key": "B",
+         "text": "Josh"
+        },
+        {
+         "key": "C",
+         "text": "Emma and Josh together"
+        }
+       ],
+       "why": "Họ quyết định cùng đi gặp giảng viên vào thứ Năm → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 27,
+         "text": "Josh: I think it'd be better if we both went to see her in her office hours on Thursday.",
+         "start": 243.74,
+         "end": 249.7,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q30",
+       "numbers": [
+        30
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "design the slides",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "Emma"
+        },
+        {
+         "key": "B",
+         "text": "Josh"
+        },
+        {
+         "key": "C",
+         "text": "Emma and Josh together"
+        }
+       ],
+       "why": "Josh định làm slide nhưng thừa nhận Emma thiết kế đẹp hơn, nên Emma làm → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 32,
+         "text": "Emma: No problem. I'll do the slides, and you can practise the talk.",
+         "start": 266.71,
+         "end": 270.68,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "title": "Bamboo as a building material",
+   "audio": "audio/mh-t3-p4.mp3",
+   "transcript": [
+    {
+     "text": "Good morning. In today's lecture, I want to look at a material that has been used for building for thousands of years, but which architects in the West are only now beginning to take seriously: bamboo.",
+     "start": 57.6,
+     "end": 71.21,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "First, a surprising fact. Although bamboo can grow as tall as a tree, it isn't a tree at all. It's actually a kind of grass.",
+     "start": 71.98,
+     "end": 82.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And like grass, it grows remarkably fast. Some species can grow almost a metre in a single day, and a stem can be harvested after only three to five years. Compare that with the fifty years or more needed for many hardwood trees.",
+     "start": 82.81,
+     "end": 100.57,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Bamboo is also very strong. When it's pulled, rather than pressed, its strength is comparable to that of steel, although of course it's much lighter.",
+     "start": 101.34,
+     "end": 111.66,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In many parts of Asia, bamboo has always been an everyday building material. Even today, if you visit Hong Kong, you'll see bamboo being used as scaffolding on skyscrapers fifty floors high.",
+     "start": 112.43,
+     "end": 126.45,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So why isn't it used more widely? There are several problems. The first is that bamboo contains a lot of sugar, which attracts insects.",
+     "start": 127.22,
+     "end": 137.56,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Untreated bamboo can be attacked by fungus, but the biggest threat comes from beetles, which can destroy a building in just a few years.",
+     "start": 138.33,
+     "end": 147.9,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The traditional solution was to soak the stems in water or smoke them over a fire. Today, most bamboo for building is soaked in a solution of borax, a natural mineral salt that is relatively safe for people.",
+     "start": 148.67,
+     "end": 163.84,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "A second problem is connecting the pieces together. Because the stems are hollow, nails and screws tend to split them, so builders have to use special joints, which take time and skill.",
+     "start": 164.61,
+     "end": 177.13,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "One answer is what we call engineered bamboo. The stems are cut into strips, glued and pressed together to make beams that can be used in exactly the same way as timber.",
+     "start": 177.9,
+     "end": 190.23,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "There are also clear environmental benefits. Bamboo forests take in large amounts of carbon from the atmosphere as they grow, and they can protect hillsides from soil loss.",
+     "start": 191.0,
+     "end": 203.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "However, there's still one major obstacle. In many countries, the official building codes simply don't include bamboo, so engineers are unwilling to use it in case something goes wrong.",
+     "start": 204.24,
+     "end": 218.1,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That's beginning to change, and next week we'll look at some recent projects that show what's possible.",
+     "start": 218.87,
+     "end": 225.32,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t3-p4-g1",
+     "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+     "title": "Bamboo as a building material",
+     "questions": [
+      {
+       "id": "mh-t3-q31",
+       "numbers": [
+        31
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Bamboo is not a tree but a type of {{31}}.",
+       "key": [
+        "grass"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Tre không phải cây gỗ mà là một loại grass.",
+       "evidence": [
+        {
+         "sentenceIndex": 1,
+         "text": "First, a surprising fact. Although bamboo can grow as tall as a tree, it isn't a tree at all. It's actually a kind of grass.",
+         "start": 71.98,
+         "end": 82.04,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q32",
+       "numbers": [
+        32
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Some species can grow almost a {{32}} in a single day.",
+       "key": [
+        "metre",
+        "meter"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Một số loài lớn gần một metre mỗi ngày.",
+       "evidence": [
+        {
+         "sentenceIndex": 2,
+         "text": "And like grass, it grows remarkably fast. Some species can grow almost a metre in a single day, and a stem can be harvested after only three to five years. Compare that with the fifty years or more needed for many hardwood trees.",
+         "start": 82.81,
+         "end": 100.57,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q33",
+       "numbers": [
+        33
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "When pulled, bamboo can be as strong as {{33}}.",
+       "key": [
+        "steel"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Khi bị kéo căng, tre chịu lực ngang steel.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "Bamboo is also very strong. When it's pulled, rather than pressed, its strength is comparable to that of steel, although of course it's much lighter.",
+         "start": 101.34,
+         "end": 111.66,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q34",
+       "numbers": [
+        34
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "In parts of Asia, bamboo is still used for {{34}} on tall buildings.",
+       "key": [
+        "scaffolding"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Ở châu Á, tre vẫn dùng làm giàn giáo (scaffolding) cho nhà cao tầng.",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "In many parts of Asia, bamboo has always been an everyday building material. Even today, if you visit Hong Kong, you'll see bamboo being used as scaffolding on skyscrapers fifty floors high.",
+         "start": 112.43,
+         "end": 126.45,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q35",
+       "numbers": [
+        35
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Untreated bamboo is often damaged by {{35}}.",
+       "key": [
+        "beetles"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Tre chưa xử lý dễ bị bọ cánh cứng (beetles) phá; nấm mốc cũng có nhưng nguyên nhân chính là beetles.",
+       "evidence": [
+        {
+         "sentenceIndex": 6,
+         "text": "Untreated bamboo can be attacked by fungus, but the biggest threat comes from beetles, which can destroy a building in just a few years.",
+         "start": 138.33,
+         "end": 147.9,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q36",
+       "numbers": [
+        36
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "To protect it, bamboo is soaked in a solution of {{36}}.",
+       "key": [
+        "borax"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Tre được ngâm trong dung dịch borax, một loại muối khoáng tương đối an toàn.",
+       "evidence": [
+        {
+         "sentenceIndex": 7,
+         "text": "The traditional solution was to soak the stems in water or smoke them over a fire. Today, most bamboo for building is soaked in a solution of borax, a natural mineral salt that is relatively safe for people.",
+         "start": 148.67,
+         "end": 163.84,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q37",
+       "numbers": [
+        37
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Joints are difficult to make because the stems are {{37}}.",
+       "key": [
+        "hollow"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Thân tre rỗng (hollow) nên khó làm mối nối chắc chắn.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "A second problem is connecting the pieces together. Because the stems are hollow, nails and screws tend to split them, so builders have to use special joints, which take time and skill.",
+         "start": 164.61,
+         "end": 177.13,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q38",
+       "numbers": [
+        38
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Engineered bamboo is pressed into {{38}} which are used like timber.",
+       "key": [
+        "beams"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Tre kỹ thuật được ép thành beams dùng như gỗ.",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "One answer is what we call engineered bamboo. The stems are cut into strips, glued and pressed together to make beams that can be used in exactly the same way as timber.",
+         "start": 177.9,
+         "end": 190.23,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q39",
+       "numbers": [
+        39
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Bamboo forests absorb large amounts of {{39}}.",
+       "key": [
+        "carbon"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Rừng tre hấp thụ nhiều carbon.",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "There are also clear environmental benefits. Bamboo forests take in large amounts of carbon from the atmosphere as they grow, and they can protect hillsides from soil loss.",
+         "start": 191.0,
+         "end": 203.47,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t3-q40",
+       "numbers": [
+        40
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "In many countries, building {{40}} do not include bamboo.",
+       "key": [
+        "codes"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Ở nhiều nước, quy chuẩn xây dựng (building codes) chưa có tre, nên kỹ sư ngại dùng.",
+       "evidence": [
+        {
+         "sentenceIndex": 11,
+         "text": "However, there's still one major obstacle. In many countries, the official building codes simply don't include bamboo, so engineers are unwilling to use it in case something goes wrong.",
+         "start": 204.24,
+         "end": 218.1,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scoring": {
+  "oneMarkPerNumber": true,
+  "caseSensitive": false,
+  "multiselect": "Câu chọn hai: mỗi lựa chọn đúng một điểm, không phân biệt thứ tự; chọn quá số lượng thì 0 điểm.",
+  "completion": "So khớp không phân biệt hoa thường, chuẩn hoá khoảng trắng; áp giới hạn số từ/số.",
+  "bandNote": "Điểm /40 dùng để tự luyện; không phải điểm IELTS chính thức."
+ },
+ "source": {
+  "answerKey": "đáp án của đề do Ms Hiền biên soạn",
+  "authoring": "Đề, bài nghe và đáp án do Ms Hiền biên soạn theo dạng bài IELTS/Cambridge; không sao chép đề Cambridge.",
+  "audio": "Giọng đọc tổng hợp (Piper, giọng Anh-Anh). Mốc thời gian lấy trực tiếp khi dựng audio.",
+  "answerCrosschecks": [],
+  "corrections": [],
+  "reviewDate": "2026-12-03",
+  "limitations": [
+   "Giọng đọc là giọng máy; tốc độ và ngữ điệu có thể khác bài thi thật."
+  ]
+ }
+}

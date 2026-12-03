@@ -1,0 +1,2305 @@
+{
+ "id": "mh-t2-listening",
+ "book": "mh",
+ "test": 2,
+ "series": "MS HIỀN · ĐỀ LUYỆN",
+ "title": "Ms Hiền · Listening Practice Test 2",
+ "original": true,
+ "totalMarks": 40,
+ "parts": [
+  {
+   "part": 1,
+   "title": "Bright Sparks Summer Science Camp",
+   "audio": "audio/mh-t2-p1.mp3",
+   "transcript": [
+    {
+     "text": "James: Good morning, Bright Sparks Science Camps, James speaking.",
+     "start": 45.59,
+     "end": 49.69,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anna: Hello. I'm calling about your summer camp. My son's really keen on science, and a friend told me about you.",
+     "start": 50.26,
+     "end": 56.96,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "James: Great. How old is he?",
+     "start": 57.53,
+     "end": 59.58,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anna: He's twelve. I remember reading somewhere that the camp is only for children up to eleven.",
+     "start": 60.15,
+     "end": 65.23,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "James: That used to be the case, but this year we've extended it, so it's now for children aged eight to twelve.",
+     "start": 65.8,
+     "end": 72.67,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anna: Oh, good. And where does it take place? Is it still in the Science Block at Westfield College?",
+     "start": 73.24,
+     "end": 79.37,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "James: No, that building's being renovated this summer, so we've moved to the Maxwell Building. That's M, A, X, W, E, L, L. It's right next to the main car park.",
+     "start": 79.94,
+     "end": 93.12,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anna: Thanks. Now, he's free for most of July. Are there any places left?",
+     "start": 93.69,
+     "end": 98.62,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "James: Let me check. The week starting on the fifteenth is already full, I'm afraid. But there are a few places on the week beginning the twenty-second.",
+     "start": 99.19,
+     "end": 110.08,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anna: That's fine. Let's go for that one.",
+     "start": 110.65,
+     "end": 112.98,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "James: OK. I'll put him down provisionally.",
+     "start": 113.55,
+     "end": 116.91,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anna: What time does it start each day?",
+     "start": 117.48,
+     "end": 119.3,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "James: Last year we started at nine fifteen, but parents told us that was too late for them to get to work. So now we start at eight forty-five.",
+     "start": 119.87,
+     "end": 130.06,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anna: That's much better for me. And how much does it cost?",
+     "start": 130.63,
+     "end": 133.93,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "James: The standard price is a hundred and ninety-five pounds for the week. Are you a member of the college sports centre, by any chance?",
+     "start": 134.5,
+     "end": 143.42,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anna: Yes, I am, actually.",
+     "start": 143.99,
+     "end": 145.51,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "James: In that case, you get a discount, so it would be a hundred and sixty pounds.",
+     "start": 146.08,
+     "end": 151.79,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anna: That's very reasonable.",
+     "start": 152.36,
+     "end": 153.61,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anna: Could you tell me a bit about what the children actually do?",
+     "start": 192.52,
+     "end": 195.45,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "James: Of course. Every day has a different theme. On Monday, they build a simple robot that can follow a line on the floor.",
+     "start": 196.02,
+     "end": 205.12,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anna: He'll love that.",
+     "start": 205.69,
+     "end": 206.54,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "James: Then on Wednesday, they design and make a rocket. It's powered by water and air, and it really flies, sometimes thirty metres or more.",
+     "start": 207.11,
+     "end": 217.59,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anna: Goodness. I hope it's done outside!",
+     "start": 218.16,
+     "end": 220.67,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "James: It is, don't worry. And on Friday, we usually go to the science museum in town. Unfortunately, it's closed for the summer, so this year the trip will be to the planetarium instead.",
+     "start": 221.24,
+     "end": 234.48,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anna: Lovely. Do the children need to bring anything?",
+     "start": 235.05,
+     "end": 237.66,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "James: Just a packed lunch. We provide water and fruit. And as quite a lot of the activities are outside, please make sure he brings a hat as well.",
+     "start": 238.23,
+     "end": 248.79,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anna: Right. Oh, and I should mention something on the medical side. He doesn't drink milk, but that's just because he doesn't like it.",
+     "start": 249.36,
+     "end": 257.5,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "James: OK.",
+     "start": 258.07,
+     "end": 258.97,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anna: The important thing is that he's allergic to eggs. He has to be quite careful.",
+     "start": 259.54,
+     "end": 263.89,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "James: Thanks for telling me. I'll make sure the kitchen staff know, and we'll check the ingredients for anything we cook.",
+     "start": 264.46,
+     "end": 272.31,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anna: Thank you. And the last thing. What time does it finish? I work until five.",
+     "start": 272.88,
+     "end": 278.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "James: The activities end at four. But we also run an after-camp club, and you can collect him any time up to half past five.",
+     "start": 278.81,
+     "end": 287.81,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anna: Perfect. Can I pay online?",
+     "start": 288.38,
+     "end": 290.6,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "James: Yes. I'll send you a link now.",
+     "start": 291.17,
+     "end": 294.2,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t2-p1-g1",
+     "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "title": "Bright Sparks Summer Science Camp",
+     "questions": [
+      {
+       "id": "mh-t2-q1",
+       "numbers": [
+        1
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Age range: 8 to {{1}}",
+       "key": [
+        "12",
+        "twelve"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trước đây trại nhận đến 11 tuổi, năm nay mở rộng lên 12 – bẫy thông tin cũ/mới.",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "James: That used to be the case, but this year we've extended it, so it's now for children aged eight to twelve.",
+         "start": 65.8,
+         "end": 72.67,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q2",
+       "numbers": [
+        2
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Location: the {{2}} Building, Westfield College",
+       "key": [
+        "Maxwell"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Tên toà nhà được đánh vần: M-A-X-W-E-L-L. Toà Science Block cũ đang sửa chữa.",
+       "evidence": [
+        {
+         "sentenceIndex": 6,
+         "text": "James: No, that building's being renovated this summer, so we've moved to the Maxwell Building. That's M, A, X, W, E, L, L. It's right next to the main car park.",
+         "start": 79.94,
+         "end": 93.12,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q3",
+       "numbers": [
+        3
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Week chosen: starts on {{3}} July",
+       "key": [
+        "22",
+        "22nd",
+        "twenty-second"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Tuần bắt đầu ngày 15 đã kín chỗ; Anna chọn tuần bắt đầu ngày 22.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "James: Let me check. The week starting on the fifteenth is already full, I'm afraid. But there are a few places on the week beginning the twenty-second.",
+         "start": 99.19,
+         "end": 110.08,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q4",
+       "numbers": [
+        4
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Daily start time: {{4}} a.m.",
+       "key": [
+        "8.45",
+        "8:45"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Năm ngoái bắt đầu 9:15; năm nay bắt đầu 8:45 (eight forty-five). Nhớ viết bằng số.",
+       "evidence": [
+        {
+         "sentenceIndex": 12,
+         "text": "James: Last year we started at nine fifteen, but parents told us that was too late for them to get to work. So now we start at eight forty-five.",
+         "start": 119.87,
+         "end": 130.06,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q5",
+       "numbers": [
+        5
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Cost per week (with discount): £{{5}}",
+       "key": [
+        "160",
+        "£160"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Giá gốc £195; vì là thành viên trung tâm thể thao của trường nên được giảm còn £160.",
+       "evidence": [
+        {
+         "sentenceIndex": 16,
+         "text": "James: In that case, you get a discount, so it would be a hundred and sixty pounds.",
+         "start": 146.08,
+         "end": 151.79,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t2-p1-g2",
+     "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "title": "Programme and practical information",
+     "questions": [
+      {
+       "id": "mh-t2-q6",
+       "numbers": [
+        6
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Wednesday: children make a {{6}} that can fly",
+       "key": [
+        "rocket"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Thứ Hai làm robot đơn giản; thứ Tư làm rocket bay được bằng nước và khí nén.",
+       "evidence": [
+        {
+         "sentenceIndex": 21,
+         "text": "James: Then on Wednesday, they design and make a rocket. It's powered by water and air, and it really flies, sometimes thirty metres or more.",
+         "start": 207.11,
+         "end": 217.59,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q7",
+       "numbers": [
+        7
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Friday: trip to a {{7}}",
+       "key": [
+        "planetarium"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Bảo tàng khoa học đang đóng cửa nên chuyến đi thứ Sáu đổi sang planetarium.",
+       "evidence": [
+        {
+         "sentenceIndex": 23,
+         "text": "James: It is, don't worry. And on Friday, we usually go to the science museum in town. Unfortunately, it's closed for the summer, so this year the trip will be to the planetarium instead.",
+         "start": 221.24,
+         "end": 234.48,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q8",
+       "numbers": [
+        8
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Children should bring a packed lunch and a {{8}}",
+       "key": [
+        "hat"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Nước uống được phát sẵn; trẻ cần mang hat vì có hoạt động ngoài trời.",
+       "evidence": [
+        {
+         "sentenceIndex": 25,
+         "text": "James: Just a packed lunch. We provide water and fruit. And as quite a lot of the activities are outside, please make sure he brings a hat as well.",
+         "start": 238.23,
+         "end": 248.79,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q9",
+       "numbers": [
+        9
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Medical information: Oliver is allergic to {{9}}",
+       "key": [
+        "eggs"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Oliver không bị dị ứng sữa (chỉ không thích), mà dị ứng eggs.",
+       "evidence": [
+        {
+         "sentenceIndex": 28,
+         "text": "Anna: The important thing is that he's allergic to eggs. He has to be quite careful.",
+         "start": 259.54,
+         "end": 263.89,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q10",
+       "numbers": [
+        10
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Late collection possible until {{10}} p.m.",
+       "key": [
+        "5.30",
+        "5:30"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trại kết thúc lúc 4 giờ, nhưng có dịch vụ trông muộn đến 5:30 (half past five).",
+       "evidence": [
+        {
+         "sentenceIndex": 31,
+         "text": "James: The activities end at four. But we also run an after-camp club, and you can collect him any time up to half past five.",
+         "start": 278.81,
+         "end": 287.81,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Harbour Museum",
+   "audio": "audio/mh-t2-p2.mp3",
+   "transcript": [
+    {
+     "text": "Good morning, and welcome to the newly reopened Harbour Museum. I'm Richard, one of the guides, and I'll give you a quick introduction before you explore.",
+     "start": 42.83,
+     "end": 50.62,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Let's start with the layout. Here on the ground floor, where the café used to be, we now have our shop. Everything on sale is made by craftspeople from the town, so it's a good place to find a present.",
+     "start": 51.39,
+     "end": 62.59,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Downstairs in the basement, you'll find some of our most fascinating objects. They were all discovered by divers on the bottom of the harbour over the past fifty years, including coins, bottles and even a cannon.",
+     "start": 63.36,
+     "end": 74.63,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "On the first floor, there's a full-size model of a ship's bridge. You can take the wheel and try to guide a ship safely into the harbour. It's harder than it looks.",
+     "start": 75.4,
+     "end": 85.07,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We'd hoped to have a dressing-up area with sailors' costumes up there too, but in the end there simply wasn't room.",
+     "start": 85.84,
+     "end": 90.72,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The second floor is a quieter space. There are listening booths where you can hear people from the town talking about their lives and work on the harbour.",
+     "start": 91.49,
+     "end": 99.09,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We're also making a film about the history of the port, but that won't be ready to show until next year.",
+     "start": 99.86,
+     "end": 104.85,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And finally, right at the top, there's the roof terrace. That's where our new café is, so if you'd like lunch, that's the place to go. The views are wonderful.",
+     "start": 105.62,
+     "end": 114.7,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Now, many of you will know that the museum has been closed for the past two years.",
+     "start": 154.1,
+     "end": 157.85,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "There's a story going round that this was because of storm damage. It's true that a storm broke a few windows, but that only took a week to fix.",
+     "start": 158.62,
+     "end": 166.36,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The real reason was that we needed to put in lifts and ramps, so that everybody, including wheelchair users, can now reach every floor.",
+     "start": 167.13,
+     "end": 174.05,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "People often ask which object in the collection is the most popular. The lighthouse lamp is certainly the biggest, and the fisherman's diary is the oldest.",
+     "start": 174.82,
+     "end": 183.25,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But the one visitors love most is the wooden figurehead from the front of a ship, a woman holding a lantern. You'll find her in the entrance hall.",
+     "start": 184.02,
+     "end": 192.33,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We've also changed our guided tours. We've offered tours in French, German and Spanish for some years.",
+     "start": 193.1,
+     "end": 199.25,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "What's different now is that the guides are men and women who spent their working lives at sea. They have wonderful stories to tell.",
+     "start": 200.02,
+     "end": 206.48,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Our education team is keen to work more closely with local schools. In particular, they'd like children to interview their grandparents and other older people about the harbour, so that we can add their memories to our collection.",
+     "start": 207.25,
+     "end": 219.54,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Finally, a word about prices. Until last year, residents of the town got in free. Sadly, a change in council funding means we can't offer that any more.",
+     "start": 220.31,
+     "end": 229.48,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But on the first Sunday of every month, entry is free for everyone, wherever you live. Now, please enjoy your visit.",
+     "start": 230.25,
+     "end": 237.61,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t2-p2-g1",
+     "instruction": "What can visitors do in each area of the museum? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 11–15.",
+     "title": "Harbour Museum",
+     "questions": [
+      {
+       "id": "mh-t2-q11",
+       "numbers": [
+        11
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Ground floor",
+       "key": "F",
+       "choices": [
+        {
+         "key": "A",
+         "text": "watch a film"
+        },
+        {
+         "key": "B",
+         "text": "try on costumes"
+        },
+        {
+         "key": "C",
+         "text": "steer a ship using a model"
+        },
+        {
+         "key": "D",
+         "text": "listen to recordings of local people"
+        },
+        {
+         "key": "E",
+         "text": "see objects found in the harbour"
+        },
+        {
+         "key": "F",
+         "text": "buy local crafts"
+        },
+        {
+         "key": "G",
+         "text": "have lunch"
+        }
+       ],
+       "why": "Quán cà phê cũ từng ở tầng trệt nhưng đã chuyển lên sân thượng; tầng trệt giờ là cửa hàng bán đồ thủ công địa phương → F.",
+       "evidence": [
+        {
+         "sentenceIndex": 1,
+         "text": "Let's start with the layout. Here on the ground floor, where the café used to be, we now have our shop. Everything on sale is made by craftspeople from the town, so it's a good place to find a present.",
+         "start": 51.39,
+         "end": 62.59,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q12",
+       "numbers": [
+        12
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Basement",
+       "key": "E",
+       "choices": [
+        {
+         "key": "A",
+         "text": "watch a film"
+        },
+        {
+         "key": "B",
+         "text": "try on costumes"
+        },
+        {
+         "key": "C",
+         "text": "steer a ship using a model"
+        },
+        {
+         "key": "D",
+         "text": "listen to recordings of local people"
+        },
+        {
+         "key": "E",
+         "text": "see objects found in the harbour"
+        },
+        {
+         "key": "F",
+         "text": "buy local crafts"
+        },
+        {
+         "key": "G",
+         "text": "have lunch"
+        }
+       ],
+       "why": "Tầng hầm trưng bày đồ vật thợ lặn tìm thấy dưới đáy cảng → E.",
+       "evidence": [
+        {
+         "sentenceIndex": 2,
+         "text": "Downstairs in the basement, you'll find some of our most fascinating objects. They were all discovered by divers on the bottom of the harbour over the past fifty years, including coins, bottles and even a cannon.",
+         "start": 63.36,
+         "end": 74.63,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q13",
+       "numbers": [
+        13
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "First floor",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "watch a film"
+        },
+        {
+         "key": "B",
+         "text": "try on costumes"
+        },
+        {
+         "key": "C",
+         "text": "steer a ship using a model"
+        },
+        {
+         "key": "D",
+         "text": "listen to recordings of local people"
+        },
+        {
+         "key": "E",
+         "text": "see objects found in the harbour"
+        },
+        {
+         "key": "F",
+         "text": "buy local crafts"
+        },
+        {
+         "key": "G",
+         "text": "have lunch"
+        }
+       ],
+       "why": "Tầng 1 có mô hình buồng lái để tự lái tàu vào cảng → C. Khu thử trang phục được nói là không đủ chỗ.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "On the first floor, there's a full-size model of a ship's bridge. You can take the wheel and try to guide a ship safely into the harbour. It's harder than it looks.",
+         "start": 75.4,
+         "end": 85.07,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q14",
+       "numbers": [
+        14
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Second floor",
+       "key": "D",
+       "choices": [
+        {
+         "key": "A",
+         "text": "watch a film"
+        },
+        {
+         "key": "B",
+         "text": "try on costumes"
+        },
+        {
+         "key": "C",
+         "text": "steer a ship using a model"
+        },
+        {
+         "key": "D",
+         "text": "listen to recordings of local people"
+        },
+        {
+         "key": "E",
+         "text": "see objects found in the harbour"
+        },
+        {
+         "key": "F",
+         "text": "buy local crafts"
+        },
+        {
+         "key": "G",
+         "text": "have lunch"
+        }
+       ],
+       "why": "Tầng 2 có các buồng nghe ghi âm lời kể của người dân địa phương → D. Phim (A) phải đến năm sau mới chiếu.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "The second floor is a quieter space. There are listening booths where you can hear people from the town talking about their lives and work on the harbour.",
+         "start": 91.49,
+         "end": 99.09,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q15",
+       "numbers": [
+        15
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Roof terrace",
+       "key": "G",
+       "choices": [
+        {
+         "key": "A",
+         "text": "watch a film"
+        },
+        {
+         "key": "B",
+         "text": "try on costumes"
+        },
+        {
+         "key": "C",
+         "text": "steer a ship using a model"
+        },
+        {
+         "key": "D",
+         "text": "listen to recordings of local people"
+        },
+        {
+         "key": "E",
+         "text": "see objects found in the harbour"
+        },
+        {
+         "key": "F",
+         "text": "buy local crafts"
+        },
+        {
+         "key": "G",
+         "text": "have lunch"
+        }
+       ],
+       "why": "Sân thượng có quán cà phê mới, phục vụ bữa trưa → G.",
+       "evidence": [
+        {
+         "sentenceIndex": 7,
+         "text": "And finally, right at the top, there's the roof terrace. That's where our new café is, so if you'd like lunch, that's the place to go. The views are wonderful.",
+         "start": 105.62,
+         "end": 114.7,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t2-p2-g2",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t2-q16",
+       "numbers": [
+        16
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Why was the museum closed for two years?",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "The roof was damaged in a storm."
+        },
+        {
+         "key": "B",
+         "text": "The building was being made accessible to all visitors."
+        },
+        {
+         "key": "C",
+         "text": "The collection was being moved to a new building."
+        }
+       ],
+       "why": "Cơn bão chỉ làm vỡ vài cửa sổ (bẫy A); công việc chính là lắp thang máy và dốc để mọi người lên được mọi tầng → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "The real reason was that we needed to put in lifts and ramps, so that everybody, including wheelchair users, can now reach every floor.",
+         "start": 167.13,
+         "end": 174.05,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q17",
+       "numbers": [
+        17
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "The most popular item in the museum is",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "a lighthouse lamp."
+        },
+        {
+         "key": "B",
+         "text": "a ship's figurehead."
+        },
+        {
+         "key": "C",
+         "text": "a fisherman's diary."
+        }
+       ],
+       "why": "Đèn hải đăng là vật lớn nhất, nhật ký là vật cổ nhất, nhưng vật được yêu thích nhất là tượng gỗ ở mũi tàu (figurehead).",
+       "evidence": [
+        {
+         "sentenceIndex": 12,
+         "text": "But the one visitors love most is the wooden figurehead from the front of a ship, a woman holding a lantern. You'll find her in the entrance hall.",
+         "start": 184.02,
+         "end": 192.33,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q18",
+       "numbers": [
+        18
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What is new about the guided tours?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "They are led by former sailors."
+        },
+        {
+         "key": "B",
+         "text": "They are available in several languages."
+        },
+        {
+         "key": "C",
+         "text": "They take place in the evening."
+        }
+       ],
+       "why": "Tour bằng nhiều ngôn ngữ thì đã có từ trước; điểm mới là người dẫn tour là các cựu thủy thủ → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 14,
+         "text": "What's different now is that the guides are men and women who spent their working lives at sea. They have wonderful stories to tell.",
+         "start": 200.02,
+         "end": 206.48,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q19",
+       "numbers": [
+        19
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "The education team would like local schools to",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "send in students' artwork."
+        },
+        {
+         "key": "B",
+         "text": "help to collect people's memories of the harbour."
+        },
+        {
+         "key": "C",
+         "text": "use the museum's online archive."
+        }
+       ],
+       "why": "Nhóm giáo dục muốn học sinh phỏng vấn ông bà để bổ sung kho lời kể → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 15,
+         "text": "Our education team is keen to work more closely with local schools. In particular, they'd like children to interview their grandparents and other older people about the harbour, so that we can add their memories to our collection.",
+         "start": 207.25,
+         "end": 219.54,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q20",
+       "numbers": [
+        20
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Visitors can get free entry",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "if they live in the town."
+        },
+        {
+         "key": "B",
+         "text": "on the first Sunday of each month."
+        },
+        {
+         "key": "C",
+         "text": "if they become volunteers."
+        }
+       ],
+       "why": "Người dân địa phương từng được miễn phí nhưng nay không còn; hiện tại miễn phí cho mọi người vào Chủ nhật đầu tiên của tháng → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 17,
+         "text": "But on the first Sunday of every month, entry is free for everyone, wherever you live. Now, please enjoy your visit.",
+         "start": 230.25,
+         "end": 237.61,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Dissertation on urban beekeeping",
+   "audio": "audio/mh-t2-p3.mp3",
+   "transcript": [
+    {
+     "text": "Dr Grant: Come in, Lucy. So, you wanted to talk about your dissertation on urban beekeeping.",
+     "start": 43.7,
+     "end": 49.16,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Lucy: Yes, thanks, Dr Grant. I've finished the first full draft.",
+     "start": 49.73,
+     "end": 53.98,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Grant: Good. Remind me, what made you choose bees? Do you keep them yourself?",
+     "start": 54.55,
+     "end": 60.16,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Lucy: No, but my uncle does. And I'd read a few articles about bees in London. But really, the idea came out of the project I did in my second year on green roofs. I kept finding references to hives on roofs.",
+     "start": 60.73,
+     "end": 74.95,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Grant: Ah, of course. Well, I've read your literature review. You've found some quite recent sources, which is good, and the length is about right.",
+     "start": 75.52,
+     "end": 83.89,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Lucy: But?",
+     "start": 84.46,
+     "end": 84.99,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Grant: Almost all the studies you mention were carried out in European cities. There's interesting work from North America and Asia that you haven't included.",
+     "start": 85.56,
+     "end": 94.01,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Lucy: OK, I'll look for some.",
+     "start": 94.58,
+     "end": 96.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Grant: How did the questionnaire go?",
+     "start": 96.81,
+     "end": 98.61,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Lucy: Better than I expected, in some ways. I got over eighty replies, and people said it only took about ten minutes.",
+     "start": 99.18,
+     "end": 106.31,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Grant: That's a good response.",
+     "start": 106.88,
+     "end": 108.68,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Lucy: The trouble was that a lot of people seemed to misunderstand the question about the number of hives. Some counted the boxes, and others counted the colonies.",
+     "start": 109.25,
+     "end": 117.28,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Grant: That's a common problem. You'll need to explain how you dealt with it.",
+     "start": 117.85,
+     "end": 121.79,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Lucy: I will. I was also wondering whether to add a second city, to compare with this one.",
+     "start": 122.36,
+     "end": 127.7,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Grant: I think that would double your work. What would really strengthen it is talking to someone at the city council about their policy on hives in parks.",
+     "start": 128.27,
+     "end": 135.46,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Lucy: That's a good idea. I'll email them.",
+     "start": 136.03,
+     "end": 138.39,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Grant: Now, the findings section.",
+     "start": 138.96,
+     "end": 140.72,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Lucy: I know some of the tables are quite big.",
+     "start": 141.29,
+     "end": 143.34,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Grant: The tables are fine, actually. But I felt some of your conclusions go further than your data allows.",
+     "start": 143.91,
+     "end": 150.61,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Lucy: Yes, I did wonder about that. With only one city and eighty people, I probably can't say that much.",
+     "start": 151.18,
+     "end": 158.3,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Grant: Exactly. Just soften the language a little.",
+     "start": 158.87,
+     "end": 162.54,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Grant: Let me go through the other sections quickly. Your introduction is very clearly organised. It leads the reader straight to your research questions.",
+     "start": 202.57,
+     "end": 211.64,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Lucy: Thank you.",
+     "start": 212.21,
+     "end": 212.66,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Grant: The background section on the decline of bees, though. It's all very general, and it's something everyone knows about. I don't think you need it at all.",
+     "start": 213.23,
+     "end": 221.39,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Lucy: OK, that will save some words.",
+     "start": 221.96,
+     "end": 224.31,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Grant: Which you can use in the methods section. At the moment, it's only half a page. You need to say much more about how you chose your participants.",
+     "start": 224.88,
+     "end": 233.46,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Lucy: Right. And what about the case studies? I was thinking of moving them before the findings.",
+     "start": 234.03,
+     "end": 239.56,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Grant: No, I'd leave them where they are. But it would help the reader if you added a map showing where each of the hives is.",
+     "start": 240.13,
+     "end": 246.44,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Lucy: That's easy to do.",
+     "start": 247.01,
+     "end": 248.09,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dr Grant: And finally, the recommendations. They're sensible, but they're rather vague. Give some specific examples of what the council or beekeepers could actually do.",
+     "start": 248.66,
+     "end": 258.26,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Lucy: I will. Thanks, that's really helpful.",
+     "start": 258.83,
+     "end": 261.31,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t2-p3-g1",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "",
+     "questions": [
+      {
+       "id": "mh-t2-q21",
+       "numbers": [
+        21
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Why did Lucy choose urban beekeeping as her topic?",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "She keeps bees herself."
+        },
+        {
+         "key": "B",
+         "text": "She read an article about bees in cities."
+        },
+        {
+         "key": "C",
+         "text": "It developed from an earlier project of hers."
+        }
+       ],
+       "why": "Chú của Lucy nuôi ong (không phải cô), cô có đọc vài bài báo, nhưng đề tài thực sự phát triển từ dự án năm hai về mái nhà xanh → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "Lucy: No, but my uncle does. And I'd read a few articles about bees in London. But really, the idea came out of the project I did in my second year on green roofs. I kept finding references to hives on roofs.",
+         "start": 60.73,
+         "end": 74.95,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q22",
+       "numbers": [
+        22
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "The tutor says her literature review",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "relies too much on older sources."
+        },
+        {
+         "key": "B",
+         "text": "includes too few studies from cities outside Europe."
+        },
+        {
+         "key": "C",
+         "text": "is too long."
+        }
+       ],
+       "why": "Thầy khen nguồn khá mới và độ dài ổn, nhưng hầu hết nghiên cứu là ở châu Âu → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 6,
+         "text": "Dr Grant: Almost all the studies you mention were carried out in European cities. There's interesting work from North America and Asia that you haven't included.",
+         "start": 85.56,
+         "end": 94.01,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q23",
+       "numbers": [
+        23
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What problem did Lucy have with her questionnaire?",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "Some of the questions were misunderstood."
+        },
+        {
+         "key": "B",
+         "text": "Very few beekeepers replied."
+        },
+        {
+         "key": "C",
+         "text": "It took too long to complete."
+        }
+       ],
+       "why": "Có hơn 80 người trả lời và chỉ mất 10 phút; vấn đề là nhiều người hiểu sai câu hỏi về 'hive' → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 11,
+         "text": "Lucy: The trouble was that a lot of people seemed to misunderstand the question about the number of hives. Some counted the boxes, and others counted the colonies.",
+         "start": 109.25,
+         "end": 117.28,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q24",
+       "numbers": [
+        24
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "The tutor suggests that Lucy should",
+       "key": "A",
+       "choices": [
+        {
+         "key": "A",
+         "text": "interview someone from the city council."
+        },
+        {
+         "key": "B",
+         "text": "visit more rooftop hives."
+        },
+        {
+         "key": "C",
+         "text": "compare two different cities."
+        }
+       ],
+       "why": "Lucy đề xuất so sánh thêm một thành phố nhưng thầy cho là quá nhiều việc; thầy khuyên phỏng vấn cán bộ hội đồng thành phố → A.",
+       "evidence": [
+        {
+         "sentenceIndex": 14,
+         "text": "Dr Grant: I think that would double your work. What would really strengthen it is talking to someone at the city council about their policy on hives in parks.",
+         "start": 128.27,
+         "end": 135.46,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q25",
+       "numbers": [
+        25
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "What do they agree about the findings section?",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "Graphs should replace some of the tables."
+        },
+        {
+         "key": "B",
+         "text": "It needs more detail about the methods."
+        },
+        {
+         "key": "C",
+         "text": "Some of the conclusions are too strong."
+        }
+       ],
+       "why": "Hai người đồng ý một số kết luận quá mạnh so với cỡ mẫu nhỏ → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 19,
+         "text": "Lucy: Yes, I did wonder about that. With only one city and eighty people, I probably can't say that much.",
+         "start": 151.18,
+         "end": 158.3,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    },
+    {
+     "id": "mh-t2-p3-g2",
+     "instruction": "What does the tutor say about each part of Lucy's dissertation? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+     "title": "Tutor's comments",
+     "questions": [
+      {
+       "id": "mh-t2-q26",
+       "numbers": [
+        26
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Introduction",
+       "key": "C",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It should be moved."
+        },
+        {
+         "key": "B",
+         "text": "It needs more examples."
+        },
+        {
+         "key": "C",
+         "text": "It is well organised."
+        },
+        {
+         "key": "D",
+         "text": "It is too short."
+        },
+        {
+         "key": "E",
+         "text": "It should include a map."
+        },
+        {
+         "key": "F",
+         "text": "It could be removed."
+        },
+        {
+         "key": "G",
+         "text": "It contains too many quotations."
+        }
+       ],
+       "why": "Thầy khen phần mở đầu sắp xếp rõ ràng, dẫn dắt hợp lý → C.",
+       "evidence": [
+        {
+         "sentenceIndex": 21,
+         "text": "Dr Grant: Let me go through the other sections quickly. Your introduction is very clearly organised. It leads the reader straight to your research questions.",
+         "start": 202.57,
+         "end": 211.64,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q27",
+       "numbers": [
+        27
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Background on the decline of bees",
+       "key": "F",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It should be moved."
+        },
+        {
+         "key": "B",
+         "text": "It needs more examples."
+        },
+        {
+         "key": "C",
+         "text": "It is well organised."
+        },
+        {
+         "key": "D",
+         "text": "It is too short."
+        },
+        {
+         "key": "E",
+         "text": "It should include a map."
+        },
+        {
+         "key": "F",
+         "text": "It could be removed."
+        },
+        {
+         "key": "G",
+         "text": "It contains too many quotations."
+        }
+       ],
+       "why": "Thông tin quá chung, ai cũng biết; có thể bỏ → F.",
+       "evidence": [
+        {
+         "sentenceIndex": 23,
+         "text": "Dr Grant: The background section on the decline of bees, though. It's all very general, and it's something everyone knows about. I don't think you need it at all.",
+         "start": 213.23,
+         "end": 221.39,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q28",
+       "numbers": [
+        28
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Methods",
+       "key": "D",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It should be moved."
+        },
+        {
+         "key": "B",
+         "text": "It needs more examples."
+        },
+        {
+         "key": "C",
+         "text": "It is well organised."
+        },
+        {
+         "key": "D",
+         "text": "It is too short."
+        },
+        {
+         "key": "E",
+         "text": "It should include a map."
+        },
+        {
+         "key": "F",
+         "text": "It could be removed."
+        },
+        {
+         "key": "G",
+         "text": "It contains too many quotations."
+        }
+       ],
+       "why": "Phần phương pháp chỉ có nửa trang – quá ngắn → D.",
+       "evidence": [
+        {
+         "sentenceIndex": 25,
+         "text": "Dr Grant: Which you can use in the methods section. At the moment, it's only half a page. You need to say much more about how you chose your participants.",
+         "start": 224.88,
+         "end": 233.46,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q29",
+       "numbers": [
+        29
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Case studies",
+       "key": "E",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It should be moved."
+        },
+        {
+         "key": "B",
+         "text": "It needs more examples."
+        },
+        {
+         "key": "C",
+         "text": "It is well organised."
+        },
+        {
+         "key": "D",
+         "text": "It is too short."
+        },
+        {
+         "key": "E",
+         "text": "It should include a map."
+        },
+        {
+         "key": "F",
+         "text": "It could be removed."
+        },
+        {
+         "key": "G",
+         "text": "It contains too many quotations."
+        }
+       ],
+       "why": "Lucy muốn chuyển phần này lên trước (bẫy A) nhưng thầy bảo giữ nguyên chỗ, chỉ cần thêm bản đồ vị trí tổ ong → E.",
+       "evidence": [
+        {
+         "sentenceIndex": 27,
+         "text": "Dr Grant: No, I'd leave them where they are. But it would help the reader if you added a map showing where each of the hives is.",
+         "start": 240.13,
+         "end": 246.44,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q30",
+       "numbers": [
+        30
+       ],
+       "marks": 1,
+       "type": "single",
+       "text": "Recommendations",
+       "key": "B",
+       "choices": [
+        {
+         "key": "A",
+         "text": "It should be moved."
+        },
+        {
+         "key": "B",
+         "text": "It needs more examples."
+        },
+        {
+         "key": "C",
+         "text": "It is well organised."
+        },
+        {
+         "key": "D",
+         "text": "It is too short."
+        },
+        {
+         "key": "E",
+         "text": "It should include a map."
+        },
+        {
+         "key": "F",
+         "text": "It could be removed."
+        },
+        {
+         "key": "G",
+         "text": "It contains too many quotations."
+        }
+       ],
+       "why": "Các đề xuất còn chung chung, cần thêm ví dụ cụ thể → B.",
+       "evidence": [
+        {
+         "sentenceIndex": 29,
+         "text": "Dr Grant: And finally, the recommendations. They're sensible, but they're rather vague. Give some specific examples of what the council or beekeepers could actually do.",
+         "start": 248.66,
+         "end": 258.26,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "title": "Seaweed as a resource",
+   "audio": "audio/mh-t2-p4.mp3",
+   "transcript": [
+    {
+     "text": "Good morning, everyone. Today's topic is one that's attracting a lot of attention at the moment: seaweed, and how we use it.",
+     "start": 57.9,
+     "end": 65.71,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "People have collected seaweed for thousands of years. On the coasts of Scotland and Ireland, for example, farmers gathered it from the beach after storms and spread it on their fields as a fertiliser. It made the poor, sandy soil much more productive.",
+     "start": 66.48,
+     "end": 82.69,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "From the seventeenth century, seaweed was also burned in large quantities. The ash that was left contained chemicals needed for making soap and glass, and for a while this was an important industry in some island communities.",
+     "start": 83.46,
+     "end": 97.34,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Today, you probably eat seaweed without knowing it. Substances extracted from it are used to make foods thicker and smoother, and they're also found in products like toothpaste.",
+     "start": 98.11,
+     "end": 109.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "One of the most exciting recent discoveries involves farm animals. Researchers found that when cattle are given a small amount of a particular red seaweed in their food, they produce far less methane, which is a powerful greenhouse gas.",
+     "start": 110.01,
+     "end": 124.67,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So why is seaweed farming growing so quickly around the world? One reason is that seaweed grows extremely fast. Some species can grow half a metre in a week.",
+     "start": 125.44,
+     "end": 135.33,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And unlike crops on land, it needs no fresh water, no fertiliser and no land at all.",
+     "start": 136.1,
+     "end": 142.27,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "On most farms, the young seaweed is attached to long ropes, which are held in place under the surface of the sea. After a few months, the ropes are pulled up and the seaweed is cut.",
+     "start": 143.04,
+     "end": 154.68,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "These farms also seem to be good for wildlife. The seaweed provides shelter for young fish, and it can reduce the acidity of the surrounding water.",
+     "start": 155.45,
+     "end": 164.95,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "However, there are challenges. Storms can destroy a farm in a single night.",
+     "start": 165.72,
+     "end": 170.62,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And harvesting is still mostly done by hand, so the cost of labour is high. In some countries, this makes farming seaweed hard to make profitable.",
+     "start": 171.39,
+     "end": 180.74,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "There are health questions too. Some kinds of seaweed absorb harmful substances from the water, such as arsenic, so products need to be carefully tested.",
+     "start": 181.51,
+     "end": 192.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Finally, let's look to the future. Several companies are developing packaging made from seaweed. It breaks down naturally in a few weeks, and it could one day replace much of the plastic that ends up in our oceans.",
+     "start": 192.81,
+     "end": 205.19,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In the next session, we'll look at some of these companies in more detail.",
+     "start": 205.96,
+     "end": 209.34,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "authored-script",
+    "timestampStatus": "exact-from-synthesis",
+    "note": "Transcript là kịch bản gốc của bài nghe; mốc thời gian lấy trực tiếp khi dựng audio."
+   },
+   "groups": [
+    {
+     "id": "mh-t2-p4-g1",
+     "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+     "title": "Seaweed as a resource",
+     "questions": [
+      {
+       "id": "mh-t2-q31",
+       "numbers": [
+        31
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "In the past, farmers in Scotland and Ireland spread seaweed on fields as {{31}}.",
+       "key": [
+        "fertiliser",
+        "fertilizer"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Nông dân rải rong biển lên ruộng làm fertiliser (chấp nhận cả cách viết fertilizer).",
+       "evidence": [
+        {
+         "sentenceIndex": 1,
+         "text": "People have collected seaweed for thousands of years. On the coasts of Scotland and Ireland, for example, farmers gathered it from the beach after storms and spread it on their fields as a fertiliser. It made the poor, sandy soil much more productive.",
+         "start": 66.48,
+         "end": 82.69,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q32",
+       "numbers": [
+        32
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Seaweed ash was used to make soap and {{32}}.",
+       "key": [
+        "glass"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Tro rong biển dùng làm xà phòng và glass.",
+       "evidence": [
+        {
+         "sentenceIndex": 2,
+         "text": "From the seventeenth century, seaweed was also burned in large quantities. The ash that was left contained chemicals needed for making soap and glass, and for a while this was an important industry in some island communities.",
+         "start": 83.46,
+         "end": 97.34,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q33",
+       "numbers": [
+        33
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Today, seaweed extracts are used to thicken products such as {{33}}.",
+       "key": [
+        "toothpaste"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Chiết xuất rong biển làm đặc thực phẩm và cả toothpaste.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "Today, you probably eat seaweed without knowing it. Substances extracted from it are used to make foods thicker and smoother, and they're also found in products like toothpaste.",
+         "start": 98.11,
+         "end": 109.24,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q34",
+       "numbers": [
+        34
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Cattle given small amounts of red seaweed produce less {{34}}.",
+       "key": [
+        "methane"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Bò ăn một lượng nhỏ rong đỏ thải ra ít methane hơn.",
+       "evidence": [
+        {
+         "sentenceIndex": 4,
+         "text": "One of the most exciting recent discoveries involves farm animals. Researchers found that when cattle are given a small amount of a particular red seaweed in their food, they produce far less methane, which is a powerful greenhouse gas.",
+         "start": 110.01,
+         "end": 124.67,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q35",
+       "numbers": [
+        35
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Seaweed grows very {{35}} and needs no fresh water or land.",
+       "key": [
+        "fast",
+        "quickly"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Rong biển lớn rất fast/quickly, không cần nước ngọt hay đất.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "So why is seaweed farming growing so quickly around the world? One reason is that seaweed grows extremely fast. Some species can grow half a metre in a week.",
+         "start": 125.44,
+         "end": 135.33,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q36",
+       "numbers": [
+        36
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "On farms, seaweed is grown on long {{36}} in the sea.",
+       "key": [
+        "ropes"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Rong được trồng trên các sợi ropes dài thả dưới biển.",
+       "evidence": [
+        {
+         "sentenceIndex": 7,
+         "text": "On most farms, the young seaweed is attached to long ropes, which are held in place under the surface of the sea. After a few months, the ropes are pulled up and the seaweed is cut.",
+         "start": 143.04,
+         "end": 154.68,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q37",
+       "numbers": [
+        37
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Seaweed farms provide shelter for young {{37}}.",
+       "key": [
+        "fish"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trang trại rong là nơi trú ẩn cho cá con (young fish).",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "These farms also seem to be good for wildlife. The seaweed provides shelter for young fish, and it can reduce the acidity of the surrounding water.",
+         "start": 155.45,
+         "end": 164.95,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q38",
+       "numbers": [
+        38
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Harvesting is expensive because of the cost of {{38}}.",
+       "key": [
+        "labour",
+        "labor"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Thu hoạch tốn kém vì chi phí nhân công (labour), không phải máy móc.",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "And harvesting is still mostly done by hand, so the cost of labour is high. In some countries, this makes farming seaweed hard to make profitable.",
+         "start": 171.39,
+         "end": 180.74,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q39",
+       "numbers": [
+        39
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "Some types of seaweed absorb harmful substances such as {{39}}.",
+       "key": [
+        "arsenic"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Một số loại rong hấp thụ chất độc như arsenic, nên cần kiểm tra.",
+       "evidence": [
+        {
+         "sentenceIndex": 11,
+         "text": "There are health questions too. Some kinds of seaweed absorb harmful substances from the water, such as arsenic, so products need to be carefully tested.",
+         "start": 181.51,
+         "end": 192.04,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      },
+      {
+       "id": "mh-t2-q40",
+       "numbers": [
+        40
+       ],
+       "marks": 1,
+       "type": "completion",
+       "text": "In future, packaging made from seaweed could replace {{40}}.",
+       "key": [
+        "plastic"
+       ],
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Bao bì từ rong biển có thể thay thế plastic.",
+       "evidence": [
+        {
+         "sentenceIndex": 12,
+         "text": "Finally, let's look to the future. Several companies are developing packaging made from seaweed. It breaks down naturally in a few weeks, and it could one day replace much of the plastic that ends up in our oceans.",
+         "start": 192.81,
+         "end": 205.19,
+         "timestampStatus": "exact-from-synthesis"
+        }
+       ],
+       "review": {
+        "status": "original-item",
+        "evidenceRole": "author-marked",
+        "note": "Câu dẫn chứng do người soạn đề đánh dấu khi viết bài nghe."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scoring": {
+  "oneMarkPerNumber": true,
+  "caseSensitive": false,
+  "multiselect": "Câu chọn hai: mỗi lựa chọn đúng một điểm, không phân biệt thứ tự; chọn quá số lượng thì 0 điểm.",
+  "completion": "So khớp không phân biệt hoa thường, chuẩn hoá khoảng trắng; áp giới hạn số từ/số.",
+  "bandNote": "Điểm /40 dùng để tự luyện; không phải điểm IELTS chính thức."
+ },
+ "source": {
+  "answerKey": "đáp án của đề do Ms Hiền biên soạn",
+  "authoring": "Đề, bài nghe và đáp án do Ms Hiền biên soạn theo dạng bài IELTS/Cambridge; không sao chép đề Cambridge.",
+  "audio": "Giọng đọc tổng hợp (Piper, giọng Anh-Anh). Mốc thời gian lấy trực tiếp khi dựng audio.",
+  "answerCrosschecks": [],
+  "corrections": [],
+  "reviewDate": "2026-12-03",
+  "limitations": [
+   "Giọng đọc là giọng máy; tốc độ và ngữ điệu có thể khác bài thi thật."
+  ]
+ }
+}

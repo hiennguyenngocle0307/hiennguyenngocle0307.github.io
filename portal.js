@@ -3,7 +3,7 @@ import {esc,$,download,dateLabel,heading,learningData} from './portal-utils.js';
 import {renderMindset} from './mindset-view.js';
 import {renderVocabulary} from './vocabulary-view.js';
 import {renderTyping} from './typing-view.js';
-import {renderExamRoom} from './exam-room.js?v=20261203-listening';
+import {renderExamRoom} from './exam-room.js?v=20261203-mhlisten';
 import {renderSpeakingVocabulary} from './speaking-vocabulary-view.js';
 import {renderLearningLab} from './learning-lab.js';
 import {AVATARS,getAvatar,avatarPortrait} from './hita-core.js';
