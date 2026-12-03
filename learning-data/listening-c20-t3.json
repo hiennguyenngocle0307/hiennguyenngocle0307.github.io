@@ -1,0 +1,2901 @@
+{
+ "id": "c20-t3-listening",
+ "book": 20,
+ "test": 3,
+ "title": "Cambridge 20 · Listening Test 3",
+ "totalMarks": 40,
+ "parts": [
+  {
+   "part": 1,
+   "title": "Moving into a rented house",
+   "audio": "https://ms-hien-audio-delivery.hiennguyenngocle0307.chatgpt.site/audio/c20-t3-p1.mp3",
+   "transcript": [
+    {
+     "text": "Good morning Hi, this is Michelin Meyer.",
+     "start": 100.72,
+     "end": 104.28,
+     "alignmentConfidence": 0.86
+    },
+    {
+     "text": "I'm renting your house on Archwood Avenue.",
+     "start": 104.62,
+     "end": 107.0,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I'm due to move in next week.",
+     "start": 107.3,
+     "end": 109.34,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Oh, yes.",
+     "start": 109.72,
+     "end": 110.48,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Hello, Ms.",
+     "start": 110.45,
+     "end": 110.91,
+     "alignmentConfidence": 0.0
+    },
+    {
+     "text": "Meyer.",
+     "start": 110.88,
+     "end": 111.5,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "What can I do for you?",
+     "start": 111.68,
+     "end": 113.14,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "When I viewed the house, I told you I'll most probably need to rent some furniture, at least until I know whether my temporary work contract is going to be made permanent.",
+     "start": 113.32,
+     "end": 123.06,
+     "alignmentConfidence": 0.94
+    },
+    {
+     "text": "Yes, of course.",
+     "start": 122.82,
+     "end": 124.66,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I remember.",
+     "start": 124.58,
+     "end": 125.54,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And I said I could give you some information about furniture rental companies in the city.",
+     "start": 125.74,
+     "end": 130.86,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That's right.",
+     "start": 131.18,
+     "end": 132.0,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, the biggest company is called Peak Rentals.",
+     "start": 132.42,
+     "end": 135.73,
+     "alignmentConfidence": 0.88
+    },
+    {
+     "text": "I've recommended them to other people and have always heard positive reports about them.",
+     "start": 136.08,
+     "end": 140.6,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Could you give me an idea of their costs?",
+     "start": 140.5,
+     "end": 143.46,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sure.",
+     "start": 143.92,
+     "end": 144.6,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I actually have one of their brochures here.",
+     "start": 144.96,
+     "end": 147.5,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It says the monthly price per room starts at $105 and goes up to $239.",
+     "start": 147.26,
+     "end": 154.88,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That depends on which rooms you need furniture for, of course.",
+     "start": 155.84,
+     "end": 159.82,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sure.",
+     "start": 159.9,
+     "end": 160.5,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It's just to get a general idea of how much it's going to cost.",
+     "start": 160.5,
+     "end": 164.7,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And you said you had some positive feedback about this company?",
+     "start": 165.06,
+     "end": 169.18,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yes.",
+     "start": 169.58,
+     "end": 170.3,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "People have mentioned that the furniture from Peak Rentals is more modern than any of the other companies.",
+     "start": 170.64,
+     "end": 176.46,
+     "alignmentConfidence": 0.94
+    },
+    {
+     "text": "And also, once you place an order, the furniture will be delivered to you in just one or two days.",
+     "start": 176.22,
+     "end": 183.74,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That would be really helpful.",
+     "start": 184.12,
+     "end": 185.7,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Oh, and the brochure says that there's a special offer at the moment.",
+     "start": 186.36,
+     "end": 190.9,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "If you rent living room furniture, I believe that's a set of chairs and a TV table, you'll also get a lamp at no extra cost.",
+     "start": 191.12,
+     "end": 200.58,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Okay, but you know, that price range you gave is more than I was hoping to pay.",
+     "start": 200.34,
+     "end": 207.0,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Then you could try Aaron and Oliver.",
+     "start": 207.5,
+     "end": 210.1,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sorry, what and Oliver?",
+     "start": 209.92,
+     "end": 213.4,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Aaron, double A-R-O-N OK,",
+     "start": 213.78,
+     "end": 217.81,
+     "alignmentConfidence": 0.86
+    },
+    {
+     "text": "are they cheaper I say they are a mid company But if you chose them you need to be aware that they charge an extra 12 every month in case of damage Oh,",
+     "start": 218.58,
+     "end": 230.32,
+     "alignmentConfidence": 0.91
+    },
+    {
+     "text": "I see.",
+     "start": 230.66,
+     "end": 231.66,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I'd have to do the math carefully then.",
+     "start": 232.06,
+     "end": 234.46,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Right.",
+     "start": 234.3,
+     "end": 235.06,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But one helpful thing is that they also do cleaning for customers.",
+     "start": 235.46,
+     "end": 239.62,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "For the furniture?",
+     "start": 239.78,
+     "end": 240.82,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "For the house.",
+     "start": 241.46,
+     "end": 242.52,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Oh, I see.",
+     "start": 242.7,
+     "end": 243.72,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I probably won't need that.",
+     "start": 243.8,
+     "end": 245.72,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "There's another company called Large Furniture.",
+     "start": 296.42,
+     "end": 300.16,
+     "alignmentConfidence": 0.6
+    },
+    {
+     "text": "It's quite new and it has the lowest prices in town.",
+     "start": 300.68,
+     "end": 304.34,
+     "alignmentConfidence": 0.6
+    },
+    {
+     "text": "That's for both furniture and also electronic equipment.",
+     "start": 304.56,
+     "end": 308.34,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, that would be good.",
+     "start": 308.66,
+     "end": 310.4,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I'm not bringing much with me, and I won't have much time to go shopping after I start my job.",
+     "start": 310.82,
+     "end": 317.38,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "There are two things you need to know about large furniture.",
+     "start": 317.84,
+     "end": 321.44,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "First of all you have to take out insurance on the furniture and you need to organize that yourself That wouldn't be too hard.",
+     "start": 322.16,
+     "end": 329.74,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Also you can take out a contract for less than six months but I figure that might not be a problem for you.",
+     "start": 330.1,
+     "end": 337.7,
+     "alignmentConfidence": 0.96
+    },
+    {
+     "text": "You're renting the house for 12 months after all, aren't you?",
+     "start": 337.7,
+     "end": 341.26,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yes, okay.",
+     "start": 341.58,
+     "end": 343.34,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, I...",
+     "start": 343.64,
+     "end": 344.49,
+     "alignmentConfidence": 0.5
+    },
+    {
+     "text": "Sorry to interrupt.",
+     "start": 344.34,
+     "end": 345.28,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I just thought of another furniture rental company.",
+     "start": 345.84,
+     "end": 348.48,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It's called Space Rentals, and it's located very near to the house.",
+     "start": 348.66,
+     "end": 353.64,
+     "alignmentConfidence": 0.92
+    },
+    {
+     "text": "Okay.",
+     "start": 353.52,
+     "end": 354.34,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I don't have any information about their charges, so it's best to use their app to find out what it would cost you to use them.",
+     "start": 354.1,
+     "end": 363.36,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Okay, thanks.",
+     "start": 363.56,
+     "end": 364.66,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I'll do that.",
+     "start": 364.72,
+     "end": 366.12,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "One good thing about that company is that if you don't like the furniture once it's delivered, you can request exchanges, as long as you do that within a week of receiving it.",
+     "start": 366.1,
+     "end": 376.52,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That sounds really great.",
+     "start": 376.4,
+     "end": 378.9,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Okay, well, thanks very much.",
+     "start": 379.26,
+     "end": 382.18,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That's so helpful",
+     "start": 382.1,
+     "end": 383.4,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "existing-alignment",
+    "timestampStatus": "automated-not-manually-verified",
+    "note": "Mốc nghe được căn tự động từ kho dictation; có thể lệch vài giây hoặc gộp nhiều lượt thoại."
+   },
+   "groups": [
+    {
+     "id": "c20-t3-p1-g1",
+     "instruction": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "title": "Furniture rental companies",
+     "layout": "table",
+     "table": {
+      "columns": [
+       "Name of company",
+       "Information about costs",
+       "Additional notes"
+      ],
+      "rows": [
+       [
+        "Peak Rentals",
+        "Prices range from $105 to ${{1}} per room per month",
+        "The furniture is very {{2}}\nDelivers in 1–2 days\nSpecial offer: free {{3}} with every living room set"
+       ],
+       [
+        "{{4}} and Oliver",
+        "Mid-range prices\n12% monthly fee for {{5}}",
+        "Also offers a cleaning service"
+       ],
+       [
+        "Larch Furniture",
+        "Offers cheapest prices for renting furniture and {{6}} items",
+        "Must have own {{7}}\nMinimum contract length: six months"
+       ],
+       [
+        "{{8}} Rentals",
+        "See the {{9}} for the most up-to-date prices",
+        "{{10}} are allowed within 7 days of delivery"
+       ]
+      ]
+     },
+     "questions": [
+      {
+       "id": "c20-t3-q1",
+       "numbers": [
+        1
+       ],
+       "type": "completion",
+       "text": "Peak Rentals: prices range from $105 to ${{1}} per room per month.",
+       "key": [
+        "239"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “239”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 17,
+         "text": "It says the monthly price per room starts at $105 and goes up to $239.",
+         "start": 147.26,
+         "end": 154.88,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q2",
+       "numbers": [
+        2
+       ],
+       "type": "completion",
+       "text": "Peak Rentals: the furniture is very {{2}}.",
+       "key": [
+        "modern"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “modern”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 23,
+         "text": "People have mentioned that the furniture from Peak Rentals is more modern than any of the other companies.",
+         "start": 170.64,
+         "end": 176.46,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q3",
+       "numbers": [
+        3
+       ],
+       "type": "completion",
+       "text": "Peak Rentals special offer: free {{3}} with every living room set.",
+       "key": [
+        "lamp"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “lamp”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 27,
+         "text": "If you rent living room furniture, I believe that's a set of chairs and a TV table, you'll also get a lamp at no extra cost.",
+         "start": 191.12,
+         "end": 200.58,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q4",
+       "numbers": [
+        4
+       ],
+       "type": "completion",
+       "text": "{{4}} and Oliver",
+       "key": [
+        "Aaron"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “Aaron”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 29,
+         "text": "Then you could try Aaron and Oliver.",
+         "start": 207.5,
+         "end": 210.1,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q5",
+       "numbers": [
+        5
+       ],
+       "type": "completion",
+       "text": "{{4}} and Oliver: 12% monthly fee for {{5}}.",
+       "key": [
+        "damage"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “damage”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 32,
+         "text": "are they cheaper I say they are a mid company But if you chose them you need to be aware that they charge an extra 12 every month in case of damage Oh,",
+         "start": 218.58,
+         "end": 230.32,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q6",
+       "numbers": [
+        6
+       ],
+       "type": "completion",
+       "text": "Larch Furniture: cheapest prices for renting furniture and {{6}} items.",
+       "key": [
+        "electronic"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “electronic”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 43,
+         "text": "That's for both furniture and also electronic equipment.",
+         "start": 304.56,
+         "end": 308.34,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q7",
+       "numbers": [
+        7
+       ],
+       "type": "completion",
+       "text": "Larch Furniture: must have own {{7}}.",
+       "key": [
+        "insurance"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “insurance”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 47,
+         "text": "First of all you have to take out insurance on the furniture and you need to organize that yourself That wouldn't be too hard.",
+         "start": 322.16,
+         "end": 329.74,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q8",
+       "numbers": [
+        8
+       ],
+       "type": "completion",
+       "text": "{{8}} Rentals",
+       "key": [
+        "Space"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “Space”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 54,
+         "text": "It's called Space Rentals, and it's located very near to the house.",
+         "start": 348.66,
+         "end": 353.64,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q9",
+       "numbers": [
+        9
+       ],
+       "type": "completion",
+       "text": "{{8}} Rentals: see the {{9}} for the most up-to-date prices.",
+       "key": [
+        "app"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “app”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 56,
+         "text": "I don't have any information about their charges, so it's best to use their app to find out what it would cost you to use them.",
+         "start": 354.1,
+         "end": 363.36,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q10",
+       "numbers": [
+        10
+       ],
+       "type": "completion",
+       "text": "{{8}} Rentals: {{10}} are allowed within 7 days of delivery.",
+       "key": [
+        "exchanges"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “exchanges”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 59,
+         "text": "One good thing about that company is that if you don't like the furniture once it's delivered, you can request exchanges, as long as you do that within a week of receiving it.",
+         "start": 366.1,
+         "end": 376.52,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Archaeology at Bidcuster",
+   "audio": "https://ms-hien-audio-delivery.hiennguyenngocle0307.chatgpt.site/audio/c20-t3-p2.mp3",
+   "transcript": [
+    {
+     "text": "Hello, I'm Hayden.",
+     "start": 79.38,
+     "end": 80.84,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I'm one of the archaeologists investigating the site here at Bidcuster.",
+     "start": 81.26,
+     "end": 85.52,
+     "alignmentConfidence": 0.91
+    },
+    {
+     "text": "This is the third summer for this community project, and most of the people digging here are volunteers.",
+     "start": 85.86,
+     "end": 92.6,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I'm a full-time archaeologist for the town council, but I was asked to join the project by NHA, a charity which sets up projects like this up and down the country.",
+     "start": 93.48,
+     "end": 104.44,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "As you can see, we're next to Bidcaster Castle, which is great because the owners let us use their facilities.",
+     "start": 105.02,
+     "end": 111.96,
+     "alignmentConfidence": 0.95
+    },
+    {
+     "text": "So, how did we get to where we are today?",
+     "start": 112.52,
+     "end": 116.26,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Many archaeology projects happen when an ancient object is found, and in our case that object was a gold coin.",
+     "start": 116.94,
+     "end": 125.54,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Coins are often found by people using metal detectors to look for things buried in the ground or coins are uncovered when wild animals like rabbits have been digging tunnels.",
+     "start": 126.46,
+     "end": 138.28,
+     "alignmentConfidence": 0.97
+    },
+    {
+     "text": "Here, a walker found it on the ground after a rainstorm washed away some of the earth and sand.",
+     "start": 138.8,
+     "end": 145.8,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "When the story of the gold coin hit the news, Peter Swift, an amateur historian, contacted me to say he believed there had been a village on this site, centuries before the castle was built.",
+     "start": 146.98,
+     "end": 160.36,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Just by chance, the team found some old maps and documents in our library,",
+     "start": 161.18,
+     "end": 166.38,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "which showed 500-year-old drawings of ruined buildings on the grassy area between the outer stone walls of the castle and the river.",
+     "start": 166.6,
+     "end": 176.54,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We knew then we were onto something.",
+     "start": 177.08,
+     "end": 179.74,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Over the three summers the team has been here, we've found the remains of several buildings, and more broken pots than you can count.",
+     "start": 180.8,
+     "end": 189.4,
+     "alignmentConfidence": 0.96
+    },
+    {
+     "text": "Normally you'd expect to find brooches and other jewellery, but we're still waiting to uncover any such items.",
+     "start": 190.26,
+     "end": 197.38,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The people who once lived here were skilled at making tools from animal bones, as you'll see when you visit the exhibition.",
+     "start": 198.26,
+     "end": 205.76,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Besides the discovery of the village, we've also found evidence of human activity on the other side of the river.",
+     "start": 207.06,
+     "end": 214.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "No other houses or huts so far, but we can see the borders of an ancient field system.",
+     "start": 214.66,
+     "end": 221.26,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "At one point we found a long wall and thought it was an ancient palace, but it turned out to be a modern wall.",
+     "start": 221.02,
+     "end": 229.2,
+     "alignmentConfidence": 0.92
+    },
+    {
+     "text": "This summer's work will end soon, but we'll be back next summer.",
+     "start": 230.04,
+     "end": 234.44,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In the meantime, we're putting on a series of guided tours for school groups this autumn.",
+     "start": 235.04,
+     "end": 241.26,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Oh, and maybe you saw the TV documentary about our project.",
+     "start": 241.76,
+     "end": 246.28,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That suggests the objects we've found are going to the town's museum, but we don't know that for sure yet.",
+     "start": 246.04,
+     "end": 254.34,
+     "alignmentConfidence": 0.95
+    },
+    {
+     "text": "When you enter the site, please make sure you keep to the paths at all times.",
+     "start": 301.14,
+     "end": 306.6,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "There are a few other things. The that I want to mention,",
+     "start": 307.14,
+     "end": 312.84,
+     "alignmentConfidence": 0.63
+    },
+    {
+     "text": "Take a look at the map.",
+     "start": 313.56,
+     "end": 314.94,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Our present location is marked at the bottom.",
+     "start": 315.46,
+     "end": 318.56,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "This year, we've identified the foundations of an ancient bridge, and it's really exciting today because a team of divers are in the river searching for lost objects.",
+     "start": 319.62,
+     "end": 331.32,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "To reach the bridge, take the main path ahead of you, go straight on, and keep going till the path bends to the left.",
+     "start": 332.28,
+     "end": 341.28,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "You'll see a smaller track leading off to the right.",
+     "start": 341.22,
+     "end": 345.76,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Follow that to take you to the river, where the divers are.",
+     "start": 346.16,
+     "end": 350.0,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "You might be interested to see the rubbish pit.",
+     "start": 350.88,
+     "end": 353.78,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "This is very near the castle walls in the north-west corner of the site.",
+     "start": 353.98,
+     "end": 359.16,
+     "alignmentConfidence": 0.87
+    },
+    {
+     "text": "It actually dates to the time of the castle and not the ancient village.",
+     "start": 359.8,
+     "end": 364.36,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We found oyster shells and fish bones, and we assumed they were thrown from the castle kitchen above.",
+     "start": 364.94,
+     "end": 372.47,
+     "alignmentConfidence": 0.94
+    },
+    {
+     "text": "One area we excavated in the first summer uncovered the site of a meeting hall.",
+     "start": 373.57,
+     "end": 378.99,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We knew it was an important building because it had two rows of post holes, deep enough to support a large roof.",
+     "start": 379.59,
+     "end": 387.63,
+     "alignmentConfidence": 0.91
+    },
+    {
+     "text": "It is the largest structure in the central area of the site next to the current excavation area.",
+     "start": 387.66,
+     "end": 394.75,
+     "alignmentConfidence": 0.89
+    },
+    {
+     "text": "Last year we discovered a fish pond in the ancient village.",
+     "start": 395.43,
+     "end": 399.41,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Normally these were beside a river.",
+     "start": 400.11,
+     "end": 402.17,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The pond here is further away, but it's possible the river has moved slightly.",
+     "start": 402.67,
+     "end": 408.37,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anyway, to get there from here, you turn right at the first information board you come to and follow the path into the trees.",
+     "start": 409.09,
+     "end": 418.69,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Before you come out of the trees, you'll see it on your right.",
+     "start": 419.43,
+     "end": 423.29,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "If you reach the river, you've gone too far.",
+     "start": 423.05,
+     "end": 427.65,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So, does anyone have...",
+     "start": 428.35,
+     "end": 430.19,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "existing-alignment",
+    "timestampStatus": "automated-not-manually-verified",
+    "note": "Mốc nghe được căn tự động từ kho dictation; có thể lệch vài giây hoặc gộp nhiều lượt thoại."
+   },
+   "groups": [
+    {
+     "id": "c20-t3-p2-g1",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "Bidcaster archaeological dig",
+     "questions": [
+      {
+       "id": "c20-t3-q11",
+       "numbers": [
+        11
+       ],
+       "type": "single",
+       "text": "Who was responsible for starting the community project?",
+       "key": "B",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "the castle owners"
+        },
+        {
+         "key": "B",
+         "text": "a national charity"
+        },
+        {
+         "key": "C",
+         "text": "the local council"
+        }
+       ],
+       "why": "Đáp án B (a national charity). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "I'm a full-time archaeologist for the town council, but I was asked to join the project by NHA, a charity which sets up projects like this up and down the country.",
+         "start": 93.48,
+         "end": 104.44,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q12",
+       "numbers": [
+        12
+       ],
+       "type": "single",
+       "text": "How was the gold coin found?",
+       "key": "A",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "Heavy rain had removed some of the soil."
+        },
+        {
+         "key": "B",
+         "text": "The ground was dug up by wild rabbits."
+        },
+        {
+         "key": "C",
+         "text": "A person with a metal detector searched the area."
+        }
+       ],
+       "why": "Đáp án A (Heavy rain had removed some of the soil.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 6,
+         "text": "Many archaeology projects happen when an ancient object is found, and in our case that object was a gold coin.",
+         "start": 116.94,
+         "end": 125.54,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q13",
+       "numbers": [
+        13
+       ],
+       "type": "single",
+       "text": "What led the archaeologists to believe there was an ancient village on this site?",
+       "key": "A",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "the lucky discovery of old records"
+        },
+        {
+         "key": "B",
+         "text": "the bases of several structures visible in the grass"
+        },
+        {
+         "key": "C",
+         "text": "the unusual stones found near the castle"
+        }
+       ],
+       "why": "Đáp án A (the lucky discovery of old records). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 16,
+         "text": "Besides the discovery of the village, we've also found evidence of human activity on the other side of the river.",
+         "start": 207.06,
+         "end": 214.24,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q14",
+       "numbers": [
+        14
+       ],
+       "type": "single",
+       "text": "What are the team still hoping to find?",
+       "key": "C",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "everyday pottery"
+        },
+        {
+         "key": "B",
+         "text": "animal bones"
+        },
+        {
+         "key": "C",
+         "text": "pieces of jewellery"
+        }
+       ],
+       "why": "Đáp án C (pieces of jewellery). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 14,
+         "text": "Normally you'd expect to find brooches and other jewellery, but we're still waiting to uncover any such items.",
+         "start": 190.26,
+         "end": 197.38,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q15",
+       "numbers": [
+        15
+       ],
+       "type": "single",
+       "text": "What was found on the other side of the river to the castle?",
+       "key": "B",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "the remains of a large palace"
+        },
+        {
+         "key": "B",
+         "text": "the outline of fields"
+        },
+        {
+         "key": "C",
+         "text": "a number of small huts"
+        }
+       ],
+       "why": "Đáp án B (the outline of fields). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 16,
+         "text": "Besides the discovery of the village, we've also found evidence of human activity on the other side of the river.",
+         "start": 207.06,
+         "end": 214.24,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q16",
+       "numbers": [
+        16
+       ],
+       "type": "single",
+       "text": "What do the team plan to do after work ends this summer?",
+       "key": "C",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "prepare a display for a museum"
+        },
+        {
+         "key": "B",
+         "text": "take part in a television programme"
+        },
+        {
+         "key": "C",
+         "text": "start to organise school visits"
+        }
+       ],
+       "why": "Đáp án C (start to organise school visits). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    },
+    {
+     "id": "c20-t3-p2-g2",
+     "instruction": "Label the map below. Choose the correct letter, A–G, for Questions 17–20.",
+     "title": "Bidcaster Archaeological Dig · map",
+     "image": "/exam-media/cam20-t3-listening-map.png",
+     "imageAlt": "Bản đồ Bidcaster Archaeological Dig với các vị trí A–G",
+     "questions": [
+      {
+       "id": "c20-t3-q17",
+       "numbers": [
+        17
+       ],
+       "type": "single",
+       "text": "bridge foundations",
+       "key": "B",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "A"
+        },
+        {
+         "key": "B",
+         "text": "B"
+        },
+        {
+         "key": "C",
+         "text": "C"
+        },
+        {
+         "key": "D",
+         "text": "D"
+        },
+        {
+         "key": "E",
+         "text": "E"
+        },
+        {
+         "key": "F",
+         "text": "F"
+        },
+        {
+         "key": "G",
+         "text": "G"
+        }
+       ],
+       "why": "Đáp án B (B). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 27,
+         "text": "This year, we've identified the foundations of an ancient bridge, and it's really exciting today because a team of divers are in the river searching for lost objects.",
+         "start": 319.62,
+         "end": 331.32,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q18",
+       "numbers": [
+        18
+       ],
+       "type": "single",
+       "text": "rubbish pit",
+       "key": "A",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "A"
+        },
+        {
+         "key": "B",
+         "text": "B"
+        },
+        {
+         "key": "C",
+         "text": "C"
+        },
+        {
+         "key": "D",
+         "text": "D"
+        },
+        {
+         "key": "E",
+         "text": "E"
+        },
+        {
+         "key": "F",
+         "text": "F"
+        },
+        {
+         "key": "G",
+         "text": "G"
+        }
+       ],
+       "why": "Đáp án A (A). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 31,
+         "text": "You might be interested to see the rubbish pit.",
+         "start": 350.88,
+         "end": 353.78,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q19",
+       "numbers": [
+        19
+       ],
+       "type": "single",
+       "text": "meeting hall",
+       "key": "G",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "A"
+        },
+        {
+         "key": "B",
+         "text": "B"
+        },
+        {
+         "key": "C",
+         "text": "C"
+        },
+        {
+         "key": "D",
+         "text": "D"
+        },
+        {
+         "key": "E",
+         "text": "E"
+        },
+        {
+         "key": "F",
+         "text": "F"
+        },
+        {
+         "key": "G",
+         "text": "G"
+        }
+       ],
+       "why": "Đáp án G (G). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 35,
+         "text": "One area we excavated in the first summer uncovered the site of a meeting hall.",
+         "start": 373.57,
+         "end": 378.99,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q20",
+       "numbers": [
+        20
+       ],
+       "type": "single",
+       "text": "fish pond",
+       "key": "E",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "A"
+        },
+        {
+         "key": "B",
+         "text": "B"
+        },
+        {
+         "key": "C",
+         "text": "C"
+        },
+        {
+         "key": "D",
+         "text": "D"
+        },
+        {
+         "key": "E",
+         "text": "E"
+        },
+        {
+         "key": "F",
+         "text": "F"
+        },
+        {
+         "key": "G",
+         "text": "G"
+        }
+       ],
+       "why": "Đáp án E (E). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 38,
+         "text": "Last year we discovered a fish pond in the ancient village.",
+         "start": 395.43,
+         "end": 399.41,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Theatre programmes",
+   "audio": "https://ms-hien-audio-delivery.hiennguyenngocle0307.chatgpt.site/audio/c20-t3-p3.mp3",
+   "transcript": [
+    {
+     "text": "So, Finn, I've done as much as I can for our project on theatre programmes.",
+     "start": 73.57,
+     "end": 78.73,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "How's your research coming along?",
+     "start": 79.01,
+     "end": 81.05,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Maya,",
+     "start": 81.16,
+     "end": 82.17,
+     "alignmentConfidence": 0.5
+    },
+    {
+     "text": "I didn't know theatre programmes are called playbills in the USA till I started looking into the topic.",
+     "start": 82.83,
+     "end": 89.05,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Even though I struggled to find many useful websites, I'm glad we picked this subject.",
+     "start": 89.67,
+     "end": 95.03,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "No one else on the course is doing the same as us, although it is one of the research areas of the module convener.",
+     "start": 95.51,
+     "end": 102.03,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That might actually put some people off.",
+     "start": 101.93,
+     "end": 104.59,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I suppose so.",
+     "start": 104.35,
+     "end": 106.51,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anyway I hadn't realised there are actually companies specialising in creating theatre programmes Yes they are quite common nowadays.",
+     "start": 106.43,
+     "end": 114.47,
+     "alignmentConfidence": 0.84
+    },
+    {
+     "text": "Contrary to what many people think, theatres don’t hire people to do the programmes.",
+     "start": 115.01,
+     "end": 120.05,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In fact, companies buy the rights to publish programmes on the theatre's behalf and then make their money selling advertising space within the programme booklet.",
+     "start": 120.31,
+     "end": 129.85,
+     "alignmentConfidence": 0.96
+    },
+    {
+     "text": "It must be easier for theatres to do it that way.",
+     "start": 129.93,
+     "end": 132.69,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yes.",
+     "start": 132.45,
+     "end": 133.29,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I remember reading something about programmes in early British theatre.",
+     "start": 133.95,
+     "end": 138.13,
+     "alignmentConfidence": 0.9
+    },
+    {
+     "text": "It said that the cast was always very important.",
+     "start": 138.21,
+     "end": 141.53,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yeah, audiences were very familiar with leading actors and big names would draw huge crowds.",
+     "start": 141.69,
+     "end": 148.33,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But I hadn't realised that if the programme named a famous actor, that's who the public expected to perform.",
+     "start": 148.37,
+     "end": 155.19,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And if that didn't happen, people accused the theatre of breaking their agreement with the audience.",
+     "start": 155.35,
+     "end": 160.85,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "They would demand refunds and if they didn't get them, there were riots.",
+     "start": 160.61,
+     "end": 165.83,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Outrageous!",
+     "start": 166.25,
+     "end": 167.17,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "had never happened now.",
+     "start": 167.49,
+     "end": 169.35,
+     "alignmentConfidence": 0.5
+    },
+    {
+     "text": "No, people are too polite, even when they're disappointed if the star of the show misses a performance.",
+     "start": 169.13,
+     "end": 175.49,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We should definitely include that information about early audiences in our project.",
+     "start": 175.89,
+     "end": 180.63,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I also think it's important to mention that lots of ordinary people at that time were illiterate, so theatre programmes were of limited value in advertising plays.",
+     "start": 180.89,
+     "end": 191.55,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "When a company of actors arrived in a town, they'd parade around the streets in their costumes, beating drums and announcing their upcoming performances.",
+     "start": 191.95,
+     "end": 200.81,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Interesting.",
+     "start": 201.45,
+     "end": 201.91,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I couldn't imagine that happening now either.",
+     "start": 202.35,
+     "end": 204.77,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "There's also an interesting comparison to make between 18th and 19th century programmes.",
+     "start": 205.87,
+     "end": 211.79,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Wasn't it in the 19th century that theatre programmes started to resemble programs today Yes and unlike programs from the 18th century they always used colour And there was a greater variety of designs.",
+     "start": 212.15,
+     "end": 226.73,
+     "alignmentConfidence": 0.94
+    },
+    {
+     "text": "But personally I think 18th century programmes were superior because they told the theatregoers so many things, including about the actors.",
+     "start": 227.37,
+     "end": 237.05,
+     "alignmentConfidence": 0.95
+    },
+    {
+     "text": "And about the writer, the plot and sometimes the history of the play.",
+     "start": 236.81,
+     "end": 242.63,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That's right.",
+     "start": 242.43,
+     "end": 243.67,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "What should we say about theatre programmes in the 20th century?",
+     "start": 244.13,
+     "end": 247.91,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I reckon the most important thing is the dramatic change they underwent during World War II.",
+     "start": 248.17,
+     "end": 254.41,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "When the government imposed restrictions on the use of paper.",
+     "start": 254.33,
+     "end": 257.57,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yeah, but that was only in the UK.",
+     "start": 257.77,
+     "end": 260.63,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In the USA, programmes, or rather playbills, continued to be published in the same format.",
+     "start": 260.39,
+     "end": 268.05,
+     "alignmentConfidence": 0.93
+    },
+    {
+     "text": "While here in the UK, programmes became merely a single sheet of paper folded to create four pages for text.",
+     "start": 268.15,
+     "end": 275.81,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "What I don't really get is that after the war they didn't go back to being more than one sheet or change in any way for over 25 years.",
+     "start": 276.63,
+     "end": 286.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I know there were paper shortages after the war, but only for five or ten years.",
+     "start": 286.23,
+     "end": 292.43,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Strange.",
+     "start": 304.89,
+     "end": 305.14,
+     "alignmentConfidence": 0.0
+    },
+    {
+     "text": "I got some pictures of programmes we could include on the slides for our presentation.",
+     "start": 317.6,
+     "end": 334.62,
+     "alignmentConfidence": 0.93
+    },
+    {
+     "text": "I've found a couple toomaya.",
+     "start": 334.87,
+     "end": 336.93,
+     "alignmentConfidence": 0.5
+    },
+    {
+     "text": "Let go through and see what we think Um oh this is an old one for a play called Ruey Blass Never heard of that.",
+     "start": 337.06,
+     "end": 347.22,
+     "alignmentConfidence": 0.88
+    },
+    {
+     "text": "But the programme looks very decorative.",
+     "start": 347.42,
+     "end": 349.62,
+     "alignmentConfidence": 0.83
+    },
+    {
+     "text": "Good enough to put in a frame on the wall.",
+     "start": 349.98,
+     "end": 352.4,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The images are just beautiful.",
+     "start": 352.62,
+     "end": 354.26,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Finn, what did you find?",
+     "start": 355.08,
+     "end": 356.78,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I've got some pages from a programme for Man of La Mancha.",
+     "start": 357.04,
+     "end": 360.9,
+     "alignmentConfidence": 0.92
+    },
+    {
+     "text": "I thought this was a good programme to show, not because of the pictures, but because it contains articles written by members of the theatre company,",
+     "start": 361.38,
+     "end": 369.98,
+     "alignmentConfidence": 0.96
+    },
+    {
+     "text": "so we can learn how the production was created and the thoughts and feelings of the cast.",
+     "start": 370.46,
+     "end": 376.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Good.",
+     "start": 376.18,
+     "end": 376.84,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I've got a copy of a programme that's now in a museum.",
+     "start": 377.24,
+     "end": 380.66,
+     "alignmentConfidence": 0.92
+    },
+    {
+     "text": "It's for The Tragedy of Jane Shore and it's said to be the earliest surviving document to have been printed on Australia's first printing press Fantastic!",
+     "start": 381.2,
+     "end": 391.46,
+     "alignmentConfidence": 0.96
+    },
+    {
+     "text": "Another programme to talk about is for The Sailors Festival.",
+     "start": 392.0,
+     "end": 396.42,
+     "alignmentConfidence": 0.9
+    },
+    {
+     "text": "It comes from the British Library's digitised collection of programmes that was started a few years ago.",
+     "start": 396.94,
+     "end": 402.78,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It already comprises over 200, programmes which is amazing!",
+     "start": 403.0,
+     "end": 408.8,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Huh.",
+     "start": 409.4,
+     "end": 409.65,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Wish I'd known about it while I was doing my research.",
+     "start": 409.68,
+     "end": 412.44,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "existing-alignment",
+    "timestampStatus": "automated-not-manually-verified",
+    "note": "Mốc nghe được căn tự động từ kho dictation; có thể lệch vài giây hoặc gộp nhiều lượt thoại."
+   },
+   "groups": [
+    {
+     "id": "c20-t3-p3-g1",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "Theatre programmes",
+     "questions": [
+      {
+       "id": "c20-t3-q21",
+       "numbers": [
+        21
+       ],
+       "type": "single",
+       "text": "Finn was pleased to discover that their topic",
+       "key": "B",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "was not familiar to their module leader."
+        },
+        {
+         "key": "B",
+         "text": "had not been chosen by other students."
+        },
+        {
+         "key": "C",
+         "text": "did not prove to be difficult to research."
+        }
+       ],
+       "why": "Đáp án B (had not been chosen by other students.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q22",
+       "numbers": [
+        22
+       ],
+       "type": "single",
+       "text": "Maya says a mistaken belief about theatre programmes is that",
+       "key": "A",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "theatres pay companies to produce them."
+        },
+        {
+         "key": "B",
+         "text": "few theatre-goers buy them nowadays."
+        },
+        {
+         "key": "C",
+         "text": "they contain far more adverts than previously."
+        }
+       ],
+       "why": "Đáp án A (theatres pay companies to produce them.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "Anyway I hadn't realised there are actually companies specialising in creating theatre programmes Yes they are quite common nowadays.",
+         "start": 106.43,
+         "end": 114.47,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q23",
+       "numbers": [
+        23
+       ],
+       "type": "single",
+       "text": "Finn was surprised that, in early British theatre, programmes",
+       "key": "C",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "were difficult for audiences to obtain."
+        },
+        {
+         "key": "B",
+         "text": "were given out free of charge."
+        },
+        {
+         "key": "C",
+         "text": "were seen as a kind of contract."
+        }
+       ],
+       "why": "Đáp án C (were seen as a kind of contract.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 13,
+         "text": "I remember reading something about programmes in early British theatre.",
+         "start": 133.95,
+         "end": 138.13,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q24",
+       "numbers": [
+        24
+       ],
+       "type": "single",
+       "text": "Maya feels their project should include an explanation of why companies of actors",
+       "key": "A",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "promoted their own plays."
+        },
+        {
+         "key": "B",
+         "text": "performed plays outdoors."
+        },
+        {
+         "key": "C",
+         "text": "had to tour with their plays."
+        }
+       ],
+       "why": "Đáp án A (promoted their own plays.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q25",
+       "numbers": [
+        25
+       ],
+       "type": "single",
+       "text": "Finn and Maya both think that, compared to nineteenth-century programmes, those from the eighteenth century",
+       "key": "C",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "were more original."
+        },
+        {
+         "key": "B",
+         "text": "were more colourful."
+        },
+        {
+         "key": "C",
+         "text": "were more informative."
+        }
+       ],
+       "why": "Đáp án C (were more informative.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q26",
+       "numbers": [
+        26
+       ],
+       "type": "single",
+       "text": "Maya doesn't fully understand why, in the twentieth century,",
+       "key": "B",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "very few theatre programmes were printed in the USA."
+        },
+        {
+         "key": "B",
+         "text": "British theatre programmes failed to develop for so long."
+        },
+        {
+         "key": "C",
+         "text": "theatre programmes in Britain copied fashions from the USA."
+        }
+       ],
+       "why": "Đáp án B (British theatre programmes failed to develop for so long.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 13,
+         "text": "I remember reading something about programmes in early British theatre.",
+         "start": 133.95,
+         "end": 138.13,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    },
+    {
+     "id": "c20-t3-p3-g2",
+     "instruction": "What comment is made about the programme for each of the following shows? Choose FOUR answers from the box, A–F.",
+     "title": "Comments about programmes",
+     "questions": [
+      {
+       "id": "c20-t3-q27",
+       "numbers": [
+        27
+       ],
+       "type": "single",
+       "text": "Ruy Blas",
+       "key": "F",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "Its origin is somewhat controversial."
+        },
+        {
+         "key": "B",
+         "text": "It is historically significant for a country."
+        },
+        {
+         "key": "C",
+         "text": "It was effective at attracting audiences."
+        },
+        {
+         "key": "D",
+         "text": "It is included in a recent project."
+        },
+        {
+         "key": "E",
+         "text": "It contains insights into the show."
+        },
+        {
+         "key": "F",
+         "text": "It resembles an artwork."
+        }
+       ],
+       "why": "Đáp án F (It resembles an artwork.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q28",
+       "numbers": [
+        28
+       ],
+       "type": "single",
+       "text": "Man of La Mancha",
+       "key": "E",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "Its origin is somewhat controversial."
+        },
+        {
+         "key": "B",
+         "text": "It is historically significant for a country."
+        },
+        {
+         "key": "C",
+         "text": "It was effective at attracting audiences."
+        },
+        {
+         "key": "D",
+         "text": "It is included in a recent project."
+        },
+        {
+         "key": "E",
+         "text": "It contains insights into the show."
+        },
+        {
+         "key": "F",
+         "text": "It resembles an artwork."
+        }
+       ],
+       "why": "Đáp án E (It contains insights into the show.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 48,
+         "text": "I've got some pages from a programme for Man of La Mancha.",
+         "start": 357.04,
+         "end": 360.9,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q29",
+       "numbers": [
+        29
+       ],
+       "type": "single",
+       "text": "The Tragedy of Jane Shore",
+       "key": "B",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "Its origin is somewhat controversial."
+        },
+        {
+         "key": "B",
+         "text": "It is historically significant for a country."
+        },
+        {
+         "key": "C",
+         "text": "It was effective at attracting audiences."
+        },
+        {
+         "key": "D",
+         "text": "It is included in a recent project."
+        },
+        {
+         "key": "E",
+         "text": "It contains insights into the show."
+        },
+        {
+         "key": "F",
+         "text": "It resembles an artwork."
+        }
+       ],
+       "why": "Đáp án B (It is historically significant for a country.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 53,
+         "text": "It's for The Tragedy of Jane Shore and it's said to be the earliest surviving document to have been printed on Australia's first printing press Fantastic!",
+         "start": 381.2,
+         "end": 391.46,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q30",
+       "numbers": [
+        30
+       ],
+       "type": "single",
+       "text": "The Sailors' Festival",
+       "key": "D",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "Its origin is somewhat controversial."
+        },
+        {
+         "key": "B",
+         "text": "It is historically significant for a country."
+        },
+        {
+         "key": "C",
+         "text": "It was effective at attracting audiences."
+        },
+        {
+         "key": "D",
+         "text": "It is included in a recent project."
+        },
+        {
+         "key": "E",
+         "text": "It contains insights into the show."
+        },
+        {
+         "key": "F",
+         "text": "It resembles an artwork."
+        }
+       ],
+       "why": "Đáp án D (It is included in a recent project.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 54,
+         "text": "Another programme to talk about is for The Sailors Festival.",
+         "start": 392.0,
+         "end": 396.42,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "title": "Inclusive design",
+   "audio": "https://ms-hien-audio-delivery.hiennguyenngocle0307.chatgpt.site/audio/c20-t3-p4.mp3",
+   "transcript": [
+    {
+     "text": "It's only relatively recently that designers have become aware of the need to be inclusive when designing products.",
+     "start": 70.72,
+     "end": 78.0,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But what does that mean exactly?",
+     "start": 77.76,
+     "end": 80.78,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, it simply means designing products that span economic, social and cultural barriers.",
+     "start": 81.26,
+     "end": 87.86,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It means making sure products are accessible, so that as many different types of people as possible can use them, without any type of adaptation having to be made to the original design.",
+     "start": 88.66,
+     "end": 101.6,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Inclusive design is often linked with universal design, although they are not quite the same thing.",
+     "start": 102.5,
+     "end": 109.0,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Universal design aims to make products that work for everyone and that includes considering the needs of people who have cognitive difficulties, which can present quite a challenge.",
+     "start": 109.42,
+     "end": 121.06,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Today examples of successful inclusive design can be seen all around us.",
+     "start": 121.94,
+     "end": 127.84,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In workplaces it is common to see desks which can be adjusted to suit people of different heights or for wheelchair users This still isn't always the case, however,",
+     "start": 128.0,
+     "end": 141.08,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "and is one reason why office workers often suffer from back or neck problems.",
+     "start": 140.84,
+     "end": 145.76,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "You'll find another example in the public toilets of countless hotels, airports and offices.",
+     "start": 146.62,
+     "end": 153.66,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Taps that you activate by sensor require no pressing or twisting movements.",
+     "start": 154.54,
+     "end": 160.52,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "These are not only more hygienic, they're also easier for people with dexterity or mobility issues.",
+     "start": 160.92,
+     "end": 168.2,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The tech industry has been criticised in the past for focusing too much on young consumers, but this is changing.",
+     "start": 169.02,
+     "end": 177.74,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Many products are now designed with the elderly in mind.",
+     "start": 178.4,
+     "end": 182.1,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "For example, it's well known that vision declines with age and that we also become worse at distinguishing between similar colours, in particular shades of blue,",
+     "start": 182.74,
+     "end": 195.48,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "which is why software designers rarely create interfaces with this colour.",
+     "start": 195.86,
+     "end": 201.45,
+     "alignmentConfidence": 0.91
+    },
+    {
+     "text": "Motor skills also decline with age and some people have difficulty doing everyday things like picking up a cup or opening a door.",
+     "start": 202.1,
+     "end": 211.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "This can also affect their ability to use a mouse or keyboard.",
+     "start": 211.98,
+     "end": 216.5,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So voice access is now a routine way of making commands.",
+     "start": 216.26,
+     "end": 222.3,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It's worth looking at the problems non-inclusive designs cause when not enough consideration is given to a range of users, as it can have a serious impact on people's lives.",
+     "start": 227.44,
+     "end": 239.88,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Access is one obvious example because it has such a huge impact on disabled people's independence.",
+     "start": 240.86,
+     "end": 248.5,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Not being able to access public transport because buses or trains are not wheelchair means many disabled people can go out unless someone goes with them.",
+     "start": 249.1,
+     "end": 261.88,
+     "alignmentConfidence": 0.96
+    },
+    {
+     "text": "Safety is another issue.",
+     "start": 262.72,
+     "end": 264.48,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Inexplicably, most cars are still crash-tested using a dummy based on an average-sized male.",
+     "start": 265.2,
+     "end": 272.38,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "This has safety implications for all women, particularly those who are pregnant, as the seatbelts worn by the dummy are not adapted to accommodate them.",
+     "start": 273.12,
+     "end": 284.38,
+     "alignmentConfidence": 0.96
+    },
+    {
+     "text": "Over the past 100 years, workplaces in the UK have, on the whole, become considerably safer.",
+     "start": 284.78,
+     "end": 292.5,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Employers are legally required to provide well-maintained personal protective equipment, or PPE, anything from goggles to full bodysuits, to workers who need it, free of charge.",
+     "start": 293.46,
+     "end": 306.26,
+     "alignmentConfidence": 0.96
+    },
+    {
+     "text": "But most PPE is designed to fit men.",
+     "start": 306.8,
+     "end": 310.32,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "A recent report found that employers often think that when it comes to female workers, all they need to do to comply with this legal requirement is to buy jackets,",
+     "start": 310.98,
+     "end": 321.5,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "for example, designed for a small man.",
+     "start": 321.58,
+     "end": 324.42,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The problem with this is that women can be tall and still have much smaller shoulders than the average man.",
+     "start": 325.1,
+     "end": 333.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Ill-fitting PPE such as high-vis jackets, vests and body armour can put women at risk.",
+     "start": 333.6,
+     "end": 341.02,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The report found that 95% of women said that their PPE often hampered their work and that this problem was worst in the emergency services. particularly the police.",
+     "start": 341.9,
+     "end": 354.9,
+     "alignmentConfidence": 0.97
+    },
+    {
+     "text": "Another problem is related to comfort at work.",
+     "start": 355.88,
+     "end": 359.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "A very common scenario in offices in summertime is to see women wrapped in blankets or wearing sweaters while the air conditioning is on high.",
+     "start": 359.0,
+     "end": 369.96,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Meanwhile, the men are in shorts and T-shirts.",
+     "start": 370.66,
+     "end": 373.7,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "This is due to differences in metabolic rates for men and women.",
+     "start": 374.46,
+     "end": 378.86,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "There is a standard setting for air conditioning to be at a temperature of 21 degrees designed to suit men",
+     "start": 379.36,
+     "end": 387.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "and in most modern offices it is not possible to turn the air conditioning up or down.",
+     "start": 387.22,
+     "end": 393.32,
+     "alignmentConfidence": 0.88
+    },
+    {
+     "text": "This means that many offices which mainly employ women are wasting energy by having the air conditioning set too high.",
+     "start": 394.1,
+     "end": 402.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "As you can see from the examples I've just mentioned, there are serious consequences for designs which don't consider the needs of all users.",
+     "start": 403.3,
+     "end": 412.1,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "existing-alignment",
+    "timestampStatus": "automated-not-manually-verified",
+    "note": "Mốc nghe được căn tự động từ kho dictation; có thể lệch vài giây hoặc gộp nhiều lượt thoại."
+   },
+   "groups": [
+    {
+     "id": "c20-t3-p4-g1",
+     "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+     "title": "Inclusive design",
+     "questions": [
+      {
+       "id": "c20-t3-q31",
+       "numbers": [
+        31
+       ],
+       "type": "completion",
+       "text": "Designing products that can be accessed by a diverse range of people without the need for any {{31}}.",
+       "key": [
+        "adaptation"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “adaptation”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "It means making sure products are accessible, so that as many different types of people as possible can use them, without any type of adaptation having to be made to the original design.",
+         "start": 88.66,
+         "end": 101.6,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q32",
+       "numbers": [
+        32
+       ],
+       "type": "completion",
+       "text": "Universal design includes catering for people with {{32}} problems.",
+       "key": [
+        "cognitive"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “cognitive”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "Universal design aims to make products that work for everyone and that includes considering the needs of people who have cognitive difficulties, which can present quite a challenge.",
+         "start": 109.42,
+         "end": 121.06,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q33",
+       "numbers": [
+        33
+       ],
+       "type": "completion",
+       "text": "{{33}} which are adjustable, avoiding back or neck problems.",
+       "key": [
+        "desks"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “desks”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 7,
+         "text": "In workplaces it is common to see desks which can be adjusted to suit people of different heights or for wheelchair users This still isn't always the case, however,",
+         "start": 128.0,
+         "end": 141.08,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q34",
+       "numbers": [
+        34
+       ],
+       "type": "completion",
+       "text": "{{34}} in public toilets which are easier to use.",
+       "key": [
+        "taps"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “taps”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "Taps that you activate by sensor require no pressing or twisting movements.",
+         "start": 154.54,
+         "end": 160.52,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q35",
+       "numbers": [
+        35
+       ],
+       "type": "completion",
+       "text": "To assist the elderly, designers avoid using {{35}} in interfaces.",
+       "key": [
+        "blue"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “blue”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 14,
+         "text": "For example, it's well known that vision declines with age and that we also become worse at distinguishing between similar colours, in particular shades of blue,",
+         "start": 182.74,
+         "end": 195.48,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q36",
+       "numbers": [
+        36
+       ],
+       "type": "completion",
+       "text": "People can make commands using a mouse, keyboard or their {{36}}.",
+       "key": [
+        "voice"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “voice”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 18,
+         "text": "So voice access is now a routine way of making commands.",
+         "start": 216.26,
+         "end": 222.3,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q37",
+       "numbers": [
+        37
+       ],
+       "type": "completion",
+       "text": "Seatbelts are especially problematic for {{37}} women.",
+       "key": [
+        "pregnant"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “pregnant”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 24,
+         "text": "This has safety implications for all women, particularly those who are pregnant, as the seatbelts worn by the dummy are not adapted to accommodate them.",
+         "start": 273.12,
+         "end": 284.38,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q38",
+       "numbers": [
+        38
+       ],
+       "type": "completion",
+       "text": "PPE jackets are often unsuitable because of the size of women's {{38}}.",
+       "key": [
+        "shoulders"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “shoulders”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 30,
+         "text": "The problem with this is that women can be tall and still have much smaller shoulders than the average man.",
+         "start": 325.1,
+         "end": 333.24,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q39",
+       "numbers": [
+        39
+       ],
+       "type": "completion",
+       "text": "PPE for female {{39}} officers dealing with emergencies is the worst.",
+       "key": [
+        "police"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “police”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 32,
+         "text": "The report found that 95% of women said that their PPE often hampered their work and that this problem was worst in the emergency services. particularly the police.",
+         "start": 341.9,
+         "end": 354.9,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c20-t3-q40",
+       "numbers": [
+        40
+       ],
+       "type": "completion",
+       "text": "The {{40}} in offices is often too low for women.",
+       "key": [
+        "temperature"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “temperature”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 37,
+         "text": "There is a standard setting for air conditioning to be at a temperature of 21 degrees designed to suit men",
+         "start": 379.36,
+         "end": 387.04,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scoring": {
+  "oneMarkPerNumber": true,
+  "caseSensitive": false,
+  "multiselect": "Câu chọn hai: mỗi lựa chọn đúng một điểm, không phân biệt thứ tự; chọn quá số lượng thì 0 điểm.",
+  "completion": "So khớp không phân biệt hoa thường, chuẩn hoá khoảng trắng; áp giới hạn số từ/số.",
+  "bandNote": "Điểm /40 dùng để tự luyện; không phải điểm IELTS chính thức."
+ },
+ "source": {
+  "answerKey": "Cambridge 20 PDF (trang PDF) 40–45; đáp án trang 113",
+  "transcriptCatalog": "dist/listening/catalog.json",
+  "answerCrosschecks": [],
+  "corrections": [
+   "Bảng Part 1 trong PDF bị vỡ cột; dựng lại bảng theo thứ tự câu 1–10.",
+   "Đề PDF ghi “A–F” cho bản đồ nhưng bản đồ có ô G và đáp án câu 19 là G; dùng A–G.",
+   "Câu 1 chỉ nhận dạng số 239 để khớp giới hạn ONE WORD AND/OR A NUMBER."
+  ],
+  "reviewDate": "2026-12-03",
+  "limitations": [
+   "Câu dẫn chứng là gợi ý tự động theo từ khoá; có thể chưa đúng câu chứa ý chính.",
+   "Mốc thời gian audio là căn chỉnh tự động, chưa nghe kiểm tra thủ công."
+  ]
+ }
+}

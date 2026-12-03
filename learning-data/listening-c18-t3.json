@@ -1,0 +1,2767 @@
+{
+ "id": "c18-t3-listening",
+ "book": 18,
+ "test": 3,
+ "title": "Cambridge 18 · Listening Test 3",
+ "totalMarks": 40,
+ "parts": [
+  {
+   "part": 1,
+   "title": "Wayside Camera Club",
+   "audio": "https://ms-hien-audio-delivery.hiennguyenngocle0307.chatgpt.site/audio/c18-t3-p1.mp3",
+   "transcript": [
+    {
+     "text": "Hello, Wayside Camera Club, Breda speaking.",
+     "start": 39.51,
+     "end": 42.67,
+     "alignmentConfidence": 0.83
+    },
+    {
+     "text": "Oh, hello, um, my name’s Dan and I’d like to join your club.",
+     "start": 42.72,
+     "end": 47.43,
+     "alignmentConfidence": 0.69
+    },
+    {
+     "text": "That’s great, Dan.",
+     "start": 47.37,
+     "end": 48.79,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We have an application form- would you like to complete it over the phone, then you can ask any questions you might have?",
+     "start": 49.01,
+     "end": 56.49,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Oh, yes, thanks.",
+     "start": 56.47,
+     "end": 57.71,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "OK, so what’s your family name?",
+     "start": 58.21,
+     "end": 61.01,
+     "alignmentConfidence": 0.83
+    },
+    {
+     "text": "It’s Green- Dan Green.",
+     "start": 61.35,
+     "end": 63.35,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So – can I take your email address?",
+     "start": 63.71,
+     "end": 66.29,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yes, it’s dan1068@market.com.",
+     "start": 66.37,
+     "end": 73.79,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Thanks.",
+     "start": 73.77,
+     "end": 74.67,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And what about your home address?",
+     "start": 74.99,
+     "end": 77.37,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, I’m about ten miles away from your club in Peacetown.",
+     "start": 77.13,
+     "end": 82.69,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I live in a house there.",
+     "start": 83.11,
+     "end": 84.81,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "OK, so what’s the house number and street?",
+     "start": 85.09,
+     "end": 88.17,
+     "alignmentConfidence": 0.88
+    },
+    {
+     "text": "It’s 52 Marrowfield Street .",
+     "start": 88.37,
+     "end": 92.21,
+     "alignmentConfidence": 0.8
+    },
+    {
+     "text": "Is that M-A double R-O-W-F-l-E-L-D?",
+     "start": 92.27,
+     "end": 103.49,
+     "alignmentConfidence": 0.69
+    },
+    {
+     "text": "That’s right. ...",
+     "start": 103.25,
+     "end": 104.87,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "and that’s Peacetown, you said?",
+     "start": 105.49,
+     "end": 107.47,
+     "alignmentConfidence": 0.8
+    },
+    {
+     "text": "Uhuh.",
+     "start": 107.98,
+     "end": 108.23,
+     "alignmentConfidence": 0.0
+    },
+    {
+     "text": "So how did you hear about our club?",
+     "start": 108.73,
+     "end": 111.25,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Did you look on the internet?",
+     "start": 111.07,
+     "end": 112.67,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I usually do that, but this time, well, I was talking to a relative the other day and he suggested it.",
+     "start": 112.97,
+     "end": 121.49,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Oh, is he a member too?",
+     "start": 121.25,
+     "end": 123.73,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "He belongs to another club – but he’d heard good things about yours.",
+     "start": 123.75,
+     "end": 128.65,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "OK.",
+     "start": 129.14,
+     "end": 129.39,
+     "alignmentConfidence": 0.0
+    },
+    {
+     "text": "So what do you hope to get from joining?",
+     "start": 129.87,
+     "end": 132.61,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, one thing that really interests me is the competitions that you have.",
+     "start": 132.37,
+     "end": 138.97,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I enjoy entering those.",
+     "start": 139.11,
+     "end": 140.89,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Right.",
+     "start": 140.65,
+     "end": 141.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anything else?",
+     "start": 141.83,
+     "end": 143.07,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, I also like to socialise with other photographers.",
+     "start": 143.17,
+     "end": 146.89,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That’s great.",
+     "start": 147.03,
+     "end": 148.35,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So what type of membership would you like?",
+     "start": 148.67,
+     "end": 151.43,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "What are the options?",
+     "start": 151.69,
+     "end": 152.89,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It’s £30 a year for full membership or £20 a year if you’re an associate.",
+     "start": 153.41,
+     "end": 159.59,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I think I’ll go for the full membership, then.",
+     "start": 159.47,
+     "end": 163.85,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That’s a good idea because you can’t vote in meetings with an associate membership.",
+     "start": 163.85,
+     "end": 169.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "If I could just find out a bit more about you ...",
+     "start": 215.82,
+     "end": 219.1,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "OK.",
+     "start": 218.88,
+     "end": 219.54,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So you said you wanted to compete- have you ever won any photography competitions?",
+     "start": 219.3,
+     "end": 226.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Not yet, but I have entered three in the past.",
+     "start": 226.42,
+     "end": 230.74,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Oh, that’s interesting.",
+     "start": 230.62,
+     "end": 232.4,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So why don’t you tell me something about those?",
+     "start": 232.82,
+     "end": 235.92,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Let’s start with the first one.",
+     "start": 236.02,
+     "end": 238.1,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, the theme was entitled ‘Domestic Life’ .",
+     "start": 238.16,
+     "end": 242.5,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I see – so it had to be something related to the home?",
+     "start": 242.5,
+     "end": 247.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yeah.",
+     "start": 246.92,
+     "end": 247.68,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I chose to take a photo of a family sitting round the dinner table having a meal, and, urn, I didn’t win, but I did get some feedback.",
+     "start": 247.44,
+     "end": 259.14,
+     "alignmentConfidence": 0.93
+    },
+    {
+     "text": "Oh, what did the judges say?",
+     "start": 259.36,
+     "end": 261.8,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That it was too ‘busy’ as a picture.",
+     "start": 261.78,
+     "end": 264.72,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Aha - so it was the composition of the picture that they criticised?",
+     "start": 265.14,
+     "end": 269.96,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That’s right - and once they’d told me that, I could see my mistake.",
+     "start": 270.18,
+     "end": 275.52,
+     "alignmentConfidence": 0.92
+    },
+    {
+     "text": "So what was the theme of the second competition?",
+     "start": 275.28,
+     "end": 279.22,
+     "alignmentConfidence": 0.89
+    },
+    {
+     "text": "Well, my university was on the coast and that area gets a lot of beautiful sunsets so that was the theme.",
+     "start": 279.62,
+     "end": 288.74,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Oh, sunsets, that’s a great theme.",
+     "start": 288.54,
+     "end": 292.06,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yes.",
+     "start": 292.08,
+     "end": 292.72,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The instructions were to capture the clouds as well – it couldn’t just be blue sky and a setting sun.",
+     "start": 292.94,
+     "end": 300.56,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sure, cause they give you all those amazing pinks and purples.",
+     "start": 300.5,
+     "end": 304.72,
+     "alignmentConfidence": 0.91
+    },
+    {
+     "text": "Yeah – and I thought I’d done that well, but the feedback was that I should have waited a bit longer to get the shot.",
+     "start": 304.48,
+     "end": 313.42,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I see.",
+     "start": 313.64,
+     "end": 314.4,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So the timing wasn’t right .",
+     "start": 314.76,
+     "end": 316.96,
+     "alignmentConfidence": 0.8
+    },
+    {
+     "text": "Yes – I took it too soon, basically.",
+     "start": 316.92,
+     "end": 319.76,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And then the third competition I entered was called ‘Animal Magic’ .",
+     "start": 320.6,
+     "end": 325.38,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, that’s a difficult subject!",
+     "start": 325.44,
+     "end": 328.22,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I know!",
+     "start": 328.34,
+     "end": 329.58,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I had to take hundreds of shots.",
+     "start": 329.68,
+     "end": 332.18,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I’m sure – because animals move all the time.",
+     "start": 331.94,
+     "end": 335.68,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That’s what we had to show – there had to be some movement in the scene .",
+     "start": 335.78,
+     "end": 340.86,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I got a great shot of a fox in the end, but I took it at night and, well, I suspected that it was a bit dark, which is what I was told .",
+     "start": 341.24,
+     "end": 352.66,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well Dan – you seem to be really keen and we’d be delighted to have you in our club.",
+     "start": 352.86,
+     "end": 358.86,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I’m sure we can help with all those areas that you’ve outlined.",
+     "start": 358.62,
+     "end": 363.02,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Thanks, that’s great.",
+     "start": 363.19,
+     "end": 364.64,
+     "alignmentConfidence": 0.67
+    }
+   ],
+   "transcriptReview": {
+    "status": "existing-alignment",
+    "timestampStatus": "automated-not-manually-verified",
+    "note": "Mốc nghe được căn tự động từ kho dictation; có thể lệch vài giây hoặc gộp nhiều lượt thoại."
+   },
+   "groups": [
+    {
+     "id": "c18-t3-p1-g1",
+     "instruction": "Complete the form and table below. Write the answers within the word limit printed in the book.",
+     "title": "Wayside Camera Club",
+     "questions": [
+      {
+       "id": "c18-t3-q1",
+       "numbers": [
+        1
+       ],
+       "type": "completion",
+       "text": "Home address: 52 {{1}} Street, Peacetown",
+       "key": [
+        "Marrowfield"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “Marrowfield”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 14,
+         "text": "It’s 52 Marrowfield Street .",
+         "start": 88.37,
+         "end": 92.21,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q2",
+       "numbers": [
+        2
+       ],
+       "type": "completion",
+       "text": "Heard about us: from a {{2}}",
+       "key": [
+        "relative"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “relative”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 21,
+         "text": "I usually do that, but this time, well, I was talking to a relative the other day and he suggested it.",
+         "start": 112.97,
+         "end": 121.49,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q3",
+       "numbers": [
+        3
+       ],
+       "type": "completion",
+       "text": "Reasons for joining: to enter competitions; to {{3}}",
+       "key": [
+        "socialise",
+        "socialize"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “socialise”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 30,
+         "text": "Well, I also like to socialise with other photographers.",
+         "start": 143.17,
+         "end": 146.89,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q4",
+       "numbers": [
+        4
+       ],
+       "type": "completion",
+       "text": "Type of membership: {{4}} membership (£30)",
+       "key": [
+        "full"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “full”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 34,
+         "text": "It’s £30 a year for full membership or £20 a year if you’re an associate.",
+         "start": 153.41,
+         "end": 159.59,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q5",
+       "numbers": [
+        5
+       ],
+       "type": "completion",
+       "text": "Competition title: '{{5}}'",
+       "key": [
+        "Domestic life",
+        "Domestic Life"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 2,
+        "allowNumber": false,
+        "instruction": "NO MORE THAN TWO WORDS"
+       },
+       "why": "Trong audio có câu chứa đáp án “Domestic life”; điền đúng dạng từ và giới hạn NO MORE THAN TWO WORDS.",
+       "evidence": [
+        {
+         "sentenceIndex": 44,
+         "text": "Well, the theme was entitled ‘Domestic Life’ .",
+         "start": 238.16,
+         "end": 242.5,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q6",
+       "numbers": [
+        6
+       ],
+       "type": "completion",
+       "text": "Instructions: scene must show some {{6}}",
+       "key": [
+        "clouds"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “clouds”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 56,
+         "text": "The instructions were to capture the clouds as well – it couldn’t just be blue sky and a setting sun.",
+         "start": 292.94,
+         "end": 300.56,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q7",
+       "numbers": [
+        7
+       ],
+       "type": "completion",
+       "text": "Feedback to Dan: the {{7}} was wrong",
+       "key": [
+        "timing"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “timing”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 60,
+         "text": "So the timing wasn’t right .",
+         "start": 314.76,
+         "end": 316.96,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q8",
+       "numbers": [
+        8
+       ],
+       "type": "completion",
+       "text": "Competition title: '{{8}}'",
+       "key": [
+        "Animal Magic",
+        "Animal magic"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 2,
+        "allowNumber": false,
+        "instruction": "NO MORE THAN TWO WORDS"
+       },
+       "why": "Trong audio có câu chứa đáp án “Animal Magic”; điền đúng dạng từ và giới hạn NO MORE THAN TWO WORDS.",
+       "evidence": [
+        {
+         "sentenceIndex": 62,
+         "text": "And then the third competition I entered was called ‘Animal Magic’ .",
+         "start": 320.6,
+         "end": 325.38,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q9",
+       "numbers": [
+        9
+       ],
+       "type": "completion",
+       "text": "Instructions: scene must show {{9}}",
+       "key": [
+        "movement",
+        "animal movement"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 2,
+        "allowNumber": false,
+        "instruction": "NO MORE THAN TWO WORDS"
+       },
+       "why": "Trong audio có câu chứa đáp án “movement”; điền đúng dạng từ và giới hạn NO MORE THAN TWO WORDS.",
+       "evidence": [
+        {
+         "sentenceIndex": 67,
+         "text": "That’s what we had to show – there had to be some movement in the scene .",
+         "start": 335.78,
+         "end": 340.86,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q10",
+       "numbers": [
+        10
+       ],
+       "type": "completion",
+       "text": "Feedback to Dan: the photograph was too {{10}}",
+       "key": [
+        "dark"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “dark”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 68,
+         "text": "I got a great shot of a fox in the end, but I took it at night and, well, I suspected that it was a bit dark, which is what I was told .",
+         "start": 341.24,
+         "end": 352.66,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Picking wild mushrooms",
+   "audio": "https://ms-hien-audio-delivery.hiennguyenngocle0307.chatgpt.site/audio/c18-t3-p2.mp3",
+   "transcript": [
+    {
+     "text": "This evening we’re delighted to welcome Dan Beagle, who’s just written a book on looking for and finding food in the wild.",
+     "start": 40.48,
+     "end": 50.3,
+     "alignmentConfidence": 0.95
+    },
+    {
+     "text": "He’s going to tell us everything we need to know about picking wild mushrooms.",
+     "start": 50.66,
+     "end": 56.08,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Thank you very much.",
+     "start": 56.96,
+     "end": 58.64,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, I need to start by talking about safety.",
+     "start": 58.84,
+     "end": 62.42,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "You really need to know what you’re doing because some mushrooms are extremely poisonous.",
+     "start": 63.3,
+     "end": 68.92,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Having said that, once you know what to look for, it’s really worth doing for the amazing variety of mushrooms available – which you can’t get in the shops.",
+     "start": 70.04,
+     "end": 81.1,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But of course, you have to be very careful",
+     "start": 81.92,
+     "end": 84.52,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "and that’s why I always say you should never consume mushrooms picked by friends or neighbours – always remember that some poisonous mushrooms look very similar to edible ones",
+     "start": 84.8,
+     "end": 98.98,
+     "alignmentConfidence": 0.96
+    },
+    {
+     "text": "and it’s easy for people to get confused.",
+     "start": 99.1,
+     "end": 102.12,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The other thing to avoid is mushrooms growing beside busy roads for obvious reasons.",
+     "start": 101.88,
+     "end": 110.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But nothing beats the taste of freshly picked mushrooms – don’t forget that the ones in the shops are often several days old and past their best.",
+     "start": 110.62,
+     "end": 122.02,
+     "alignmentConfidence": 0.96
+    },
+    {
+     "text": "There are certain ideas about wild mushrooms that it’s important to be aware of.",
+     "start": 122.82,
+     "end": 128.92,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Don’t listen to people who tell you that it’s only OK to eat mushrooms that are pale or dull – this is completely untrue.",
+     "start": 128.68,
+     "end": 140.52,
+     "alignmentConfidence": 0.96
+    },
+    {
+     "text": "Some edible mushrooms are bright red , for example.",
+     "start": 141.34,
+     "end": 145.3,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Personally, I prefer mushrooms cooked but it won’t do you any harm to eat them uncooked in salads – it’s not necessary to peel them.",
+     "start": 146.0,
+     "end": 157.02,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Another thing you should remember is that you can’t tell if a mushroom is safe to eat by its smell – some of the most deadly mushrooms have no smell and taste quite nice, apparently.",
+     "start": 156.78,
+     "end": 171.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Finally, just because deer or squirrels eat a particular mushroom doesn’t mean that you can .",
+     "start": 172.2,
+     "end": 179.8,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Of course, mushroom picking is associated with the countryside but if you haven’t got a car, your local park can be a great place to start.",
+     "start": 241.72,
+     "end": 252.4,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "There are usually a range of habitats where mushrooms grow, such as playing fields and wooded areas.",
+     "start": 252.16,
+     "end": 261.12,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But you need to be there first thing in the morning , as there’s likely be a lot of competition – not just from people but wildlife too.",
+     "start": 261.88,
+     "end": 271.94,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The deer often get the best mushrooms in my local park.",
+     "start": 272.36,
+     "end": 276.86,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "If you’re a complete beginner, I wouldn’t recommend going alone or relying on photos in a book, even the one I’ve written!",
+     "start": 278.04,
+     "end": 288.2,
+     "alignmentConfidence": 0.95
+    },
+    {
+     "text": "There are some really good phone apps for identifying mushrooms, but you can’t always rely on getting a good signal in the middle of a wood.",
+     "start": 289.16,
+     "end": 298.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "If possible, you should go with a group led by an expert – you’ll stay safe and learn a lot that way.",
+     "start": 299.12,
+     "end": 308.3,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Conservation is a really important consideration and you must follow a few basic rules.",
+     "start": 308.46,
+     "end": 314.94,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "You should never pick all the mushrooms in one area – collect only enough for your own needs .",
+     "start": 315.54,
+     "end": 322.86,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Be very careful that you don’t trample on young mushrooms or other plants.",
+     "start": 323.44,
+     "end": 329.3,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And make sure you don’t pick any mushrooms that are endangered and protected by law.",
+     "start": 329.9,
+     "end": 337.2,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "There’s been a decline in some varieties of wild mushrooms in this part of the country.",
+     "start": 338.28,
+     "end": 344.36,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Restaurants are becoming more interested in locally sourced food like wild mushrooms, but the biggest problem is that so many new houses have been built in this area in the last ten years .",
+     "start": 344.96,
+     "end": 358.86,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And more water is being taken from rivers and reservoirs because of this, and mushroom habitats have been destroyed.",
+     "start": 359.34,
+     "end": 367.98,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Anyway, a word of advice on storing mushrooms.",
+     "start": 369.38,
+     "end": 373.3,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Collect them in a brown paper bag and as soon as you get home, put them in the fridge.",
+     "start": 373.78,
+     "end": 379.64,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "They’ll be fine for a couple of days, but it’s best to cook them as soon as possible – after washing them really carefully first, of course.",
+     "start": 379.4,
+     "end": 389.62,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So everybody knows what a mushroom tastes like, right?",
+     "start": 390.42,
+     "end": 394.94,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, you’ll be surprised by the huge variety of wild mushrooms there are.",
+     "start": 395.06,
+     "end": 400.78,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Be adventurous!",
+     "start": 401.08,
+     "end": 402.26,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "They’re great in so many dishes – stir fries, risottos, pasta .",
+     "start": 403.18,
+     "end": 408.56,
+     "alignmentConfidence": 0.9
+    },
+    {
+     "text": "But just be aware that some people can react badly to certain varieties so it’s a good idea not to eat huge quantities to begin with.",
+     "start": 408.32,
+     "end": 421.0,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "OK, so now I’m going to show you ...",
+     "start": 421.4,
+     "end": 424.94,
+     "alignmentConfidence": 0.88
+    }
+   ],
+   "transcriptReview": {
+    "status": "existing-alignment",
+    "timestampStatus": "automated-not-manually-verified",
+    "note": "Mốc nghe được căn tự động từ kho dictation; có thể lệch vài giây hoặc gộp nhiều lượt thoại."
+   },
+   "groups": [
+    {
+     "id": "c18-t3-p2-g1",
+     "instruction": "Choose TWO letters, A–E.",
+     "title": "Picking wild mushrooms",
+     "questions": [
+      {
+       "id": "c18-t3-q11-12",
+       "numbers": [
+        11,
+        12
+       ],
+       "type": "multiselect",
+       "text": "Which TWO warnings does Dan give about picking mushrooms?",
+       "key": [
+        "B",
+        "C"
+       ],
+       "marks": 2,
+       "choose": 2,
+       "choices": [
+        {
+         "key": "A",
+         "text": "Don't pick more than one variety of mushrooms at a time."
+        },
+        {
+         "key": "B",
+         "text": "Don't pick mushrooms near busy roads."
+        },
+        {
+         "key": "C",
+         "text": "Don't eat mushrooms given to you."
+        },
+        {
+         "key": "D",
+         "text": "Don't eat mushrooms while picking them."
+        },
+        {
+         "key": "E",
+         "text": "Don't pick old mushrooms."
+        }
+       ],
+       "why": "Đáp án B (Don't pick mushrooms near busy roads.) + C (Don't eat mushrooms given to you.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "But nothing beats the taste of freshly picked mushrooms – don’t forget that the ones in the shops are often several days old and past their best.",
+         "start": 110.62,
+         "end": 122.02,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    },
+    {
+     "id": "c18-t3-p2-g2",
+     "instruction": "Choose TWO letters, A–E.",
+     "questions": [
+      {
+       "id": "c18-t3-q13-14",
+       "numbers": [
+        13,
+        14
+       ],
+       "type": "multiselect",
+       "text": "Which TWO ideas about wild mushrooms does Dan say are correct?",
+       "key": [
+        "B",
+        "D"
+       ],
+       "marks": 2,
+       "choose": 2,
+       "choices": [
+        {
+         "key": "A",
+         "text": "Mushrooms should always be peeled before eating."
+        },
+        {
+         "key": "B",
+         "text": "Mushrooms eaten by animals may be unsafe."
+        },
+        {
+         "key": "C",
+         "text": "Cooking destroys toxins in mushrooms."
+        },
+        {
+         "key": "D",
+         "text": "Brightly coloured mushrooms can be edible."
+        },
+        {
+         "key": "E",
+         "text": "All poisonous mushrooms have a bad smell."
+        }
+       ],
+       "why": "Đáp án B (Mushrooms eaten by animals may be unsafe.) + D (Brightly coloured mushrooms can be edible.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 13,
+         "text": "Some edible mushrooms are bright red , for example.",
+         "start": 141.34,
+         "end": 145.3,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    },
+    {
+     "id": "c18-t3-p2-g3",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "id": "c18-t3-q15",
+       "numbers": [
+        15
+       ],
+       "type": "single",
+       "text": "What advice does Dan give about picking mushrooms in parks?",
+       "key": "C",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "Choose wooded areas."
+        },
+        {
+         "key": "B",
+         "text": "Don't disturb wildlife."
+        },
+        {
+         "key": "C",
+         "text": "Get there early."
+        }
+       ],
+       "why": "Đáp án C (Get there early.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 17,
+         "text": "Of course, mushroom picking is associated with the countryside but if you haven’t got a car, your local park can be a great place to start.",
+         "start": 241.72,
+         "end": 252.4,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q16",
+       "numbers": [
+        16
+       ],
+       "type": "single",
+       "text": "Dan says it is a good idea for beginners to",
+       "key": "B",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "use a mushroom app."
+        },
+        {
+         "key": "B",
+         "text": "join a group."
+        },
+        {
+         "key": "C",
+         "text": "take a reference book."
+        }
+       ],
+       "why": "Đáp án B (join a group.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q17",
+       "numbers": [
+        17
+       ],
+       "type": "single",
+       "text": "What does Dan say is important for conservation?",
+       "key": "B",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "selecting only fully grown mushrooms"
+        },
+        {
+         "key": "B",
+         "text": "picking a limited amount of mushrooms"
+        },
+        {
+         "key": "C",
+         "text": "avoiding areas where rare mushroom species grow"
+        }
+       ],
+       "why": "Đáp án B (picking a limited amount of mushrooms). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 17,
+         "text": "Of course, mushroom picking is associated with the countryside but if you haven’t got a car, your local park can be a great place to start.",
+         "start": 241.72,
+         "end": 252.4,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q18",
+       "numbers": [
+        18
+       ],
+       "type": "single",
+       "text": "According to Dan, some varieties of wild mushrooms are in decline because there is",
+       "key": "C",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "a huge demand for them from restaurants."
+        },
+        {
+         "key": "B",
+         "text": "a lack of rain in this part of the country."
+        },
+        {
+         "key": "C",
+         "text": "a rise in building developments locally."
+        }
+       ],
+       "why": "Đáp án C (a rise in building developments locally.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 28,
+         "text": "There’s been a decline in some varieties of wild mushrooms in this part of the country.",
+         "start": 338.28,
+         "end": 344.36,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q19",
+       "numbers": [
+        19
+       ],
+       "type": "single",
+       "text": "Dan says that when storing mushrooms, people should",
+       "key": "A",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "keep them in the fridge for no more than two days."
+        },
+        {
+         "key": "B",
+         "text": "keep them in a brown bag in a dark room."
+        },
+        {
+         "key": "C",
+         "text": "leave them for a period after washing them."
+        }
+       ],
+       "why": "Đáp án A (keep them in the fridge for no more than two days.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q20",
+       "numbers": [
+        20
+       ],
+       "type": "single",
+       "text": "What does Dan say about trying new varieties of mushrooms?",
+       "key": "A",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "Experiment with different recipes."
+        },
+        {
+         "key": "B",
+         "text": "Expect some to have a strong taste."
+        },
+        {
+         "key": "C",
+         "text": "Cook them for a long time."
+        }
+       ],
+       "why": "Đáp án A (Experiment with different recipes.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Automation and the future of work",
+   "audio": "https://ms-hien-audio-delivery.hiennguyenngocle0307.chatgpt.site/audio/c18-t3-p3.mp3",
+   "transcript": [
+    {
+     "text": "That seminar yesterday on automation and the future of work was really good wasn’t it?",
+     "start": 40.72,
+     "end": 47.34,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Looking at the first industrial revolution in Britain in the 19th century and seeing how people reacted to massive change was a real eye-opener.",
+     "start": 47.52,
+     "end": 56.76,
+     "alignmentConfidence": 0.84
+    },
+    {
+     "text": "Yes.",
+     "start": 57.36,
+     "end": 57.61,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It was interesting to hear how people felt about automation then and what challenges they faced.",
+     "start": 57.86,
+     "end": 63.54,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I didn’t know that first started with workers in the textile industry.",
+     "start": 63.9,
+     "end": 67.78,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "With those protesting workers called the Luddites destroying their knitting machines because they were so worried about losing their jobs.",
+     "start": 67.94,
+     "end": 76.18,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yes, and ultimately, they didn’t achieve anything .",
+     "start": 76.06,
+     "end": 79.52,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And anyway, industrialisation created more jobs than it destroyed.",
+     "start": 79.83,
+     "end": 83.88,
+     "alignmentConfidence": 0.67
+    },
+    {
+     "text": "Yes, that’s true – but it probably didn’t seem a positive thing at the time.",
+     "start": 83.7,
+     "end": 89.0,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I can see why the Luddites felt so threatened .",
+     "start": 89.28,
+     "end": 91.64,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I know.",
+     "start": 91.66,
+     "end": 92.6,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I’m sure I would have felt the same.",
+     "start": 92.78,
+     "end": 94.68,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The discussion about the future of work was really optimistic for a change.",
+     "start": 95.38,
+     "end": 99.68,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I like the idea that work won’t involve doing boring, repetitive tasks, as robots will do all that.",
+     "start": 100.22,
+     "end": 106.72,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Normally, you only hear negative stuff about the future.",
+     "start": 106.48,
+     "end": 110.36,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Bit too optimistic, don’t you think?",
+     "start": 110.26,
+     "end": 112.72,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "For example, I can’t see how people are about to have more leisure time, when all the evidence shows people are spending longer than ever at work .",
+     "start": 112.72,
+     "end": 121.58,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "No – that’s true.",
+     "start": 121.6,
+     "end": 123.38,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And what about lower unemployment?",
+     "start": 123.68,
+     "end": 125.46,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I’m not so sure about that .",
+     "start": 125.86,
+     "end": 127.58,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Perhaps in the long term – but not in the foreseeable future.",
+     "start": 127.48,
+     "end": 131.76,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mmm.",
+     "start": 132.04,
+     "end": 132.29,
+     "alignmentConfidence": 0.0
+    },
+    {
+     "text": "And I expect most people will be expected to work until they’re much older – as everyone’s living much longer.",
+     "start": 132.56,
+     "end": 138.34,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That’s already happening.",
+     "start": 138.48,
+     "end": 140.12,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I enjoyed all that stuff on how technology has changed some jobs and how they’re likely to change in the near future.",
+     "start": 186.85,
+     "end": 193.21,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yeah, incredible.",
+     "start": 192.97,
+     "end": 195.11,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Like accountants.",
+     "start": 195.75,
+     "end": 196.99,
+     "alignmentConfidence": 0.5
+    },
+    {
+     "text": "You might think all the technological innovations would have put them out of a job, but in fact there are more of them than ever.",
+     "start": 197.65,
+     "end": 203.95,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "They’re still really in demand and have become far more efficient .",
+     "start": 204.15,
+     "end": 207.71,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Right.",
+     "start": 207.83,
+     "end": 208.51,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That was amazing.",
+     "start": 208.61,
+     "end": 209.99,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Twenty times more accountants in this country compared to the 19th century.",
+     "start": 210.47,
+     "end": 214.59,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I know.",
+     "start": 214.53,
+     "end": 215.55,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I’d never have thought that demand for hairdressing would have gone up so much in the last hundred years.",
+     "start": 215.89,
+     "end": 220.87,
+     "alignmentConfidence": 0.95
+    },
+    {
+     "text": "One hairdresser for every 287 people now, compared to one for over 1,500.",
+     "start": 221.07,
+     "end": 227.81,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yeah because people’s earning power has gone up so they can afford to spend more on personal services like that .",
+     "start": 228.17,
+     "end": 234.71,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But technology hasn’t changed the actual job that much.",
+     "start": 234.89,
+     "end": 238.23,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "No, they’ve got hairdryers, etc.",
+     "start": 238.19,
+     "end": 240.63,
+     "alignmentConfidence": 0.8
+    },
+    {
+     "text": "but it’s one job where you don’t depend on a computer ...",
+     "start": 241.05,
+     "end": 243.69,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The kind of work that administrative staff do has changed enormously, thanks to technology.",
+     "start": 244.25,
+     "end": 249.33,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Even 20 years ago there were secretaries doing dictation and typing.",
+     "start": 249.09,
+     "end": 254.09,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yes.",
+     "start": 254.51,
+     "end": 254.76,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Really boring compared to these days, when they’re given much more responsibility and higher status .",
+     "start": 255.27,
+     "end": 260.99,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mmm.",
+     "start": 261.21,
+     "end": 261.46,
+     "alignmentConfidence": 0.0
+    },
+    {
+     "text": "A lot of graduates go in for this kind of work now ...",
+     "start": 261.67,
+     "end": 264.89,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I’d expected there to be a much bigger change in the number of agricultural workers in the 19th century.",
+     "start": 265.01,
+     "end": 270.73,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But the 1871 census showed that roughly 25% of the population worked on the land.",
+     "start": 270.95,
+     "end": 277.31,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yeah, I’d have assumed it would be more than 50%.",
+     "start": 277.07,
+     "end": 280.71,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Now it’s less than 0.2% .",
+     "start": 280.47,
+     "end": 283.15,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "What about care workers?",
+     "start": 283.57,
+     "end": 285.01,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "They barely existed in the 19th century as people’s lifespan was so much shorter.",
+     "start": 285.19,
+     "end": 290.51,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But now of course this sector will see huge growth .",
+     "start": 290.79,
+     "end": 294.21,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yeah- and it’s hard enough to meet current demand.",
+     "start": 294.15,
+     "end": 297.27,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The future looks quite bleak for bank clerks.",
+     "start": 298.39,
+     "end": 301.14,
+     "alignmentConfidence": 0.88
+    },
+    {
+     "text": "They’ve been in decline since ATMs were introduced in the eighties.",
+     "start": 301.39,
+     "end": 304.7,
+     "alignmentConfidence": 0.91
+    },
+    {
+     "text": "And technology will certainly make most of the jobs they do now redundant , I think.",
+     "start": 304.73,
+     "end": 309.79,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I agree, although the situation may change.",
+     "start": 309.73,
+     "end": 312.79,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It’s very hard to predict what will happen.",
+     "start": 312.99,
+     "end": 315.23,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "existing-alignment",
+    "timestampStatus": "automated-not-manually-verified",
+    "note": "Mốc nghe được căn tự động từ kho dictation; có thể lệch vài giây hoặc gộp nhiều lượt thoại."
+   },
+   "groups": [
+    {
+     "id": "c18-t3-p3-g1",
+     "instruction": "Choose TWO letters, A–E.",
+     "title": "Technology and the future of work",
+     "questions": [
+      {
+       "id": "c18-t3-q21-22",
+       "numbers": [
+        21,
+        22
+       ],
+       "type": "multiselect",
+       "text": "Which TWO opinions about the Luddites do the students express?",
+       "key": [
+        "A",
+        "E"
+       ],
+       "marks": 2,
+       "choose": 2,
+       "choices": [
+        {
+         "key": "A",
+         "text": "Their actions were ineffective."
+        },
+        {
+         "key": "B",
+         "text": "They are still influential today."
+        },
+        {
+         "key": "C",
+         "text": "They have received unfair criticism."
+        },
+        {
+         "key": "D",
+         "text": "They were proved right."
+        },
+        {
+         "key": "E",
+         "text": "Their attitude is understandable."
+        }
+       ],
+       "why": "Đáp án A (Their actions were ineffective.) + E (Their attitude is understandable.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    },
+    {
+     "id": "c18-t3-p3-g2",
+     "instruction": "Choose TWO letters, A–E.",
+     "questions": [
+      {
+       "id": "c18-t3-q23-24",
+       "numbers": [
+        23,
+        24
+       ],
+       "type": "multiselect",
+       "text": "Which TWO predictions about the future of work are the students doubtful about?",
+       "key": [
+        "B",
+        "D"
+       ],
+       "marks": 2,
+       "choose": 2,
+       "choices": [
+        {
+         "key": "A",
+         "text": "Work will be more rewarding."
+        },
+        {
+         "key": "B",
+         "text": "Unemployment will fall."
+        },
+        {
+         "key": "C",
+         "text": "People will want to delay retiring."
+        },
+        {
+         "key": "D",
+         "text": "Working hours will be shorter."
+        },
+        {
+         "key": "E",
+         "text": "People will change jobs more frequently."
+        }
+       ],
+       "why": "Đáp án B (Unemployment will fall.) + D (Working hours will be shorter.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 0,
+         "text": "That seminar yesterday on automation and the future of work was really good wasn’t it?",
+         "start": 40.72,
+         "end": 47.34,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    },
+    {
+     "id": "c18-t3-p3-g3",
+     "instruction": "What comment do the students make about each of the following jobs? Choose SIX answers from the box, A–G.",
+     "title": "Jobs",
+     "note": "Sách giải không in lại hộp lựa chọn A–G; trên web chỉ hiện chữ cái A–G. Mở sách Cambridge 18 (bản giấy) trang tương ứng để xem nội dung từng lựa chọn khi làm phần này.",
+     "questions": [
+      {
+       "id": "c18-t3-q25",
+       "numbers": [
+        25
+       ],
+       "type": "single",
+       "text": "Accountants",
+       "key": "G",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": ""
+        },
+        {
+         "key": "B",
+         "text": ""
+        },
+        {
+         "key": "C",
+         "text": ""
+        },
+        {
+         "key": "D",
+         "text": ""
+        },
+        {
+         "key": "E",
+         "text": ""
+        },
+        {
+         "key": "F",
+         "text": ""
+        },
+        {
+         "key": "G",
+         "text": ""
+        }
+       ],
+       "why": "Đáp án G (). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 26,
+         "text": "Like accountants.",
+         "start": 195.75,
+         "end": 196.99,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q26",
+       "numbers": [
+        26
+       ],
+       "type": "single",
+       "text": "Hairdressers",
+       "key": "E",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": ""
+        },
+        {
+         "key": "B",
+         "text": ""
+        },
+        {
+         "key": "C",
+         "text": ""
+        },
+        {
+         "key": "D",
+         "text": ""
+        },
+        {
+         "key": "E",
+         "text": ""
+        },
+        {
+         "key": "F",
+         "text": ""
+        },
+        {
+         "key": "G",
+         "text": ""
+        }
+       ],
+       "why": "Đáp án E (). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 34,
+         "text": "One hairdresser for every 287 people now, compared to one for over 1,500.",
+         "start": 221.07,
+         "end": 227.81,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q27",
+       "numbers": [
+        27
+       ],
+       "type": "single",
+       "text": "Administrative staff",
+       "key": "B",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": ""
+        },
+        {
+         "key": "B",
+         "text": ""
+        },
+        {
+         "key": "C",
+         "text": ""
+        },
+        {
+         "key": "D",
+         "text": ""
+        },
+        {
+         "key": "E",
+         "text": ""
+        },
+        {
+         "key": "F",
+         "text": ""
+        },
+        {
+         "key": "G",
+         "text": ""
+        }
+       ],
+       "why": "Đáp án B (). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 39,
+         "text": "The kind of work that administrative staff do has changed enormously, thanks to technology.",
+         "start": 244.25,
+         "end": 249.33,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q28",
+       "numbers": [
+        28
+       ],
+       "type": "single",
+       "text": "Agricultural workers",
+       "key": "C",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": ""
+        },
+        {
+         "key": "B",
+         "text": ""
+        },
+        {
+         "key": "C",
+         "text": ""
+        },
+        {
+         "key": "D",
+         "text": ""
+        },
+        {
+         "key": "E",
+         "text": ""
+        },
+        {
+         "key": "F",
+         "text": ""
+        },
+        {
+         "key": "G",
+         "text": ""
+        }
+       ],
+       "why": "Đáp án C (). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 45,
+         "text": "I’d expected there to be a much bigger change in the number of agricultural workers in the 19th century.",
+         "start": 265.01,
+         "end": 270.73,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q29",
+       "numbers": [
+        29
+       ],
+       "type": "single",
+       "text": "Care workers",
+       "key": "F",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": ""
+        },
+        {
+         "key": "B",
+         "text": ""
+        },
+        {
+         "key": "C",
+         "text": ""
+        },
+        {
+         "key": "D",
+         "text": ""
+        },
+        {
+         "key": "E",
+         "text": ""
+        },
+        {
+         "key": "F",
+         "text": ""
+        },
+        {
+         "key": "G",
+         "text": ""
+        }
+       ],
+       "why": "Đáp án F (). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 49,
+         "text": "What about care workers?",
+         "start": 283.57,
+         "end": 285.01,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q30",
+       "numbers": [
+        30
+       ],
+       "type": "single",
+       "text": "Bank clerks",
+       "key": "A",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": ""
+        },
+        {
+         "key": "B",
+         "text": ""
+        },
+        {
+         "key": "C",
+         "text": ""
+        },
+        {
+         "key": "D",
+         "text": ""
+        },
+        {
+         "key": "E",
+         "text": ""
+        },
+        {
+         "key": "F",
+         "text": ""
+        },
+        {
+         "key": "G",
+         "text": ""
+        }
+       ],
+       "why": "Đáp án A (). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 53,
+         "text": "The future looks quite bleak for bank clerks.",
+         "start": 298.39,
+         "end": 301.14,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "title": "An academic presentation",
+   "audio": "https://ms-hien-audio-delivery.hiennguyenngocle0307.chatgpt.site/audio/c18-t3-p4.mp3",
+   "transcript": [
+    {
+     "text": "In today’s astronomy lecture, I’m going to talk about the need for a system to manage the movement of satellites and other objects in orbit around the Earth.",
+     "start": 74.43,
+     "end": 85.57,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In other words, a Space Traffic Management system.",
+     "start": 85.87,
+     "end": 89.83,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We already have effective Air Traffic Control systems that are used internationally to ensure that planes navigate our skies safely.",
+     "start": 90.31,
+     "end": 99.51,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, Space Traffic Management is a similar concept, but focusing on the control of satellites.",
+     "start": 100.09,
+     "end": 106.59,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The aim of such a system would be to prevent the danger of collisions in space between the objects in orbit around the Earth.",
+     "start": 107.17,
+     "end": 116.37,
+     "alignmentConfidence": 0.92
+    },
+    {
+     "text": "In order to do this, we’d need to have a set of legal measures, and we’d also have to develop the technical systems to enable us to prevent such accidents.",
+     "start": 116.99,
+     "end": 128.39,
+     "alignmentConfidence": 0.97
+    },
+    {
+     "text": "But unfortunately, at present we don’t actually have a Space Traffic Management system that works.",
+     "start": 129.29,
+     "end": 136.43,
+     "alignmentConfidence": 0.93
+    },
+    {
+     "text": "So why not?",
+     "start": 137.05,
+     "end": 138.71,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "What are the problems in developing such a system?",
+     "start": 139.07,
+     "end": 142.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, for one thing, satellites are relatively cheap these days , compared with how they were in the past, meaning that more people can afford to put them into space.",
+     "start": 142.97,
+     "end": 154.33,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So there’s a lot more of them out there, and people aren’t just launching single satellites but whole constellations, consisting of thousands of them designed to work together.",
+     "start": 154.59,
+     "end": 167.23,
+     "alignmentConfidence": 0.96
+    },
+    {
+     "text": "So space is getting more crowded every day.",
+     "start": 167.51,
+     "end": 171.05,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But in spite of this, one thing you may be surprised to learn is that you can launch a satellite into space and, once it’s out there,",
+     "start": 172.03,
+     "end": 181.91,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "it doesn’t have to send back any information to Earth to allow its identification .",
+     "start": 181.89,
+     "end": 187.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So while we have international systems for ensuring we know where the planes in our skies are, and to prevent them from colliding with one another,",
+     "start": 188.25,
+     "end": 197.75,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "when it comes to the safety of satellites, at present we don’t have anything like enough proper ways of tracking them .",
+     "start": 197.99,
+     "end": 206.27,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And it isn’t just entire satellites that we need to consider.",
+     "start": 206.75,
+     "end": 210.51,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "A greater threat is the huge amount of space debris in orbit around the Earth - broken bits of satellite and junk from space stations and so on.",
+     "start": 211.09,
+     "end": 222.03,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And some of these are so small that they can be very hard to identify, but they can still be very dangerous.",
+     "start": 222.05,
+     "end": 230.13,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In addition, some operators may be unwilling to share information about the satellites they’ve launched.",
+     "start": 231.01,
+     "end": 237.89,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "For example, a satellite may be designed for military purposes , or it may have been launched for commercial reasons, and the operators don’t want competitors to have information about it.",
+     "start": 238.49,
+     "end": 251.37,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And even if the operators are willing to provide it, the information isn’t easy to collect.",
+     "start": 251.53,
+     "end": 258.25,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Details are needed about the object itself, as well as about its location at a particular time – and remember that a satellite isn’t very big,",
+     "start": 258.77,
+     "end": 269.43,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "and it’s likely to be moving at thousands of kilometres an hour.",
+     "start": 269.19,
+     "end": 273.89,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We don’t have any sensors that can constantly follow something moving so fast, so all that the scientists can do is to put forward a prediction concerning where the satellite is heading next .",
+     "start": 273.65,
+     "end": 288.55,
+     "alignmentConfidence": 0.94
+    },
+    {
+     "text": "So those are some of the problems that we’re facing.",
+     "start": 291.25,
+     "end": 297.36,
+     "alignmentConfidence": 0.9
+    },
+    {
+     "text": "Let’s consider now some of the solutions that have been suggested.",
+     "start": 297.72,
+     "end": 302.06,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "One key issue is the way in which information is dealt with.",
+     "start": 302.92,
+     "end": 307.46,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We need more information, but it also needs to be accessible at a global level,",
+     "start": 307.22,
+     "end": 314.34,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "so we need to establish shared standards that we can all agree on for the way in which this information is presented.",
+     "start": 314.28,
+     "end": 322.34,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We already do this in other areas of science, so although this is a challenge, it’s not an impossible task.",
+     "start": 323.08,
+     "end": 331.14,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Then, as all this information’s collected, it needs to be put together so it can be used, and that will involve creating a single database on which it can be entered.",
+     "start": 330.9,
+     "end": 343.84,
+     "alignmentConfidence": 0.97
+    },
+    {
+     "text": "As we continue to push forward new developments, congestion of the space environment is only going to increase.",
+     "start": 344.66,
+     "end": 352.38,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "To cope with this, we need to develop a system like the one I’ve described to coordinate the work of the numerous spacecraft operators,",
+     "start": 352.82,
+     "end": 361.66,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "but i t’s also essential that this system is one that establishes trust in the people that use it, both nationally and at a global level.",
+     "start": 362.08,
+     "end": 371.7,
+     "alignmentConfidence": 0.92
+    },
+    {
+     "text": "One interesting development ...",
+     "start": 372.28,
+     "end": 374.12,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "mention at this",
+     "start": 374.3,
+     "end": 375.3,
+     "alignmentConfidence": 0.6
+    }
+   ],
+   "transcriptReview": {
+    "status": "existing-alignment",
+    "timestampStatus": "automated-not-manually-verified",
+    "note": "Mốc nghe được căn tự động từ kho dictation; có thể lệch vài giây hoặc gộp nhiều lượt thoại."
+   },
+   "groups": [
+    {
+     "id": "c18-t3-p4-g1",
+     "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+     "title": "Space debris and satellites",
+     "questions": [
+      {
+       "id": "c18-t3-q31",
+       "numbers": [
+        31
+       ],
+       "type": "completion",
+       "text": "Would aim to set up legal and {{31}} ways of improving safety.",
+       "key": [
+        "technical"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “technical”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "In order to do this, we’d need to have a set of legal measures, and we’d also have to develop the technical systems to enable us to prevent such accidents.",
+         "start": 116.99,
+         "end": 128.39,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q32",
+       "numbers": [
+        32
+       ],
+       "type": "completion",
+       "text": "Satellites are now quite {{32}} and therefore more widespread.",
+       "key": [
+        "cheap"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “cheap”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "Well, for one thing, satellites are relatively cheap these days , compared with how they were in the past, meaning that more people can afford to put them into space.",
+         "start": 142.97,
+         "end": 154.33,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q33",
+       "numbers": [
+        33
+       ],
+       "type": "completion",
+       "text": "e.g. there are constellations made up of {{33}} of satellites.",
+       "key": [
+        "thousands"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “thousands”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 10,
+         "text": "So there’s a lot more of them out there, and people aren’t just launching single satellites but whole constellations, consisting of thousands of them designed to work together.",
+         "start": 154.59,
+         "end": 167.23,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q34",
+       "numbers": [
+        34
+       ],
+       "type": "completion",
+       "text": "At present, satellites are not required to transmit information to help with their {{34}}.",
+       "key": [
+        "identification"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “identification”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 13,
+         "text": "it doesn’t have to send back any information to Earth to allow its identification .",
+         "start": 181.89,
+         "end": 187.47,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q35",
+       "numbers": [
+        35
+       ],
+       "type": "completion",
+       "text": "There are few systems for {{35}} satellites.",
+       "key": [
+        "tracking"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “tracking”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 15,
+         "text": "when it comes to the safety of satellites, at present we don’t have anything like enough proper ways of tracking them .",
+         "start": 197.99,
+         "end": 206.27,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q36",
+       "numbers": [
+        36
+       ],
+       "type": "completion",
+       "text": "Operators may be unwilling to share details of satellites used for {{36}} or commercial reasons.",
+       "key": [
+        "military"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “military”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 20,
+         "text": "For example, a satellite may be designed for military purposes , or it may have been launched for commercial reasons, and the operators don’t want competitors to have information about it.",
+         "start": 238.49,
+         "end": 251.37,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q37",
+       "numbers": [
+        37
+       ],
+       "type": "completion",
+       "text": "It may be hard to collect details of the object's {{37}} at a given time.",
+       "key": [
+        "location"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “location”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 22,
+         "text": "Details are needed about the object itself, as well as about its location at a particular time – and remember that a satellite isn’t very big,",
+         "start": 258.77,
+         "end": 269.43,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q38",
+       "numbers": [
+        38
+       ],
+       "type": "completion",
+       "text": "Scientists can only make a {{38}} about where the satellite will go.",
+       "key": [
+        "prediction"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “prediction”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 24,
+         "text": "We don’t have any sensors that can constantly follow something moving so fast, so all that the scientists can do is to put forward a prediction concerning where the satellite is heading next .",
+         "start": 273.65,
+         "end": 288.55,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q39",
+       "numbers": [
+        39
+       ],
+       "type": "completion",
+       "text": "The information should be combined in one {{39}}.",
+       "key": [
+        "database"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “database”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 31,
+         "text": "Then, as all this information’s collected, it needs to be put together so it can be used, and that will involve creating a single database on which it can be entered.",
+         "start": 330.9,
+         "end": 343.84,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t3-q40",
+       "numbers": [
+        40
+       ],
+       "type": "completion",
+       "text": "A coordinated system must be designed to create {{40}} in its users.",
+       "key": [
+        "trust"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “trust”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 34,
+         "text": "but i t’s also essential that this system is one that establishes trust in the people that use it, both nationally and at a global level.",
+         "start": 362.08,
+         "end": 371.7,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scoring": {
+  "oneMarkPerNumber": true,
+  "caseSensitive": false,
+  "multiselect": "Câu chọn hai: mỗi lựa chọn đúng một điểm, không phân biệt thứ tự; chọn quá số lượng thì 0 điểm.",
+  "completion": "So khớp không phân biệt hoa thường, chuẩn hoá khoảng trắng; áp giới hạn số từ/số.",
+  "bandNote": "Điểm /40 dùng để tự luyện; không phải điểm IELTS chính thức."
+ },
+ "source": {
+  "answerKey": "Giải Cambridge 18, tr. 107–124",
+  "transcriptCatalog": "dist/listening/catalog.json",
+  "answerCrosschecks": [],
+  "corrections": [
+   "Hộp lựa chọn câu 25–30 không có trong sách giải; hiển thị chữ cái. Sách giải in nhầm mục 25 là “Sid”; theo lời giải, mục 25 là nhân viên kế toán (Accountants).",
+   "Câu 23–24: sách giải in trùng chữ B/C; chuẩn hoá thành A–E theo thứ tự.",
+   "Giới hạn từ Part 1 không được in trong sách giải; hệ thống cho phép tối đa 2 từ để khớp đáp án “Domestic life”, “Animal Magic”."
+  ],
+  "reviewDate": "2026-12-03",
+  "limitations": [
+   "Câu dẫn chứng là gợi ý tự động theo từ khoá; có thể chưa đúng câu chứa ý chính.",
+   "Mốc thời gian audio là căn chỉnh tự động, chưa nghe kiểm tra thủ công."
+  ]
+ }
+}

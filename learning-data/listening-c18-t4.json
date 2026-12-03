@@ -1,0 +1,2946 @@
+{
+ "id": "c18-t4-listening",
+ "book": 18,
+ "test": 4,
+ "title": "Cambridge 18 · Listening Test 4",
+ "totalMarks": 40,
+ "parts": [
+  {
+   "part": 1,
+   "title": "A job through an employment agency",
+   "audio": "https://ms-hien-audio-delivery.hiennguyenngocle0307.chatgpt.site/audio/c18-t4-p1.mp3",
+   "transcript": [
+    {
+     "text": "Hello?",
+     "start": 46.2,
+     "end": 46.76,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Oh, hello.",
+     "start": 47.26,
+     "end": 48.08,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Is that Julie Davison?",
+     "start": 47.84,
+     "end": 49.34,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yes.",
+     "start": 49.58,
+     "end": 50.34,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "This is Greg Preston from the Employment Agency.",
+     "start": 50.68,
+     "end": 54.22,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We met last week when you came in to enquire about office work.",
+     "start": 54.62,
+     "end": 58.7,
+     "alignmentConfidence": 0.77
+    },
+    {
+     "text": "Oh, that’s right.",
+     "start": 58.5,
+     "end": 60.08,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Now we’ve just had some details come in of a job which might interest you.",
+     "start": 60.4,
+     "end": 65.38,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "OK.",
+     "start": 65.87,
+     "end": 66.12,
+     "alignmentConfidence": 0.0
+    },
+    {
+     "text": "So this is a position for a receptionist – I believe you’ve done that sort of work before?",
+     "start": 66.6,
+     "end": 73.82,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yes, I have, I worked in a sports centre for a couple of years before I got married and had the children.",
+     "start": 74.02,
+     "end": 80.08,
+     "alignmentConfidence": 0.95
+    },
+    {
+     "text": "Right.",
+     "start": 81.06,
+     "end": 81.31,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, this job’s in Fordham, so not too far away for you, and it’s at the medical centre there .",
+     "start": 81.4,
+     "end": 88.74,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "OK.",
+     "start": 88.74,
+     "end": 89.22,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So where exactly is that?",
+     "start": 89.74,
+     "end": 91.5,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It’s quite near the station, on Chastons Road .",
+     "start": 91.44,
+     "end": 95.44,
+     "alignmentConfidence": 0.88
+    },
+    {
+     "text": "Sorry?",
+     "start": 95.42,
+     "end": 96.08,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Chastons Road- that’s C-H-A-S-T-O-N-S.",
+     "start": 96.67,
+     "end": 107.86,
+     "alignmentConfidence": 0.91
+    },
+    {
+     "text": "OK, thanks.",
+     "start": 107.62,
+     "end": 108.9,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So what would the work involve?",
+     "start": 109.3,
+     "end": 111.06,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Dealing with enquiries from patients?",
+     "start": 110.82,
+     "end": 113.32,
+     "alignmentConfidence": 0.8
+    },
+    {
+     "text": "Yes, and you’d also be involved in making appointments , whether face to face or on the phone.",
+     "start": 113.36,
+     "end": 121.56,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And rescheduling them if necessary.",
+     "start": 121.78,
+     "end": 124.1,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Fine, that shouldn’t be a problem.",
+     "start": 124.5,
+     "end": 126.16,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And another of your duties would be keeping the centre’s database up-to-date .",
+     "start": 126.76,
+     "end": 132.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Then you might have other general administrative duties as well, but those would be the main ones.",
+     "start": 132.62,
+     "end": 139.72,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "OK.",
+     "start": 168.24,
+     "end": 168.49,
+     "alignmentConfidence": 0.0
+    },
+    {
+     "text": "Now when the details came in, I immediately thought of you because one thing they do require is someone with experience ,",
+     "start": 196.99,
+     "end": 206.31,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "and you did mention your work at the sports centre when you came in to see us.",
+     "start": 206.79,
+     "end": 211.51,
+     "alignmentConfidence": 0.94
+    },
+    {
+     "text": "Yes, in fact I enjoyed that job.",
+     "start": 211.27,
+     "end": 214.21,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Is there anything else they’re looking for?",
+     "start": 214.81,
+     "end": 216.77,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, they say it’s quite a high-pressure environment, they’re always very busy, and patients are often under stress, so they want someone who can cope with that",
+     "start": 217.25,
+     "end": 229.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "and stay calm, and at the same time be confident when interacting with the public.",
+     "start": 229.23,
+     "end": 236.63,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, after dealing with three children all under five, I reckon I can cope with that.",
+     "start": 236.39,
+     "end": 242.23,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I’m sure you can.",
+     "start": 242.11,
+     "end": 243.77,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And then another thing they mention is that they’re looking for someone with good IT skills ...",
+     "start": 244.25,
+     "end": 251.45,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Not a problem.",
+     "start": 251.45,
+     "end": 252.43,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So you’d be interested in following this up?",
+     "start": 252.75,
+     "end": 255.75,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Sure.",
+     "start": 255.65,
+     "end": 256.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "When would it start?",
+     "start": 256.77,
+     "end": 258.09,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, they’re looking for someone from the beginning of next month, but I should tell you that this isn’t a permanent job, it’s temporary , so the contract would be just to the end of September.",
+     "start": 258.19,
+     "end": 271.25,
+     "alignmentConfidence": 0.97
+    },
+    {
+     "text": "But they do say that there could be further opportunities after that.",
+     "start": 271.75,
+     "end": 276.25,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "OK.",
+     "start": 276.62,
+     "end": 276.87,
+     "alignmentConfidence": 0.0
+    },
+    {
+     "text": "And what would the hours be?",
+     "start": 277.23,
+     "end": 279.05,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, they want someone who can start at a quarter to eight in the morning could you manage that?",
+     "start": 279.15,
+     "end": 285.25,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yes, my husband would have to get the kids up and off to my mother’s – she’s going to be looking after them while I’m at work.",
+     "start": 285.43,
+     "end": 292.87,
+     "alignmentConfidence": 0.96
+    },
+    {
+     "text": "What time would I finish?",
+     "start": 293.47,
+     "end": 294.99,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "One fifteen .",
+     "start": 295.39,
+     "end": 296.27,
+     "alignmentConfidence": 0.0
+    },
+    {
+     "text": "That should work out all right.",
+     "start": 296.67,
+     "end": 298.39,
+     "alignmentConfidence": 0.67
+    },
+    {
+     "text": "I can pick the kids up on my way home, and then I’ll have the afternoon with them.",
+     "start": 298.57,
+     "end": 303.01,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Oh, one thing ...",
+     "start": 303.05,
+     "end": 304.49,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "is there parking available for staff at the centre ?",
+     "start": 304.95,
+     "end": 307.73,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yes, there is.",
+     "start": 307.83,
+     "end": 309.37,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "and it’s also on a bus route.",
+     "start": 309.37,
+     "end": 311.31,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Right.",
+     "start": 311.57,
+     "end": 312.29,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, I expect I’ll have the car but it’s good to know that.",
+     "start": 312.63,
+     "end": 315.59,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "OK, so where do I go from here?",
+     "start": 316.3,
+     "end": 319.05,
+     "alignmentConfidence": 0.88
+    },
+    {
+     "text": "Well, if you’re happy for me to do so, I’ll forward your CV and references, and then the best thing would probably be for you to phone them so they can arrange for an interview.",
+     "start": 318.81,
+     "end": 332.41,
+     "alignmentConfidence": 0.97
+    },
+    {
+     "text": "Great.",
+     "start": 332.49,
+     "end": 333.19,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well thank you very much.",
+     "start": 333.27,
+     "end": 334.73,
+     "alignmentConfidence": 0.8
+    },
+    {
+     "text": "You’re welcome.",
+     "start": 334.73,
+     "end": 335.71,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Bye now.",
+     "start": 335.97,
+     "end": 336.77,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Bye.",
+     "start": 336.67,
+     "end": 337.27,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "existing-alignment",
+    "timestampStatus": "automated-not-manually-verified",
+    "note": "Mốc nghe được căn tự động từ kho dictation; có thể lệch vài giây hoặc gộp nhiều lượt thoại."
+   },
+   "groups": [
+    {
+     "id": "c18-t4-p1-g1",
+     "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "title": "Job details",
+     "questions": [
+      {
+       "id": "c18-t4-q1",
+       "numbers": [
+        1
+       ],
+       "type": "completion",
+       "text": "Role: {{1}}",
+       "key": [
+        "receptionist"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “receptionist”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 9,
+         "text": "So this is a position for a receptionist – I believe you’ve done that sort of work before?",
+         "start": 66.6,
+         "end": 73.82,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q2",
+       "numbers": [
+        2
+       ],
+       "type": "completion",
+       "text": "Location: Fordham {{2}} Centre",
+       "key": [
+        "Medical"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “Medical”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 12,
+         "text": "Well, this job’s in Fordham, so not too far away for you, and it’s at the medical centre there .",
+         "start": 81.4,
+         "end": 88.74,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q3",
+       "numbers": [
+        3
+       ],
+       "type": "completion",
+       "text": "{{3}} Road, Fordham",
+       "key": [
+        "Chastons"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “Chastons”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 15,
+         "text": "It’s quite near the station, on Chastons Road .",
+         "start": 91.44,
+         "end": 95.44,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q4",
+       "numbers": [
+        4
+       ],
+       "type": "completion",
+       "text": "Work involves: making {{4}} and reorganising them",
+       "key": [
+        "appointments"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “appointments”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 21,
+         "text": "Yes, and you’d also be involved in making appointments , whether face to face or on the phone.",
+         "start": 113.36,
+         "end": 121.56,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q5",
+       "numbers": [
+        5
+       ],
+       "type": "completion",
+       "text": "Work involves: maintaining the internal {{5}}",
+       "key": [
+        "database"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “database”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 24,
+         "text": "And another of your duties would be keeping the centre’s database up-to-date .",
+         "start": 126.76,
+         "end": 132.04,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q6",
+       "numbers": [
+        6
+       ],
+       "type": "completion",
+       "text": "Requirements: {{6}} (essential)",
+       "key": [
+        "experience"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “experience”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 27,
+         "text": "Now when the details came in, I immediately thought of you because one thing they do require is someone with experience ,",
+         "start": 196.99,
+         "end": 206.31,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q7",
+       "numbers": [
+        7
+       ],
+       "type": "completion",
+       "text": "Requirements: a calm and {{7}} manner",
+       "key": [
+        "confident"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “confident”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 32,
+         "text": "and stay calm, and at the same time be confident when interacting with the public.",
+         "start": 229.23,
+         "end": 236.63,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q8",
+       "numbers": [
+        8
+       ],
+       "type": "completion",
+       "text": "Other information: a {{8}} job – further opportunities may be available",
+       "key": [
+        "temporary"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “temporary”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 40,
+         "text": "Well, they’re looking for someone from the beginning of next month, but I should tell you that this isn’t a permanent job, it’s temporary , so the contract would be just to the end of September.",
+         "start": 258.19,
+         "end": 271.25,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q9",
+       "numbers": [
+        9
+       ],
+       "type": "completion",
+       "text": "Hours: 7.45 a.m. to {{9}} p.m. Monday to Friday",
+       "key": [
+        "1:15",
+        "1.15"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Đáp án: 1:15 / 1.15. Nghe lại đoạn tương ứng trong transcript để tìm cách diễn đạt lại.",
+       "evidence": [],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q10",
+       "numbers": [
+        10
+       ],
+       "type": "completion",
+       "text": "{{10}} is available onsite",
+       "key": [
+        "parking"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": true,
+        "instruction": "ONE WORD AND/OR A NUMBER"
+       },
+       "why": "Trong audio có câu chứa đáp án “parking”; điền đúng dạng từ và giới hạn ONE WORD AND/OR A NUMBER.",
+       "evidence": [
+        {
+         "sentenceIndex": 51,
+         "text": "is there parking available for staff at the centre ?",
+         "start": 304.95,
+         "end": 307.73,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "title": "The Museum of Farming Life",
+   "audio": "https://ms-hien-audio-delivery.hiennguyenngocle0307.chatgpt.site/audio/c18-t4-p2.mp3",
+   "transcript": [
+    {
+     "text": "Good morning everyone, and welcome to the Museum of Farming Life.",
+     "start": 49.74,
+     "end": 54.88,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I understand it’s your first visit here, so I’d like to give you some background information about the museum and then explain a little about what you can see during your visit.",
+     "start": 55.3,
+     "end": 66.64,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So, where we’re standing at the moment is the entrance to a large building that was constructed in 1880 as the home of a local businessman .",
+     "start": 67.5,
+     "end": 78.54,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Alfred Palmer, of the Palmer biscuit factory.",
+     "start": 78.3,
+     "end": 82.0,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It was later sold and became a hall of residence for students in 1911, and a museum in 1951.",
+     "start": 82.78,
+     "end": 91.78,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In 2005, a modern extension was built to accommodate the museum’s collections.",
+     "start": 92.82,
+     "end": 99.5,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The museum’s owned by the university, and apart from two rooms that are our offices, the university uses the main part of the building.",
+     "start": 100.78,
+     "end": 111.34,
+     "alignmentConfidence": 0.96
+    },
+    {
+     "text": "You may see students going into the building for lessons , but it’s not open to museum visitors, I’m afraid.",
+     "start": 111.8,
+     "end": 118.64,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It’s a shame because the interior architectural features are outstanding, especially the room that used to be the library.",
+     "start": 119.3,
+     "end": 128.14,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Luckily, we’ve managed to keep entry to the museum free.",
+     "start": 129.12,
+     "end": 133.24,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "This includes access to all the galleries, outdoor areas and the rooms for special exhibitions.",
+     "start": 134.06,
+     "end": 141.02,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We run activities for children and students, such as the museum club, for which there’s no charge.",
+     "start": 141.52,
+     "end": 150.02,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We do have a donation box just over there so feel free to give whatever amount you consider appropriate .",
+     "start": 150.72,
+     "end": 158.58,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "We do have a cloakroom, if you’d like to leave your coats and bags somewhere .",
+     "start": 159.84,
+     "end": 164.88,
+     "alignmentConfidence": 0.93
+    },
+    {
+     "text": "Unlike other museums, photography is allowed here, so you might like to keep your cameras with you.",
+     "start": 166.1,
+     "end": 174.52,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "You might be more comfortable not carrying around heavy rucksacks, though keep your coats and jackets on as it’s quite cold in the museum garden today .",
+     "start": 174.52,
+     "end": 184.28,
+     "alignmentConfidence": 0.96
+    },
+    {
+     "text": "I’d like to tell you about the different areas of the museum.",
+     "start": 231.17,
+     "end": 235.01,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Just inside, and outside the main gallery, we have an area called Four Seasons.",
+     "start": 235.91,
+     "end": 242.33,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Here you can watch a four-minute animation of a woodland scene.",
+     "start": 242.89,
+     "end": 247.37,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It was designed especially for the museum by a group of young people on a film studies course , and it’s beautiful.",
+     "start": 247.91,
+     "end": 255.07,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Children absolutely love it, but then, so do adults.",
+     "start": 254.83,
+     "end": 259.27,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The main gallery’s called Town and Country.",
+     "start": 260.19,
+     "end": 263.51,
+     "alignmentConfidence": 0.86
+    },
+    {
+     "text": "It includes a photographic collection of prize-winning sheep and shepherds.",
+     "start": 263.97,
+     "end": 269.83,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Leaving Town and Country, you enter Farmhouse Kitchen, which is ...",
+     "start": 269.93,
+     "end": 275.11,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "well, self-explanatory.",
+     "start": 274.87,
+     "end": 276.61,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Here we have the oldest collection of equipment for making butter and cheese in the country.",
+     "start": 277.29,
+     "end": 283.59,
+     "alignmentConfidence": 0.94
+    },
+    {
+     "text": "And this morning, a specialist cheesemaker will be giving demonstrations of how it’s produced.",
+     "start": 284.09,
+     "end": 290.25,
+     "alignmentConfidence": 0.86
+    },
+    {
+     "text": "You may even get to try some.",
+     "start": 290.53,
+     "end": 292.33,
+     "alignmentConfidence": 0.86
+    },
+    {
+     "text": "After that, you can go in two directions.",
+     "start": 293.19,
+     "end": 296.81,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "To the right is a staircase that takes you up to a landing from where you can look down on the galleries.",
+     "start": 297.39,
+     "end": 304.37,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "To the left is a room called A Year on the Farm.",
+     "start": 305.09,
+     "end": 309.07,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "There’s lots of seating here as sometimes we use the room for school visits, so it’s a good place to stop for a rest.",
+     "start": 309.48,
+     "end": 317.01,
+     "alignmentConfidence": 0.96
+    },
+    {
+     "text": "If you’re feeling competitive, you can take our memory test in which you answer questions about things you’ve seen in the museum .",
+     "start": 317.91,
+     "end": 326.21,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The next area’s called Wagon Walk.",
+     "start": 327.19,
+     "end": 329.57,
+     "alignmentConfidence": 0.83
+    },
+    {
+     "text": "This contains farm carts from nearly every part of the country.",
+     "start": 330.17,
+     "end": 334.95,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It’s surprising how much regional variation there was.",
+     "start": 334.71,
+     "end": 339.61,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Beside the carts are display boards with information about each one.",
+     "start": 339.97,
+     "end": 344.69,
+     "alignmentConfidence": 0.91
+    },
+    {
+     "text": "The carts are old and fragile, so we ask you to keep your children close to you and ensure they don’t climb on the carts .",
+     "start": 345.25,
+     "end": 353.97,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "From Wagon Walk, you can either make your way back to reception or go out into the garden – or even go back to take another look in the galleries.",
+     "start": 354.95,
+     "end": 365.11,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In the far corner of the garden is Bees are Magic, but we’re redeveloping this area so you can’t visit that at the moment .",
+     "start": 366.07,
+     "end": 374.47,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "You can still buy our honey in the shop, though.",
+     "start": 374.85,
+     "end": 377.91,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Finally, there’s The Pond, which contains all kinds of interesting wildlife.",
+     "start": 378.81,
+     "end": 384.09,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "There are baby ducks that are only a few days old, as well as tiny frogs .",
+     "start": 385.03,
+     "end": 389.93,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The Pond isn’t deep and there’s a fence around it, so it’s perfectly safe for children.",
+     "start": 390.31,
+     "end": 396.67,
+     "alignmentConfidence": 0.94
+    }
+   ],
+   "transcriptReview": {
+    "status": "existing-alignment",
+    "timestampStatus": "automated-not-manually-verified",
+    "note": "Mốc nghe được căn tự động từ kho dictation; có thể lệch vài giây hoặc gộp nhiều lượt thoại."
+   },
+   "groups": [
+    {
+     "id": "c18-t4-p2-g1",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "title": "Museum of Farming Life",
+     "questions": [
+      {
+       "id": "c18-t4-q11",
+       "numbers": [
+        11
+       ],
+       "type": "single",
+       "text": "The museum building was originally",
+       "key": "B",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "a factory."
+        },
+        {
+         "key": "B",
+         "text": "a private home."
+        },
+        {
+         "key": "C",
+         "text": "a hall of residence."
+        }
+       ],
+       "why": "Đáp án B (a private home.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 2,
+         "text": "So, where we’re standing at the moment is the entrance to a large building that was constructed in 1880 as the home of a local businessman .",
+         "start": 67.5,
+         "end": 78.54,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q12",
+       "numbers": [
+        12
+       ],
+       "type": "single",
+       "text": "The university uses part of the museum building as",
+       "key": "A",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "teaching rooms."
+        },
+        {
+         "key": "B",
+         "text": "a research library."
+        },
+        {
+         "key": "C",
+         "text": "administration offices."
+        }
+       ],
+       "why": "Đáp án A (teaching rooms.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 6,
+         "text": "The museum’s owned by the university, and apart from two rooms that are our offices, the university uses the main part of the building.",
+         "start": 100.78,
+         "end": 111.34,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q13",
+       "numbers": [
+        13
+       ],
+       "type": "single",
+       "text": "What does the guide say about the entrance fee?",
+       "key": "A",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "Visitors decide whether or not they wish to pay."
+        },
+        {
+         "key": "B",
+         "text": "Only children and students receive a discount."
+        },
+        {
+         "key": "C",
+         "text": "The museum charges extra for special exhibitions."
+        }
+       ],
+       "why": "Đáp án A (Visitors decide whether or not they wish to pay.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q14",
+       "numbers": [
+        14
+       ],
+       "type": "single",
+       "text": "What are visitors advised to leave in the cloakroom?",
+       "key": "C",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "cameras"
+        },
+        {
+         "key": "B",
+         "text": "coats"
+        },
+        {
+         "key": "C",
+         "text": "bags"
+        }
+       ],
+       "why": "Đáp án C (bags). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 13,
+         "text": "We do have a cloakroom, if you’d like to leave your coats and bags somewhere .",
+         "start": 159.84,
+         "end": 164.88,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    },
+    {
+     "id": "c18-t4-p2-g2",
+     "instruction": "What information does the speaker give about each of the following areas of the museum? Choose SIX answers from the box, A–G.",
+     "title": "Areas of the museum",
+     "note": "Sách giải không in lại hộp lựa chọn A–G; trên web chỉ hiện chữ cái A–G. Mở sách Cambridge 18 (bản giấy) trang tương ứng để xem nội dung từng lựa chọn khi làm phần này.",
+     "questions": [
+      {
+       "id": "c18-t4-q15",
+       "numbers": [
+        15
+       ],
+       "type": "single",
+       "text": "Four Seasons",
+       "key": "F",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": ""
+        },
+        {
+         "key": "B",
+         "text": ""
+        },
+        {
+         "key": "C",
+         "text": ""
+        },
+        {
+         "key": "D",
+         "text": ""
+        },
+        {
+         "key": "E",
+         "text": ""
+        },
+        {
+         "key": "F",
+         "text": ""
+        },
+        {
+         "key": "G",
+         "text": ""
+        }
+       ],
+       "why": "Đáp án F (). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 17,
+         "text": "Just inside, and outside the main gallery, we have an area called Four Seasons.",
+         "start": 235.91,
+         "end": 242.33,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q16",
+       "numbers": [
+        16
+       ],
+       "type": "single",
+       "text": "Farmhouse Kitchen",
+       "key": "G",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": ""
+        },
+        {
+         "key": "B",
+         "text": ""
+        },
+        {
+         "key": "C",
+         "text": ""
+        },
+        {
+         "key": "D",
+         "text": ""
+        },
+        {
+         "key": "E",
+         "text": ""
+        },
+        {
+         "key": "F",
+         "text": ""
+        },
+        {
+         "key": "G",
+         "text": ""
+        }
+       ],
+       "why": "Đáp án G (). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 23,
+         "text": "Leaving Town and Country, you enter Farmhouse Kitchen, which is ...",
+         "start": 269.93,
+         "end": 275.11,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q17",
+       "numbers": [
+        17
+       ],
+       "type": "single",
+       "text": "A Year on the Farm",
+       "key": "E",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": ""
+        },
+        {
+         "key": "B",
+         "text": ""
+        },
+        {
+         "key": "C",
+         "text": ""
+        },
+        {
+         "key": "D",
+         "text": ""
+        },
+        {
+         "key": "E",
+         "text": ""
+        },
+        {
+         "key": "F",
+         "text": ""
+        },
+        {
+         "key": "G",
+         "text": ""
+        }
+       ],
+       "why": "Đáp án E (). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 30,
+         "text": "To the left is a room called A Year on the Farm.",
+         "start": 305.09,
+         "end": 309.07,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q18",
+       "numbers": [
+        18
+       ],
+       "type": "single",
+       "text": "Wagon Walk",
+       "key": "A",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": ""
+        },
+        {
+         "key": "B",
+         "text": ""
+        },
+        {
+         "key": "C",
+         "text": ""
+        },
+        {
+         "key": "D",
+         "text": ""
+        },
+        {
+         "key": "E",
+         "text": ""
+        },
+        {
+         "key": "F",
+         "text": ""
+        },
+        {
+         "key": "G",
+         "text": ""
+        }
+       ],
+       "why": "Đáp án A (). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 33,
+         "text": "The next area’s called Wagon Walk.",
+         "start": 327.19,
+         "end": 329.57,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q19",
+       "numbers": [
+        19
+       ],
+       "type": "single",
+       "text": "Bees are Magic",
+       "key": "C",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": ""
+        },
+        {
+         "key": "B",
+         "text": ""
+        },
+        {
+         "key": "C",
+         "text": ""
+        },
+        {
+         "key": "D",
+         "text": ""
+        },
+        {
+         "key": "E",
+         "text": ""
+        },
+        {
+         "key": "F",
+         "text": ""
+        },
+        {
+         "key": "G",
+         "text": ""
+        }
+       ],
+       "why": "Đáp án C (). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 39,
+         "text": "In the far corner of the garden is Bees are Magic, but we’re redeveloping this area so you can’t visit that at the moment .",
+         "start": 366.07,
+         "end": 374.47,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q20",
+       "numbers": [
+        20
+       ],
+       "type": "single",
+       "text": "The Pond",
+       "key": "B",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": ""
+        },
+        {
+         "key": "B",
+         "text": ""
+        },
+        {
+         "key": "C",
+         "text": ""
+        },
+        {
+         "key": "D",
+         "text": ""
+        },
+        {
+         "key": "E",
+         "text": ""
+        },
+        {
+         "key": "F",
+         "text": ""
+        },
+        {
+         "key": "G",
+         "text": ""
+        }
+       ],
+       "why": "Đáp án B (). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 41,
+         "text": "Finally, there’s The Pond, which contains all kinds of interesting wildlife.",
+         "start": 378.81,
+         "end": 384.09,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Origami in the classroom",
+   "audio": "https://ms-hien-audio-delivery.hiennguyenngocle0307.chatgpt.site/audio/c18-t4-p3.mp3",
+   "transcript": [
+    {
+     "text": "So now I want you to discuss the lesson we’ve just been watching on the video and think about the ways in which origami can be a useful educational tool.",
+     "start": 61.36,
+     "end": 71.48,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Can you all work with the person sitting next to you ...",
+     "start": 72.06,
+     "end": 75.26,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I had no idea that such a simple thing like folding squares of paper to make the shape of something like a bird could be such an amazing tool.",
+     "start": 76.14,
+     "end": 84.54,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It’s made me see origami in a whole new light.",
+     "start": 84.96,
+     "end": 87.6,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I know.",
+     "start": 87.5,
+     "end": 88.52,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It was interesting to see the educational skills the children were developing by doing origami.",
+     "start": 88.8,
+     "end": 94.14,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "On the video you could see them really listening hard to make sure they did all the steps in the right order to make the bird.",
+     "start": 93.9,
+     "end": 101.96,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That’s right.",
+     "start": 101.96,
+     "end": 102.92,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In this lesson they were working individually but it would also be interesting to see if the children could work out how to make something simple without being given any direction.",
+     "start": 103.12,
+     "end": 113.96,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That would help with building teamwork as well.",
+     "start": 114.46,
+     "end": 117.12,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yes, but much more of a challenge.",
+     "start": 117.1,
+     "end": 119.78,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "One thing that really stood out for me was that the children were all having fun while being taught something new.",
+     "start": 120.18,
+     "end": 126.98,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Which is a key aim of any lesson with this age group.",
+     "start": 127.0,
+     "end": 129.84,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And although these kids had no problems with folding the paper, with younger children you could do origami to help practise fine motor skills.",
+     "start": 130.22,
+     "end": 139.06,
+     "alignmentConfidence": 0.96
+    },
+    {
+     "text": "Absolutely.",
+     "start": 139.14,
+     "end": 139.94,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Shall we talk about the individual children we saw on the video?",
+     "start": 140.88,
+     "end": 145.12,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I wrote all their names down and took some notes.",
+     "start": 145.52,
+     "end": 148.8,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yes, I did too.",
+     "start": 148.56,
+     "end": 150.32,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "OK, good.",
+     "start": 150.43,
+     "end": 151.5,
+     "alignmentConfidence": 0.5
+    },
+    {
+     "text": "Let’s start with Sid.",
+     "start": 151.9,
+     "end": 153.68,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "He was interesting because before they started doing the origami, he was being quite disruptive.",
+     "start": 154.02,
+     "end": 160.16,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yes.",
+     "start": 161.0,
+     "end": 161.25,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "He really benefited from having to use his hands – it helped him to settle down and start concentrating .",
+     "start": 161.28,
+     "end": 168.48,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yes, I noticed that too.",
+     "start": 168.64,
+     "end": 170.8,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "What about Jack?",
+     "start": 171.06,
+     "end": 172.84,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I noticed he seemed to want to work things out for himself.",
+     "start": 173.16,
+     "end": 177.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mmm.",
+     "start": 177.26,
+     "end": 177.51,
+     "alignmentConfidence": 0.0
+    },
+    {
+     "text": "You could see him trying out different things rather than asking the teacher for help .",
+     "start": 177.72,
+     "end": 182.64,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "What did you make of Naomi?",
+     "start": 183.52,
+     "end": 185.14,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "She seemed to be losing interest at one point but then she decided she wanted her mouse to be the best and that motivated her to try harder .",
+     "start": 185.82,
+     "end": 194.94,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "She didn’t seem satisfied with hers in the end, though.",
+     "start": 195.12,
+     "end": 198.62,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "No.",
+     "start": 199.14,
+     "end": 199.39,
+     "alignmentConfidence": 0.0
+    },
+    {
+     "text": "Anya was such a star.",
+     "start": 199.9,
+     "end": 202.56,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "She listened so carefully and then produced the perfect bird with very little effort .",
+     "start": 202.9,
+     "end": 209.66,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mmm – I think the teacher could have increased the level of difficulty for her.",
+     "start": 209.85,
+     "end": 214.4,
+     "alignmentConfidence": 0.93
+    },
+    {
+     "text": "Maybe.",
+     "start": 214.26,
+     "end": 215.14,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I think it was the first time Zara had come across origami.",
+     "start": 216.12,
+     "end": 220.1,
+     "alignmentConfidence": 0.92
+    },
+    {
+     "text": "She looked as if she didn’t really get what was going on.",
+     "start": 220.3,
+     "end": 223.36,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "She seemed unsure about what she was supposed to do .",
+     "start": 223.36,
+     "end": 226.92,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "but in the end hers didn’t turn out too badly.",
+     "start": 226.68,
+     "end": 229.92,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Yeah.",
+     "start": 230.16,
+     "end": 230.7,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I’m sure it was a positive learning experience for her.",
+     "start": 230.66,
+     "end": 233.82,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mmm.",
+     "start": 254.91,
+     "end": 255.16,
+     "alignmentConfidence": 0.0
+    },
+    {
+     "text": "I think one reason why the origami activity worked so well in this class was that the teacher was well prepared.",
+     "start": 276.23,
+     "end": 283.83,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Right.",
+     "start": 283.59,
+     "end": 284.45,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I think it would have taken me ages to prepare examples, showing each of the steps involved in making the bird.",
+     "start": 285.05,
+     "end": 291.63,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But that was a really good idea .",
+     "start": 291.83,
+     "end": 294.15,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The children could see what they were aiming for – and much better for them to be able to hold something, rather than just looking at pictures.",
+     "start": 294.33,
+     "end": 302.27,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Mmm – those physical examples supported her verbal explanations really well.",
+     "start": 302.27,
+     "end": 307.53,
+     "alignmentConfidence": 0.9
+    },
+    {
+     "text": "It’s strange that origami isn’t used more widely.",
+     "start": 307.63,
+     "end": 310.71,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Why do you think that is?",
+     "start": 311.35,
+     "end": 312.99,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, teachers may just feel it’s not that appealing to children who are used to doing everything on computers, especially boys.",
+     "start": 312.75,
+     "end": 320.87,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Even if they’re aware of the benefits.",
+     "start": 320.93,
+     "end": 323.01,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Oh, I don’t know.",
+     "start": 323.05,
+     "end": 324.15,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It’s no different to any other craft activity.",
+     "start": 324.19,
+     "end": 327.03,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I bet it’s because so many teachers are clumsy like me .",
+     "start": 327.59,
+     "end": 331.59,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "That’s true - too much effort required if you’re not good with your hands .",
+     "start": 331.77,
+     "end": 336.15,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Well, anyway, I think we should try it out in our maths teaching practice with Year 3 .",
+     "start": 335.91,
+     "end": 342.61,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "I can see using origami is a really engaging way of reinforcing children’s knowledge of geometric shapes, like they were doing in the video,",
+     "start": 342.89,
+     "end": 351.99,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "but I think it would also work really well for presenting fractions, which is coming up soon .",
+     "start": 352.21,
+     "end": 358.83,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Good idea – that’s something most of the kids in that class might struggle with.",
+     "start": 358.79,
+     "end": 363.81,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Origami would also be good practice for using symmetry- but I think they did that last term.",
+     "start": 364.02,
+     "end": 369.93,
+     "alignmentConfidence": 0.94
+    },
+    {
+     "text": "OK – well let’s try and get some ideas together and plan the lesson next week.",
+     "start": 370.23,
+     "end": 375.89,
+     "alignmentConfidence": 0.93
+    },
+    {
+     "text": "OK, if you could all stop ...",
+     "start": 376.38,
+     "end": 379.21,
+     "alignmentConfidence": 0.67
+    }
+   ],
+   "transcriptReview": {
+    "status": "existing-alignment",
+    "timestampStatus": "automated-not-manually-verified",
+    "note": "Mốc nghe được căn tự động từ kho dictation; có thể lệch vài giây hoặc gộp nhiều lượt thoại."
+   },
+   "groups": [
+    {
+     "id": "c18-t4-p3-g1",
+     "instruction": "Choose TWO letters, A–E.",
+     "title": "Origami in the classroom",
+     "questions": [
+      {
+       "id": "c18-t4-q21-22",
+       "numbers": [
+        21,
+        22
+       ],
+       "type": "multiselect",
+       "text": "Which TWO educational skills were shown in the video of children doing origami?",
+       "key": [
+        "B",
+        "D"
+       ],
+       "marks": 2,
+       "choose": 2,
+       "choices": [
+        {
+         "key": "A",
+         "text": "solving problems"
+        },
+        {
+         "key": "B",
+         "text": "following instructions"
+        },
+        {
+         "key": "C",
+         "text": "working cooperatively"
+        },
+        {
+         "key": "D",
+         "text": "learning through play"
+        },
+        {
+         "key": "E",
+         "text": "developing hand-eye coordination"
+        }
+       ],
+       "why": "Đáp án B (following instructions) + D (learning through play). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 5,
+         "text": "It was interesting to see the educational skills the children were developing by doing origami.",
+         "start": 88.8,
+         "end": 94.14,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    },
+    {
+     "id": "c18-t4-p3-g2",
+     "instruction": "What did the students think about each of the following children in the video? Choose FIVE answers from the box, A–G.",
+     "title": "Children in the video",
+     "note": "Sách giải không in lại hộp lựa chọn A–G; trên web chỉ hiện chữ cái A–G. Mở sách Cambridge 18 (bản giấy) trang tương ứng để xem nội dung từng lựa chọn khi làm phần này.",
+     "questions": [
+      {
+       "id": "c18-t4-q23",
+       "numbers": [
+        23
+       ],
+       "type": "single",
+       "text": "Sid",
+       "key": "D",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": ""
+        },
+        {
+         "key": "B",
+         "text": ""
+        },
+        {
+         "key": "C",
+         "text": ""
+        },
+        {
+         "key": "D",
+         "text": ""
+        },
+        {
+         "key": "E",
+         "text": ""
+        },
+        {
+         "key": "F",
+         "text": ""
+        },
+        {
+         "key": "G",
+         "text": ""
+        }
+       ],
+       "why": "Đáp án D (). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 19,
+         "text": "Let’s start with Sid.",
+         "start": 151.9,
+         "end": 153.68,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q24",
+       "numbers": [
+        24
+       ],
+       "type": "single",
+       "text": "Jack",
+       "key": "A",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": ""
+        },
+        {
+         "key": "B",
+         "text": ""
+        },
+        {
+         "key": "C",
+         "text": ""
+        },
+        {
+         "key": "D",
+         "text": ""
+        },
+        {
+         "key": "E",
+         "text": ""
+        },
+        {
+         "key": "F",
+         "text": ""
+        },
+        {
+         "key": "G",
+         "text": ""
+        }
+       ],
+       "why": "Đáp án A (). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 24,
+         "text": "What about Jack?",
+         "start": 171.06,
+         "end": 172.84,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q25",
+       "numbers": [
+        25
+       ],
+       "type": "single",
+       "text": "Naomi",
+       "key": "C",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": ""
+        },
+        {
+         "key": "B",
+         "text": ""
+        },
+        {
+         "key": "C",
+         "text": ""
+        },
+        {
+         "key": "D",
+         "text": ""
+        },
+        {
+         "key": "E",
+         "text": ""
+        },
+        {
+         "key": "F",
+         "text": ""
+        },
+        {
+         "key": "G",
+         "text": ""
+        }
+       ],
+       "why": "Đáp án C (). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 28,
+         "text": "What did you make of Naomi?",
+         "start": 183.52,
+         "end": 185.14,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q26",
+       "numbers": [
+        26
+       ],
+       "type": "single",
+       "text": "Anya",
+       "key": "G",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": ""
+        },
+        {
+         "key": "B",
+         "text": ""
+        },
+        {
+         "key": "C",
+         "text": ""
+        },
+        {
+         "key": "D",
+         "text": ""
+        },
+        {
+         "key": "E",
+         "text": ""
+        },
+        {
+         "key": "F",
+         "text": ""
+        },
+        {
+         "key": "G",
+         "text": ""
+        }
+       ],
+       "why": "Đáp án G (). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 32,
+         "text": "Anya was such a star.",
+         "start": 199.9,
+         "end": 202.56,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q27",
+       "numbers": [
+        27
+       ],
+       "type": "single",
+       "text": "Zara",
+       "key": "F",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": ""
+        },
+        {
+         "key": "B",
+         "text": ""
+        },
+        {
+         "key": "C",
+         "text": ""
+        },
+        {
+         "key": "D",
+         "text": ""
+        },
+        {
+         "key": "E",
+         "text": ""
+        },
+        {
+         "key": "F",
+         "text": ""
+        },
+        {
+         "key": "G",
+         "text": ""
+        }
+       ],
+       "why": "Đáp án F (). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 36,
+         "text": "I think it was the first time Zara had come across origami.",
+         "start": 216.12,
+         "end": 220.1,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    },
+    {
+     "id": "c18-t4-p3-g3",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "id": "c18-t4-q28",
+       "numbers": [
+        28
+       ],
+       "type": "single",
+       "text": "Before starting an origami activity in class, the students think it is important for the teacher to",
+       "key": "A",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "make models that demonstrate the different stages."
+        },
+        {
+         "key": "B",
+         "text": "check children understand the terminology involved."
+        },
+        {
+         "key": "C",
+         "text": "tell children not to worry if they find the activity difficult."
+        }
+       ],
+       "why": "Đáp án A (make models that demonstrate the different stages.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 43,
+         "text": "I think one reason why the origami activity worked so well in this class was that the teacher was well prepared.",
+         "start": 276.23,
+         "end": 283.83,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q29",
+       "numbers": [
+        29
+       ],
+       "type": "single",
+       "text": "The students agree that some teachers might be unwilling to use origami in class because",
+       "key": "B",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "they may not think that crafts are important."
+        },
+        {
+         "key": "B",
+         "text": "they may not have the necessary skills."
+        },
+        {
+         "key": "C",
+         "text": "they may worry that it will take up too much time."
+        }
+       ],
+       "why": "Đáp án B (they may not have the necessary skills.). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 43,
+         "text": "I think one reason why the origami activity worked so well in this class was that the teacher was well prepared.",
+         "start": 276.23,
+         "end": 283.83,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q30",
+       "numbers": [
+        30
+       ],
+       "type": "single",
+       "text": "Why do the students decide to use origami in their maths teaching practice?",
+       "key": "C",
+       "marks": 1,
+       "choices": [
+        {
+         "key": "A",
+         "text": "to correct a particular misunderstanding"
+        },
+        {
+         "key": "B",
+         "text": "to set a challenge"
+        },
+        {
+         "key": "C",
+         "text": "to introduce a new concept"
+        }
+       ],
+       "why": "Đáp án C (to introduce a new concept). Các phương án còn lại là thông tin gây nhiễu hoặc không khớp nội dung được nói.",
+       "evidence": [
+        {
+         "sentenceIndex": 57,
+         "text": "Well, anyway, I think we should try it out in our maths teaching practice with Year 3 .",
+         "start": 335.91,
+         "end": 342.61,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "title": "Victor Hugo",
+   "audio": "https://ms-hien-audio-delivery.hiennguyenngocle0307.chatgpt.site/audio/c18-t4-p4.mp3",
+   "transcript": [
+    {
+     "text": "The person I’ve chosen to talk about is the French writer Victor Hugo – many people have heard of him because his novel, Les Miserables,",
+     "start": 72.35,
+     "end": 82.43,
+     "alignmentConfidence": 0.92
+    },
+    {
+     "text": "which he wrote in 1862, is famous around the world.",
+     "start": 82.74,
+     "end": 87.22,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It became a stage musical in the 1980s, and a film version was also released in 2012.",
+     "start": 88.14,
+     "end": 95.36,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So, some of us, I’m sure, have a pretty general idea of the plot, but we know much less about the author .",
+     "start": 96.04,
+     "end": 103.72,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Today, I’m going to provide a little more insight into this talented man and I’m going to talk particularly about the home he had on the island of Guernsey in the British Channel Islands.",
+     "start": 104.54,
+     "end": 116.66,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "But first, his early career ...",
+     "start": 117.58,
+     "end": 120.2,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "as I’ve said, he was a writer, he was at the height of his career in Paris and he was very highly regarded by his colleagues.",
+     "start": 120.58,
+     "end": 128.94,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "As far as literature was concerned, he was the leading figure of the Romantic movement.",
+     "start": 128.7,
+     "end": 135.28,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "However, as well as being a literary genius, he also gave many speeches about issues like the level of poverty in his society .",
+     "start": 135.88,
+     "end": 145.34,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "He felt very strongly about this and about other areas where change was needed, like education.",
+     "start": 146.1,
+     "end": 153.52,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "This kind of outspoken criticism was not well liked by the rulers of France and, eventually, the emperor – Napoleon III – told Victor Hugo to leave Paris and not return;",
+     "start": 154.12,
+     "end": 168.26,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "in other words, he sent him into exile.",
+     "start": 168.82,
+     "end": 171.78,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So Victor Hugo was forced to reside in other parts of Europe .",
+     "start": 172.84,
+     "end": 177.6,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "Guernsey was actually his third place of exile and he landed there in 1855.",
+     "start": 178.27,
+     "end": 184.62,
+     "alignmentConfidence": 0.95
+    },
+    {
+     "text": "He produced a lot while on Guernsey – including Les Miserables – and to do this, he had to spend a great deal of time in the home that he had there.",
+     "start": 186.02,
+     "end": 196.96,
+     "alignmentConfidence": 0.9
+    },
+    {
+     "text": "This was a property that he bought using the money he’d made in France from the publication of a collection of his poetry .",
+     "start": 197.34,
+     "end": 204.18,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It was the only property he ever owned, and he was very proud of it.",
+     "start": 203.94,
+     "end": 209.74,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The property Victor Hugo bought on Guernsey was a large, five-storey house in the capital town of St Peter Port and he lived there for 15 years,",
+     "start": 214.69,
+     "end": 225.21,
+     "alignmentConfidence": 0.89
+    },
+    {
+     "text": "returning to France in 1870 when Napoleon’s Empire collapsed.",
+     "start": 225.45,
+     "end": 230.57,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "He decorated and furnished each level, or floor, of the house in unique and wonderful ways, and many people consider the inside of the house to be a ‘work of art’.",
+     "start": 230.33,
+     "end": 243.75,
+     "alignmentConfidence": 0.97
+    },
+    {
+     "text": "Today it’s a museum that attracts 200, visitors a year.",
+     "start": 244.43,
+     "end": 250.51,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "He lived in the house with his family ...",
+     "start": 251.37,
+     "end": 253.91,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "and portraits of its members still hang in rooms on the ground floor, along with drawings that he did during his travels that he felt were important to him.",
+     "start": 254.13,
+     "end": 265.43,
+     "alignmentConfidence": 0.9
+    },
+    {
+     "text": "In other ground-floor rooms, there are huge tapestries that he would have designed and loved.",
+     "start": 266.23,
+     "end": 272.59,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "The walls are covered in dark wood panelling that Victor Hugo created himself using wooden furniture that he bought in the market .",
+     "start": 273.41,
+     "end": 282.19,
+     "alignmentConfidence": 0.91
+    },
+    {
+     "text": "The items were relatively inexpensive, and he used them to create intricate carvings.",
+     "start": 282.73,
+     "end": 289.35,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "They gave an atmosphere on the lower level that was shadowy and rather solemn.",
+     "start": 290.11,
+     "end": 295.61,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "On the next level of the house there are two impressive lounges, where he entertained his guests.",
+     "start": 296.63,
+     "end": 303.57,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "One lounge has entirely red furnishings, such as sofas and wall coverings, and the other blue.",
+     "start": 304.43,
+     "end": 313.09,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "There’s a strong Chinese influence in these areas in things like the wallpaper pattern and the lamps – which he would have made himself by copying original versions.",
+     "start": 313.81,
+     "end": 325.41,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "His library, where he left many of his favourite books, forms the hallway to the third floor and was a comfortable area where he could relax and enjoy his afternoons.",
+     "start": 327.32,
+     "end": 339.04,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "And then, at the very top of the house, there’s a room called the Lookout – called that because it looks out over the harbour .",
+     "start": 339.62,
+     "end": 349.46,
+     "alignmentConfidence": 0.96
+    },
+    {
+     "text": "In contrast to the rather dark lower levels, it’s full of light and was like a glass office where he would write until lunchtime- often at his desk.",
+     "start": 350.08,
+     "end": 361.5,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "So, Victor Hugo was a man of many talents, but he was also true to his values.",
+     "start": 362.54,
+     "end": 369.43,
+     "alignmentConfidence": 0.94
+    },
+    {
+     "text": "While living in his house on Guernsey, he entertained many other famous writers, but he also invited a large group of local children from the deprived areas of the island to dinner once a week .",
+     "start": 369.76,
+     "end": 384.16,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "What’s more, he served them their food, which was an extraordinary gesture for the time period.",
+     "start": 384.64,
+     "end": 391.32,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "In 1927, the house was owned by his relatives, and they decided to donate it to the city of Paris .",
+     "start": 392.74,
+     "end": 401.32,
+     "alignmentConfidence": 1.0
+    },
+    {
+     "text": "It has since been restored using photographs from the period and, as I mentioned earlier, is now a museum that is open to the public.",
+     "start": 402.36,
+     "end": 412.82,
+     "alignmentConfidence": 1.0
+    }
+   ],
+   "transcriptReview": {
+    "status": "existing-alignment",
+    "timestampStatus": "automated-not-manually-verified",
+    "note": "Mốc nghe được căn tự động từ kho dictation; có thể lệch vài giây hoặc gộp nhiều lượt thoại."
+   },
+   "groups": [
+    {
+     "id": "c18-t4-p4-g1",
+     "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+     "title": "Victor Hugo's house on Guernsey",
+     "questions": [
+      {
+       "id": "c18-t4-q31",
+       "numbers": [
+        31
+       ],
+       "type": "completion",
+       "text": "We know more about its overall {{31}} than about its author.",
+       "key": [
+        "plot"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “plot”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 3,
+         "text": "So, some of us, I’m sure, have a pretty general idea of the plot, but we know much less about the author .",
+         "start": 96.04,
+         "end": 103.72,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q32",
+       "numbers": [
+        32
+       ],
+       "type": "completion",
+       "text": "He spoke publicly about social issues, such as {{32}} and education.",
+       "key": [
+        "poverty"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “poverty”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 8,
+         "text": "However, as well as being a literary genius, he also gave many speeches about issues like the level of poverty in his society .",
+         "start": 135.88,
+         "end": 145.34,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q33",
+       "numbers": [
+        33
+       ],
+       "type": "completion",
+       "text": "Victor Hugo had to live elsewhere in {{33}}.",
+       "key": [
+        "Europe"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “Europe”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 12,
+         "text": "So Victor Hugo was forced to reside in other parts of Europe .",
+         "start": 172.84,
+         "end": 177.6,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q34",
+       "numbers": [
+        34
+       ],
+       "type": "completion",
+       "text": "He used his income from the sale of some {{34}} he had written to buy a house on Guernsey.",
+       "key": [
+        "poetry"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “poetry”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 15,
+         "text": "This was a property that he bought using the money he’d made in France from the publication of a collection of his poetry .",
+         "start": 197.34,
+         "end": 204.18,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q35",
+       "numbers": [
+        35
+       ],
+       "type": "completion",
+       "text": "The ground floor contains portraits, {{35}} and tapestries that he valued.",
+       "key": [
+        "drawings"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “drawings”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 22,
+         "text": "and portraits of its members still hang in rooms on the ground floor, along with drawings that he did during his travels that he felt were important to him.",
+         "start": 254.13,
+         "end": 265.43,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q36",
+       "numbers": [
+        36
+       ],
+       "type": "completion",
+       "text": "He bought cheap {{36}} made of wood and turned this into beautiful wall carvings.",
+       "key": [
+        "furniture"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “furniture”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 24,
+         "text": "The walls are covered in dark wood panelling that Victor Hugo created himself using wooden furniture that he bought in the market .",
+         "start": 273.41,
+         "end": 282.19,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q37",
+       "numbers": [
+        37
+       ],
+       "type": "completion",
+       "text": "The first floor consists of furnished areas with wallpaper and {{37}} that have a Chinese design.",
+       "key": [
+        "lamps"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “lamps”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 29,
+         "text": "There’s a strong Chinese influence in these areas in things like the wallpaper pattern and the lamps – which he would have made himself by copying original versions.",
+         "start": 313.81,
+         "end": 325.41,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q38",
+       "numbers": [
+        38
+       ],
+       "type": "completion",
+       "text": "He wrote in a room at the top of the house that had a view of the {{38}}.",
+       "key": [
+        "harbour",
+        "harbor"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “harbour”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 31,
+         "text": "And then, at the very top of the house, there’s a room called the Lookout – called that because it looks out over the harbour .",
+         "start": 339.62,
+         "end": 349.46,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q39",
+       "numbers": [
+        39
+       ],
+       "type": "completion",
+       "text": "He entertained other writers as well as poor {{39}} in his house.",
+       "key": [
+        "children"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “children”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 34,
+         "text": "While living in his house on Guernsey, he entertained many other famous writers, but he also invited a large group of local children from the deprived areas of the island to dinner once a week .",
+         "start": 369.76,
+         "end": 384.16,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      },
+      {
+       "id": "c18-t4-q40",
+       "numbers": [
+        40
+       ],
+       "type": "completion",
+       "text": "Victor Hugo's {{40}} gave ownership of the house to the city of Paris in 1927.",
+       "key": [
+        "relatives"
+       ],
+       "marks": 1,
+       "limit": {
+        "maxWords": 1,
+        "allowNumber": false,
+        "instruction": "ONE WORD ONLY"
+       },
+       "why": "Trong audio có câu chứa đáp án “relatives”; điền đúng dạng từ và giới hạn ONE WORD ONLY.",
+       "evidence": [
+        {
+         "sentenceIndex": 36,
+         "text": "In 1927, the house was owned by his relatives, and they decided to donate it to the city of Paris .",
+         "start": 392.74,
+         "end": 401.32,
+         "timestampStatus": "automated-not-manually-verified"
+        }
+       ],
+       "review": {
+        "status": "key-from-printed-answer-key",
+        "evidenceRole": "automated-suggestion",
+        "note": "Đáp án lấy từ trang đáp án/sách giải; câu dẫn chứng được hệ thống gợi ý tự động, cần nghe lại để xác nhận."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scoring": {
+  "oneMarkPerNumber": true,
+  "caseSensitive": false,
+  "multiselect": "Câu chọn hai: mỗi lựa chọn đúng một điểm, không phân biệt thứ tự; chọn quá số lượng thì 0 điểm.",
+  "completion": "So khớp không phân biệt hoa thường, chuẩn hoá khoảng trắng; áp giới hạn số từ/số.",
+  "bandNote": "Điểm /40 dùng để tự luyện; không phải điểm IELTS chính thức."
+ },
+ "source": {
+  "answerKey": "Giải Cambridge 18, tr. 125–145",
+  "transcriptCatalog": "dist/listening/catalog.json",
+  "answerCrosschecks": [],
+  "corrections": [
+   "Hộp lựa chọn câu 15–20 và 23–27 không có trong sách giải; hiển thị chữ cái.",
+   "Câu 20: cột đáp án ghi B, phần giải thích ghi C; dùng đáp án B của cột đáp án."
+  ],
+  "reviewDate": "2026-12-03",
+  "limitations": [
+   "Câu dẫn chứng là gợi ý tự động theo từ khoá; có thể chưa đúng câu chứa ý chính.",
+   "Mốc thời gian audio là căn chỉnh tự động, chưa nghe kiểm tra thủ công."
+  ]
+ }
+}
